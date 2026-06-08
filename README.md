@@ -1,0 +1,47 @@
+# Match Cut — content
+
+Private authored-content repo for [Match Cut](https://matchcutgame.app): the hand-written
+question packs (YAML), the canonical question schema, and the CI that gates them. The
+hand-authored questions are the product.
+
+> Source of truth: the [Match Cut — Design](https://winberg.atlassian.net/wiki/spaces/SD/pages/33128450/Match+Cut+Design)
+> Confluence page. Where this repo and that page conflict, the page wins.
+
+## Layout
+
+```
+schema/pack.schema.json   canonical JSON Schema (Draft 2020-12) for a pack + its questions
+packs/*.yaml              authored weekly packs; filename stem must equal the pack `id`
+tools/validate.py         structural validation harness (Draft 2020-12, date formats on)
+```
+
+## Invariants (carried from the design page)
+
+- **Ship gate** — a question with no `explanation` fails validation and never ships.
+- **Exactly one correct** — exactly one option carries `correct: true`.
+- **Facts = answer, claims = why** — the correct option is always a verifiable fact;
+  contestable claims live only in `explanation` (editorial, enforced at PR review).
+- **Closed taxonomy** — `type` is one of the ten locked values.
+- **Filename stem == `id`** — CI-enforced.
+- **Schema is canonical** — git-canonical YAML validated against `schema/pack.schema.json`.
+
+## Validate locally
+
+```sh
+pip install -r requirements.txt
+python3 tools/validate.py            # all packs/*.yaml ; non-zero exit on any failure
+```
+
+## Status (build-out against MCG-2)
+
+| Story  | Scope                                             | State |
+| ------ | ------------------------------------------------- | ----- |
+| MCG-12 | Core schema: fields, closed enum, additionalProps | done  |
+| MCG-13 | In-schema ship gate + exactly-one-correct         | todo  |
+| MCG-14 | Non-schema lint (filename==id, unique ids, dates) | todo  |
+| MCG-15 | CI validation gate (blocking, required check)     | todo  |
+| MCG-16 | Canonical schema shared with the server re-scorer | todo  |
+| MCG-17 | Golden + adversarial fixtures                     | todo  |
+
+`tools/validate.py` currently covers MCG-12 structural validation; the exactly-one-correct
+check (MCG-13) and the lint checks (MCG-14) are explicitly not yet enforced.

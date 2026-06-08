@@ -1,0 +1,27 @@
+# noir_shadows_2026-w23.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: noir_shadows_2026-w23
+title: "Shadows & Venetian Blinds"
+theme: film-noir
+schemaVersion: "1.0.0"
+releaseDate: 2026-06-05          # the pack goes live
+leaderboard:
+  opens:  2026-06-05
+  closes: 2026-06-12             # after close: archived, practice-only
+questions:
+  - id: q1
+    type: scene                  # describes a device, not a literal line -> scene
+    difficulty: 1
+    prompt: >
+      Which 1950 Wilder film narrates its own story from a dead man
+      floating in a swimming pool?
+    options:
+      - { id: a, text: "Sunset Boulevard", correct: true }
+      - { id: b, text: "Double Indemnity" }
+      - { id: c, text: "Ace in the Hole" }
+      - { id: d, text: "The Lost Weekend" }
+    explanation: >
+      Joe Gillis tells it all from the pool - Wilder's gambit of letting
+      the corpse narrate. The studio shot a morgue framing device first,
+      then cut it.
+    entity: { tmdbId: 599, tmdbType: movie, title: "Sunset Boulevard", year: 1950 }
+    source: "Wilder/Brackett screenplay; Sikov, On Sunset Boulevard"
