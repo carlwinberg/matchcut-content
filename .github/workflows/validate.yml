@@ -17,6 +17,12 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    env:
+      # Mapped from repo secrets so the publish step's `if` can detect their
+      # presence (the `secrets` context isn't available in `if:`). Empty until
+      # the secrets are added → publish skips, CI stays green.
+      SCW_ACCESS_KEY: ${{ secrets.SCW_ACCESS_KEY }}
+      SCW_SECRET_KEY: ${{ secrets.SCW_SECRET_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,3 +44,23 @@ jobs:
           name: packs
           path: dist/
           if-no-files-found: error
+      # Publish to Scaleway Object Storage (MCG-32): only on push to main, and
+      # only when the credentials secret is present (skips gracefully otherwise).
+      - name: Publish packs + manifest to object storage
+        if: github.event_name == 'push' && env.SCW_ACCESS_KEY != ''
+        env:
+          AWS_ACCESS_KEY_ID: ${{ env.SCW_ACCESS_KEY }}
+          AWS_SECRET_ACCESS_KEY: ${{ env.SCW_SECRET_KEY }}
+          AWS_DEFAULT_REGION: fr-par
+        run: |
+          endpoint=https://s3.fr-par.scw.cloud
+          bucket=s3://matchcut-packs
+          # Packs first — immutable, long cache; additive (no --delete: archived packs stay).
+          aws s3 sync dist/ "$bucket" --endpoint-url "$endpoint" \
+            --exclude manifest.json \
+            --cache-control "public, max-age=31536000, immutable"
+          # Manifest last — short cache, so it never references a not-yet-uploaded pack.
+          aws s3 cp dist/manifest.json "$bucket/manifest.json" --endpoint-url "$endpoint" \
+            --content-type application/json \
+            --cache-control "public, max-age=60"
+          echo "published to $endpoint"

@@ -54,5 +54,8 @@ MCG-13 ship gate / exactly-one-correct) plus non-schema lint (MCG-14: filename==
 unique question/option ids, releaseDate <= opens <= closes). One pack fails if
 either pass fails. CI runs this gate on every PR and push to `main`
 (`.github/workflows/validate.yml`); a red run should block merge. After the gate +
-test suite pass, CI builds the packs + `manifest.json` and uploads them as a
-`packs` artifact (MCG-30); publishing to object storage is MCG-4.
+test suite pass, CI builds the packs + `manifest.json`, uploads them as a `packs`
+artifact (MCG-30), and — on push to `main` — publishes them to the Scaleway pack
+bucket `matchcut-packs` (fr-par, EU) at `https://matchcut-packs.s3.fr-par.scw.cloud`
+(MCG-32). Publish needs repo secrets `SCW_ACCESS_KEY` / `SCW_SECRET_KEY`; it skips
+cleanly until those are set.
