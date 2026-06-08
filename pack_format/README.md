@@ -36,3 +36,23 @@ players by design, not made cheat-proof. The builder must never strip the key.
 
 `ordinal` columns make row order explicit (not insertion-dependent), which the
 reproducible build (MCG-29) relies on for stable checksums.
+
+## Reproducibility (MCG-29)
+
+Building the same YAML twice must produce a **byte-identical** `.sqlite`, so a
+manifest `sha256` only changes when content changes. The build pins the bytes via:
+
+- **page size 4096** and **UTF-8 encoding**, set before any page is written;
+- **explicit `ordinal`** columns so row order is authored, not insertion-luck;
+- a final **`VACUUM`** to canonicalize/compact the file.
+
+`tests/test_reproducible.py` builds a pack three times and asserts one hash.
+
+**Boundary — depends on the SQLite library version.** SQLite's *file format* is
+stable, but the exact bytes a build emits can differ across SQLite library
+versions. So byte-identity is guaranteed **for a fixed SQLite version**, not
+universally. This is not load-bearing: the **manifest is generated in the same
+build run as the packs** (it hashes the files it just built), so a distributed
+pack and its checksum always agree. The authoritative checksums are whatever the
+build environment (CI, MCG-30) produces — don't hand-compare hashes built on a
+different machine/SQLite version.

@@ -48,6 +48,11 @@ def build_pack(data: dict, out_dir: Path, pack_version: int | None = None) -> Pa
 
     con = sqlite3.connect(out_path)
     try:
+        # Determinism (MCG-29): fixed page size + encoding before any page is
+        # written, explicit row order on insert, VACUUM to canonicalize at the
+        # end. See pack_format/README.md "Reproducibility".
+        con.execute("PRAGMA page_size = 4096")
+        con.execute("PRAGMA encoding = 'UTF-8'")
         con.executescript(PACK_FORMAT_SQL)
         lb = data["leaderboard"]
         con.execute(
@@ -75,6 +80,7 @@ def build_pack(data: dict, out_dir: Path, pack_version: int | None = None) -> Pa
                     (q["id"], o["id"], o_ordinal, o["text"], 1 if o.get("correct") else 0),
                 )
         con.commit()
+        con.execute("VACUUM")  # canonical, compact layout (deterministic)
     finally:
         con.close()
     return out_path
