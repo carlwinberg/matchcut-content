@@ -34,14 +34,23 @@ resource "scaleway_object_bucket" "packs" {
   }
 }
 
-# Public read of objects only (static pack/manifest delivery). No listing, no write.
-resource "scaleway_object_bucket_policy" "packs_public_read" {
+# Bucket policy. NOTE: on Scaleway the bucket policy is AUTHORITATIVE — once set it
+# is the sole access control, so the uploader (the CI/terraform application) MUST be
+# granted explicitly or it locks itself out. So: owner full access + anonymous read.
+resource "scaleway_object_bucket_policy" "packs" {
   bucket     = scaleway_object_bucket.packs.id
   project_id = var.project_id
 
   policy = jsonencode({
     Version = "2023-04-17"
     Statement = [
+      {
+        Sid       = "OwnerFullAccess"
+        Effect    = "Allow"
+        Principal = { SCW = "application_id:${var.uploader_application_id}" }
+        Action    = ["s3:*"]
+        Resource  = [var.bucket_name, "${var.bucket_name}/*"]
+      },
       {
         Sid       = "PublicReadObjects"
         Effect    = "Allow"

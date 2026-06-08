@@ -15,3 +15,9 @@ variable "bucket_name" {
   type        = string
   default     = "matchcut-packs"
 }
+
+variable "uploader_application_id" {
+  description = "IAM application that publishes packs (terraform + CI). Granted full access in the bucket policy so the authoritative policy doesn't lock it out."
+  type        = string
+  default     = "02b3a7da-50b2-4887-bdcf-dafb289aab85" # matchcut-terraform
+}
