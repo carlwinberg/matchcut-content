@@ -1,0 +1,8 @@
+{
+  "yaml.schemas": {
+    "./schema/pack.schema.json": ["packs/*.yaml", "packs/*.yml"]
+  },
+  "yaml.validate": true,
+  "yaml.completion": true,
+  "yaml.hover": true
+}

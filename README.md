@@ -38,6 +38,15 @@ pip install -r requirements.txt
 python3 tools/validate.py            # all packs/*.yaml ; non-zero exit on any failure
 ```
 
+## Authoring (VS Code)
+
+`.vscode/settings.json` points `yaml-language-server` at the canonical
+`schema/pack.schema.json`, so editing any `packs/*.yaml` gives **autocomplete +
+inline validation** against the schema as you type — the same schema CI gates on,
+no fork. Install the recommended extension (`redhat.vscode-yaml`, prompted via
+`.vscode/extensions.json`). The full editorial workflow is in
+[`docs/authoring.md`](docs/authoring.md).
+
 ## Status (build-out against MCG-2)
 
 | Story  | Scope                                             | State |
@@ -46,7 +55,7 @@ python3 tools/validate.py            # all packs/*.yaml ; non-zero exit on any f
 | MCG-13 | In-schema ship gate + exactly-one-correct         | done  |
 | MCG-14 | Non-schema lint (filename==id, unique ids, dates) | done  |
 | MCG-15 | CI validation gate (blocking, required check)     | done  |
-| MCG-16 | Canonical schema shared with the server re-scorer | todo  |
+| MCG-16 | Canonical schema shared with the server re-scorer | done  |
 | MCG-17 | Golden + adversarial fixtures                     | done  |
 
 `tools/validate.py` is the single gate: schema validation (MCG-12 structure +
