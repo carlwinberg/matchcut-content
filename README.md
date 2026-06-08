@@ -1,5 +1,7 @@
 # Match Cut — content
 
+[![validate](https://github.com/swordstream/matchcut-content/actions/workflows/validate.yml/badge.svg)](https://github.com/swordstream/matchcut-content/actions/workflows/validate.yml)
+
 Private authored-content repo for [Match Cut](https://matchcutgame.app): the hand-written
 question packs (YAML), the canonical question schema, and the CI that gates them. The
 hand-authored questions are the product.
@@ -39,11 +41,12 @@ python3 tools/validate.py            # all packs/*.yaml ; non-zero exit on any f
 | MCG-12 | Core schema: fields, closed enum, additionalProps | done  |
 | MCG-13 | In-schema ship gate + exactly-one-correct         | done  |
 | MCG-14 | Non-schema lint (filename==id, unique ids, dates) | done  |
-| MCG-15 | CI validation gate (blocking, required check)     | todo  |
+| MCG-15 | CI validation gate (blocking, required check)     | done  |
 | MCG-16 | Canonical schema shared with the server re-scorer | todo  |
 | MCG-17 | Golden + adversarial fixtures                     | todo  |
 
 `tools/validate.py` is the single gate: schema validation (MCG-12 structure +
 MCG-13 ship gate / exactly-one-correct) plus non-schema lint (MCG-14: filename==id,
 unique question/option ids, releaseDate <= opens <= closes). One pack fails if
-either pass fails. Not yet wired as a blocking CI check — that's MCG-15.
+either pass fails. CI runs this gate on every PR and push to `main`
+(`.github/workflows/validate.yml`); a red run should block merge.

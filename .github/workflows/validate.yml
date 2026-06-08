@@ -1,0 +1,28 @@
+name: validate
+
+# Blocking content gate (MCG-15): every PR to main and every push to main runs
+# the schema + lint gate over all packs. Any violation fails the check — FAIL,
+# never WARN. Make this a required status check in branch protection / a ruleset
+# so a red run blocks merge; PR review remains the human editorial gate.
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Validate packs (schema + lint)
+        run: python tools/validate.py
