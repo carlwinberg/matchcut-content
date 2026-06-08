@@ -72,7 +72,6 @@
         "prompt",
         "options",
         "explanation",
-        "entity",
         "source"
       ],
       "properties": {
@@ -109,10 +108,18 @@
         "options": {
           "type": "array",
           "minItems": 2,
-          "items": { "$ref": "#/$defs/option" }
+          "items": { "$ref": "#/$defs/option" },
+          "contains": {
+            "description": "Exactly one option must carry correct: true (MCG-13). Zero correct fails minContains; two-or-more fails maxContains.",
+            "type": "object",
+            "required": ["correct"],
+            "properties": { "correct": { "const": true } }
+          },
+          "minContains": 1,
+          "maxContains": 1
         },
         "explanation": {
-          "description": "The authored 'why'. Required: a question with no explanation fails validation and never ships (ship gate). The exactly-one-correct enforcement is added in MCG-13.",
+          "description": "The authored 'why'. Required: a question with no explanation fails validation and never ships (ship gate). The semantic facts-vs-claims rule — the correct option must be a verifiable fact; contestable claims live ONLY here — is editorial, enforced at PR review, not by this schema.",
           "type": "string",
           "minLength": 1
         },
@@ -138,13 +145,13 @@
           "minLength": 1
         },
         "correct": {
-          "description": "Present and true on exactly one option. The exactly-one constraint is enforced in MCG-13; here correct is merely optional and boolean.",
+          "description": "Present and true on exactly one option per question (enforced on the question's options array via contains/minContains/maxContains). Omit on the wrong options.",
           "type": "boolean"
         }
       }
     },
     "entity": {
-      "description": "TMDB fact-check anchor for the correct answer. TMDB is demoted to verification of canonical title/year/id; nothing load-bearing depends on it.",
+      "description": "Optional TMDB fact-check anchor for the correct answer when it is a single titled work (movie/tv). TMDB is demoted to verifying canonical title/year/id; nothing load-bearing depends on it. Optional because some answers are not a single title (e.g. connection's shared DP, partnership's pair). When present it must be complete. source remains required regardless (MCG-13).",
       "type": "object",
       "additionalProperties": false,
       "required": ["tmdbId", "tmdbType", "title", "year"],
