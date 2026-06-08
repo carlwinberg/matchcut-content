@@ -53,4 +53,6 @@ python3 tools/validate.py            # all packs/*.yaml ; non-zero exit on any f
 MCG-13 ship gate / exactly-one-correct) plus non-schema lint (MCG-14: filename==id,
 unique question/option ids, releaseDate <= opens <= closes). One pack fails if
 either pass fails. CI runs this gate on every PR and push to `main`
-(`.github/workflows/validate.yml`); a red run should block merge.
+(`.github/workflows/validate.yml`); a red run should block merge. After the gate +
+test suite pass, CI builds the packs + `manifest.json` and uploads them as a
+`packs` artifact (MCG-30); publishing to object storage is MCG-4.
