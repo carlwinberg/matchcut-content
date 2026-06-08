@@ -44,11 +44,6 @@ jobs:
           name: packs
           path: dist/
           if-no-files-found: error
-      - name: Debug secret visibility (temporary)
-        if: github.event_name == 'push'
-        run: |
-          echo "secrets.SCW_ACCESS_KEY non-empty: ${{ secrets.SCW_ACCESS_KEY != '' }}"
-          echo "env.SCW_ACCESS_KEY non-empty:     ${{ env.SCW_ACCESS_KEY != '' }}"
       # Publish to Scaleway Object Storage (MCG-32): only on push to main, and
       # only when the credentials secret is present (skips gracefully otherwise).
       - name: Publish packs + manifest to object storage
