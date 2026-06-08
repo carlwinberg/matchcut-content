@@ -15,7 +15,8 @@ hand-authored questions are the product.
 schema/pack.schema.json   canonical JSON Schema (Draft 2020-12) for a pack + its questions
 packs/*.yaml              authored weekly packs; filename stem must equal the pack `id`
 tools/validate.py         the gate: schema validation + non-schema lint
-tests/                    unittest suite (validator fixtures, pack-format checks); run in CI
+tools/build_packs.py      YAML -> prebuilt SQLite packs (dist/, gitignored) in pack_format (MCG-27)
+tests/                    unittest suite (validator fixtures, pack-format, builder); run in CI
 tests/fixtures/           valid/ and invalid/ packs (invalid ones live here, NOT packs/)
 pack_format/schema.sql    prebuilt-pack SQLite format — the distribution/runtime contract (MCG-26)
 ```
