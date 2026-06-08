@@ -38,11 +38,12 @@ python3 tools/validate.py            # all packs/*.yaml ; non-zero exit on any f
 | ------ | ------------------------------------------------- | ----- |
 | MCG-12 | Core schema: fields, closed enum, additionalProps | done  |
 | MCG-13 | In-schema ship gate + exactly-one-correct         | done  |
-| MCG-14 | Non-schema lint (filename==id, unique ids, dates) | todo  |
+| MCG-14 | Non-schema lint (filename==id, unique ids, dates) | done  |
 | MCG-15 | CI validation gate (blocking, required check)     | todo  |
 | MCG-16 | Canonical schema shared with the server re-scorer | todo  |
 | MCG-17 | Golden + adversarial fixtures                     | todo  |
 
-`tools/validate.py` covers MCG-12 structural validation and the MCG-13 in-schema
-invariants (ship gate, exactly-one-correct). The non-schema lint checks (MCG-14:
-filename==id, unique ids, date order) are explicitly not yet enforced.
+`tools/validate.py` is the single gate: schema validation (MCG-12 structure +
+MCG-13 ship gate / exactly-one-correct) plus non-schema lint (MCG-14: filename==id,
+unique question/option ids, releaseDate <= opens <= closes). One pack fails if
+either pass fails. Not yet wired as a blocking CI check — that's MCG-15.

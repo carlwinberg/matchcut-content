@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
-"""Validate authored Match Cut packs against the canonical JSON Schema.
+"""Validate authored Match Cut packs: JSON Schema + non-schema lint.
 
-MCG-12 scope: structural validation (fields, closed type enum, additionalProperties,
-required-ness incl. the explanation ship gate) against schema/pack.schema.json,
-using Draft 2020-12 with format assertions (date) turned on.
+One gate, two passes over the same parsed pack (no second source of truth for
+field names):
 
-Not yet covered here (later stories):
-  - exactly-one-correct-option enforcement       -> MCG-13
-  - filename stem == id, unique ids, date order  -> MCG-14 (lint)
-  - CI wiring as a required, blocking check       -> MCG-15
+  * Schema (MCG-12/13): fields, closed type enum, additionalProperties, the
+    explanation ship gate, and exactly-one-correct — Draft 2020-12 with the
+    `date` format asserted, against schema/pack.schema.json.
+  * Lint (MCG-14): the checks JSON Schema can't express — filename stem == id,
+    unique question/option ids, and releaseDate <= opens <= closes.
+
+Not yet wired here:
+  - CI as a required, blocking check  -> MCG-15
 
 Usage:
   python3 tools/validate.py [pack.yaml ...]      # defaults to packs/*.yaml
 Exit code is non-zero if any pack fails (FAIL, never WARN).
 """
+import datetime
 import json
 import sys
 from pathlib import Path
@@ -50,14 +54,93 @@ def load_validator() -> Draft202012Validator:
     return cls(schema, format_checker=cls.FORMAT_CHECKER)
 
 
-def validate_pack(validator: Draft202012Validator, path: Path) -> list[str]:
-    data = yaml.load(path.read_text(), Loader=_NoDatesLoader)
-    errors = sorted(validator.iter_errors(data), key=lambda e: list(e.path))
+def load_pack(path: Path):
+    return yaml.load(path.read_text(), Loader=_NoDatesLoader)
+
+
+def schema_errors(validator: Draft202012Validator, data) -> list[str]:
     out = []
-    for e in errors:
+    for e in sorted(validator.iter_errors(data), key=lambda e: list(e.path)):
         loc = "/".join(str(p) for p in e.path) or "(root)"
         out.append(f"  {loc}: {e.message}")
     return out
+
+
+def lint_pack(path: Path, data) -> list[str]:
+    """Cross-field / cross-file checks the JSON Schema can't express (MCG-14).
+
+    Runs on the same parsed data as the schema pass and is defensive against
+    missing/ill-typed keys, so it can run even when the schema pass has already
+    flagged structural problems (those are reported there, not duplicated here).
+    """
+    out: list[str] = []
+    if not isinstance(data, dict):
+        return out  # schema pass reports a non-object pack
+
+    # filename stem == id
+    pack_id = data.get("id")
+    if isinstance(pack_id, str) and path.stem != pack_id:
+        out.append(f"  (root): filename stem '{path.stem}' != pack id '{pack_id}'")
+
+    # date order: releaseDate <= leaderboard.opens <= leaderboard.closes
+    lb = data.get("leaderboard")
+    lb = lb if isinstance(lb, dict) else {}
+    seq = [
+        ("releaseDate", data.get("releaseDate")),
+        ("leaderboard/opens", lb.get("opens")),
+        ("leaderboard/closes", lb.get("closes")),
+    ]
+    parsed = []
+    for name, val in seq:
+        if isinstance(val, str):
+            try:
+                parsed.append((name, datetime.date.fromisoformat(val)))
+            except ValueError:
+                pass  # malformed dates are the schema's format:date job
+    for (n1, d1), (n2, d2) in zip(parsed, parsed[1:]):
+        if d1 > d2:
+            out.append(f"  (root): {n1} ({d1}) must be on or before {n2} ({d2})")
+
+    # unique question ids in the pack; unique option ids within each question
+    questions = data.get("questions")
+    if isinstance(questions, list):
+        seen_q: dict[str, int] = {}
+        for i, q in enumerate(questions):
+            if not isinstance(q, dict):
+                continue
+            qid = q.get("id")
+            if isinstance(qid, str):
+                if qid in seen_q:
+                    out.append(
+                        f"  questions/{i}: duplicate question id '{qid}' "
+                        f"(first at questions/{seen_q[qid]})"
+                    )
+                else:
+                    seen_q[qid] = i
+            opts = q.get("options")
+            if isinstance(opts, list):
+                seen_o: dict[str, int] = {}
+                for j, o in enumerate(opts):
+                    if not isinstance(o, dict):
+                        continue
+                    oid = o.get("id")
+                    if isinstance(oid, str):
+                        if oid in seen_o:
+                            out.append(
+                                f"  questions/{i}/options/{j}: duplicate option id "
+                                f"'{oid}' in question '{qid if isinstance(qid, str) else i}'"
+                            )
+                        else:
+                            seen_o[oid] = j
+    return out
+
+
+def check_pack(validator: Draft202012Validator, path: Path) -> list[str]:
+    try:
+        data = load_pack(path)
+    except yaml.YAMLError as e:
+        return [f"  (root): YAML parse error: {e}"]
+    return schema_errors(validator, data) + lint_pack(path, data)
 
 
 def main(argv: list[str]) -> int:
@@ -68,7 +151,7 @@ def main(argv: list[str]) -> int:
     validator = load_validator()
     failed = 0
     for path in paths:
-        errs = validate_pack(validator, path)
+        errs = check_pack(validator, path)
         if errs:
             failed += 1
             print(f"FAIL {path.name}")
