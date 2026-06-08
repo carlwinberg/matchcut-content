@@ -6,9 +6,8 @@ Reads packs/*.yaml, validates each with the SAME gate as tools/validate.py
 dist/<id>-<packVersion>.sqlite per pack in the pack_format/schema.sql format.
 The full answer key ships in the file (soft board); it is never stripped.
 
-packVersion: v1 ships a single version per pack (DEFAULT_PACK_VERSION). How a
-revised pack signals an update (a YAML field, or derived) is a follow-up — see
-the MCG-27 ticket. The manifest (MCG-28) reads this value.
+packVersion: authored in the YAML and required by the schema (start at 1, bump
+when a shipped pack is revised). The manifest (MCG-28) reads this value.
 
 Byte-level reproducibility (stable checksums) is MCG-29; this builder is
 functionally idempotent (same input -> same filenames + rows).
@@ -28,11 +27,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from tools.validate import ROOT, check_pack, load_pack, load_validator  # noqa: E402
 
 PACK_FORMAT_SQL = (ROOT / "pack_format" / "schema.sql").read_text()
-DEFAULT_PACK_VERSION = 1
 
 
-def build_pack(data: dict, out_dir: Path, pack_version: int = DEFAULT_PACK_VERSION) -> Path:
-    """Write one pack dict into a SQLite file in the MCG-26 format. Returns the path."""
+def build_pack(data: dict, out_dir: Path, pack_version: int | None = None) -> Path:
+    """Write one pack dict into a SQLite file in the MCG-26 format. Returns the path.
+
+    pack_version defaults to the authored packVersion (required by the schema);
+    pass an explicit value only to override (e.g. determinism tests, MCG-29).
+    """
+    pack_version = pack_version if pack_version is not None else data["packVersion"]
     out_path = out_dir / f"{data['id']}-{pack_version}.sqlite"
     if out_path.exists():
         out_path.unlink()

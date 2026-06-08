@@ -3,6 +3,7 @@ id: noir_shadows_2026-w23
 title: "Shadows & Venetian Blinds"
 theme: film-noir
 schemaVersion: "1.0.0"
+packVersion: 1                   # content version; bump on revision
 releaseDate: 2026-06-05          # the pack goes live
 leaderboard:
   opens:  2026-06-05

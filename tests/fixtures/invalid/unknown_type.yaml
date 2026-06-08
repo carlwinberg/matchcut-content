@@ -3,6 +3,7 @@ id: unknown_type
 title: "Unknown type"
 theme: test
 schemaVersion: "1.0.0"
+packVersion: 1
 releaseDate: 2026-06-05
 leaderboard:
   opens: 2026-06-05

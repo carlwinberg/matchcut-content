@@ -30,6 +30,7 @@ VALID = [
 #   lint rule   -> ("lint", marker substring)     ; schema must be clean
 INVALID = {
     "missing_explanation":  ("required", "$.questions[0]"),
+    "missing_pack_version": ("required", "$"),
     "zero_correct":         ("contains", "$.questions[0].options"),
     "two_correct":          ("maxContains", "$.questions[0].options"),
     "unknown_type":         ("enum", "$.questions[0].type"),

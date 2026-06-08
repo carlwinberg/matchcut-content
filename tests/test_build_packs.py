@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from tools.build_packs import DEFAULT_PACK_VERSION, build_pack  # noqa: E402
+from tools.build_packs import build_pack  # noqa: E402
 from tools.validate import load_pack  # noqa: E402
 
 GOLDEN = ROOT / "packs" / "noir_shadows_2026-w23.yaml"
@@ -29,7 +29,7 @@ class BuildPacksTest(unittest.TestCase):
 
     def test_filename_is_id_and_version(self):
         out, data = self._build()
-        self.assertEqual(out.name, f"{data['id']}-{DEFAULT_PACK_VERSION}.sqlite")
+        self.assertEqual(out.name, f"{data['id']}-{data['packVersion']}.sqlite")
 
     def test_format_version_and_pack_row(self):
         out, data = self._build()
@@ -38,7 +38,7 @@ class BuildPacksTest(unittest.TestCase):
             self.assertEqual(con.execute("PRAGMA user_version").fetchone()[0], 1)
             row = con.execute(
                 "SELECT id, schema_version, pack_version FROM pack").fetchone()
-            self.assertEqual(row, (data["id"], data["schemaVersion"], DEFAULT_PACK_VERSION))
+            self.assertEqual(row, (data["id"], data["schemaVersion"], data["packVersion"]))
         finally:
             con.close()
 
