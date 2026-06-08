@@ -1,0 +1,19 @@
+# Invalid: lint — filename stem ('filename_id_mismatch') != pack id. Schema-clean.
+id: a_different_id
+title: "Filename/id mismatch"
+theme: test
+schemaVersion: "1.0.0"
+releaseDate: 2026-06-05
+leaderboard:
+  opens: 2026-06-05
+  closes: 2026-06-12
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: "A prompt?"
+    options:
+      - { id: a, text: "Right", correct: true }
+      - { id: b, text: "Wrong" }
+    explanation: "Because."
+    source: "Test source"

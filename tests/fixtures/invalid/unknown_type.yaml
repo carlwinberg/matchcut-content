@@ -1,0 +1,19 @@
+# Invalid: closed taxonomy. Expect schema `enum` at $.questions[0].type.
+id: unknown_type
+title: "Unknown type"
+theme: test
+schemaVersion: "1.0.0"
+releaseDate: 2026-06-05
+leaderboard:
+  opens: 2026-06-05
+  closes: 2026-06-12
+questions:
+  - id: q1
+    type: trivia
+    difficulty: 1
+    prompt: "A prompt?"
+    options:
+      - { id: a, text: "Right", correct: true }
+      - { id: b, text: "Wrong" }
+    explanation: "Because."
+    source: "Test source"

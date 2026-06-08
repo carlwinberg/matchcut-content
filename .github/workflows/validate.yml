@@ -26,3 +26,5 @@ jobs:
         run: pip install -r requirements.txt
       - name: Validate packs (schema + lint)
         run: python tools/validate.py
+      - name: Fixture regression suite
+        run: python tests/test_fixtures.py

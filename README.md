@@ -14,7 +14,9 @@ hand-authored questions are the product.
 ```
 schema/pack.schema.json   canonical JSON Schema (Draft 2020-12) for a pack + its questions
 packs/*.yaml              authored weekly packs; filename stem must equal the pack `id`
-tools/validate.py         structural validation harness (Draft 2020-12, date formats on)
+tools/validate.py         the gate: schema validation + non-schema lint
+tests/test_fixtures.py    golden + adversarial fixtures proving each rule rejects
+tests/fixtures/           valid/ and invalid/ packs (invalid ones live here, NOT packs/)
 ```
 
 ## Invariants (carried from the design page)
@@ -43,7 +45,7 @@ python3 tools/validate.py            # all packs/*.yaml ; non-zero exit on any f
 | MCG-14 | Non-schema lint (filename==id, unique ids, dates) | done  |
 | MCG-15 | CI validation gate (blocking, required check)     | done  |
 | MCG-16 | Canonical schema shared with the server re-scorer | todo  |
-| MCG-17 | Golden + adversarial fixtures                     | todo  |
+| MCG-17 | Golden + adversarial fixtures                     | done  |
 
 `tools/validate.py` is the single gate: schema validation (MCG-12 structure +
 MCG-13 ship gate / exactly-one-correct) plus non-schema lint (MCG-14: filename==id,

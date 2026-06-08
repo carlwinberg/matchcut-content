@@ -1,0 +1,19 @@
+# Invalid: one-correct rule, two correct. Expect schema `maxContains` at $.questions[0].options.
+id: two_correct
+title: "Two correct"
+theme: test
+schemaVersion: "1.0.0"
+releaseDate: 2026-06-05
+leaderboard:
+  opens: 2026-06-05
+  closes: 2026-06-12
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: "A prompt?"
+    options:
+      - { id: a, text: "Right", correct: true }
+      - { id: b, text: "Also right", correct: true }
+    explanation: "Because."
+    source: "Test source"

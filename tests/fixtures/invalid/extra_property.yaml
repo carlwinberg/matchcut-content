@@ -1,0 +1,20 @@
+# Invalid: additionalProperties:false. Expect schema `additionalProperties` at $.questions[0].
+id: extra_property
+title: "Extra property"
+theme: test
+schemaVersion: "1.0.0"
+releaseDate: 2026-06-05
+leaderboard:
+  opens: 2026-06-05
+  closes: 2026-06-12
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: "A prompt?"
+    hint: "not a permitted field"
+    options:
+      - { id: a, text: "Right", correct: true }
+      - { id: b, text: "Wrong" }
+    explanation: "Because."
+    source: "Test source"

@@ -1,0 +1,20 @@
+# Valid: a minimal pack with no `entity` — guards the MCG-13 decision that entity
+# is optional (not every answer is a single titled work).
+id: minimal_no_entity
+title: "Minimal — no entity"
+theme: test
+schemaVersion: "1.0.0"
+releaseDate: 2026-06-05
+leaderboard:
+  opens: 2026-06-05
+  closes: 2026-06-12
+questions:
+  - id: q1
+    type: connection
+    difficulty: 2
+    prompt: "What links these three films?"
+    options:
+      - { id: a, text: "Shared cinematographer", correct: true }
+      - { id: b, text: "Shared composer" }
+    explanation: "They were all shot by the same DP across three directors."
+    source: "Credits aggregation"
