@@ -3,8 +3,13 @@
 
 Fact-check / enrichment ONLY — it confirms canonical title/year for an entity's
 tmdbId/tmdbType and reports discrepancies. It never rewrites packs and never gates
-the build. Offline-safe: with no TMDB_API_KEY it skips the live call and exits 0.
+the build. Offline-safe: with no TMDB credential it skips the live call and exits 0.
 The URL-building / parsing / comparison logic is pure and unit-tested.
+
+Credential (MCG-80): prefer TMDB_READ_ACCESS_TOKEN (a TMDB v4 token) — sent as an
+`Authorization: Bearer` header so it never travels in the URL (where it would leak
+into proxy / access logs). Falls back to a legacy v3 TMDB_API_KEY in the query
+string if only that is set.
 """
 import json
 import os
@@ -18,8 +23,14 @@ ROOT = Path(__file__).resolve().parent.parent
 TMDB_BASE = "https://api.themoviedb.org/3"
 
 
+def tmdb_endpoint(tmdb_id: int, tmdb_type: str) -> str:
+    """Resource URL with NO credential in it (used with the Bearer-header path)."""
+    return f"{TMDB_BASE}/{tmdb_type}/{tmdb_id}"
+
+
 def tmdb_url(tmdb_id: int, tmdb_type: str, api_key: str) -> str:
-    return f"{TMDB_BASE}/{tmdb_type}/{tmdb_id}?api_key={api_key}"
+    """Legacy v3 URL with the key in the query string (fallback path)."""
+    return f"{tmdb_endpoint(tmdb_id, tmdb_type)}?api_key={api_key}"
 
 
 def _year(date_str):
@@ -68,7 +79,20 @@ def verify_pack(pack: dict, fetch) -> list:
     return results
 
 
-def _live_fetch(api_key: str):
+def _bearer_fetch(token: str):
+    """Fetch with the credential in an Authorization header (TMDB v4) — never in the URL."""
+    def fetch(tmdb_id, tmdb_type):
+        req = urllib.request.Request(
+            tmdb_endpoint(tmdb_id, tmdb_type),
+            headers={"Authorization": f"Bearer {token}"},
+        )
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            return json.load(resp)
+    return fetch
+
+
+def _api_key_fetch(api_key: str):
+    """Legacy fallback: credential in the query string (TMDB v3)."""
     def fetch(tmdb_id, tmdb_type):
         with urllib.request.urlopen(tmdb_url(tmdb_id, tmdb_type, api_key), timeout=10) as resp:
             return json.load(resp)
@@ -76,11 +100,20 @@ def _live_fetch(api_key: str):
 
 
 def main() -> int:
+    token = os.environ.get("TMDB_READ_ACCESS_TOKEN")
     api_key = os.environ.get("TMDB_API_KEY")
-    if not api_key:
-        print("tmdb_verify: no TMDB_API_KEY set — skipping live fact-check (set it to verify).")
+    if token:
+        fetch = _bearer_fetch(token)
+    elif api_key:
+        print(
+            "tmdb_verify: using legacy TMDB_API_KEY (query param) — set "
+            "TMDB_READ_ACCESS_TOKEN (a v4 token) to send the credential as a header instead."
+        )
+        fetch = _api_key_fetch(api_key)
+    else:
+        print("tmdb_verify: no TMDB credential set — skipping live fact-check "
+              "(set TMDB_READ_ACCESS_TOKEN or TMDB_API_KEY to verify).")
         return 0
-    fetch = _live_fetch(api_key)
     any_issues = False
     for path in sorted((ROOT / "packs").glob("*.yaml")):
         pack = yaml.safe_load(path.read_text())
