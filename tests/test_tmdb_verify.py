@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from tools.tmdb_verify import (  # noqa: E402
     discrepancies,
     parse_tmdb,
+    tmdb_endpoint,
     tmdb_url,
     verify_pack,
 )
@@ -19,6 +20,12 @@ class TestTmdbVerify(unittest.TestCase):
             tmdb_url(599, "movie", "KEY"),
             "https://api.themoviedb.org/3/movie/599?api_key=KEY",
         )
+
+    def test_endpoint_carries_no_credential(self):
+        # The Bearer-header path uses this URL — the credential must NOT be in it.
+        url = tmdb_endpoint(599, "movie")
+        self.assertEqual(url, "https://api.themoviedb.org/3/movie/599")
+        self.assertNotIn("api_key", url)
 
     def test_parse_movie_and_tv(self):
         self.assertEqual(parse_tmdb("movie", {"title": "Sunset Boulevard", "release_date": "1950-08-10"}),
