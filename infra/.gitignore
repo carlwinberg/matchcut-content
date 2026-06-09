@@ -3,4 +3,7 @@
 *.tfstate.*
 *.tfvars
 !*.tfvars.example
+# Plan files can embed sensitive variable values in plaintext — never commit them.
+tfplan
+*.tfplan
 crash.log
