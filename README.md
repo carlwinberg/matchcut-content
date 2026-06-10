@@ -1,10 +1,8 @@
 # Match Cut — content
 
-[![validate](https://github.com/swordstream/matchcut-content/actions/workflows/validate.yml/badge.svg)](https://github.com/swordstream/matchcut-content/actions/workflows/validate.yml)
-
 Private authored-content repo for [Match Cut](https://matchcutgame.app): the hand-written
-question packs (YAML), the canonical question schema, and the CI that gates them. The
-hand-authored questions are the product.
+question packs (YAML), the canonical question schema, and the validation harness that
+gates them. The hand-authored questions are the product.
 
 > Source of truth: the [Match Cut — Design](https://winberg.atlassian.net/wiki/spaces/SD/pages/33128450/Match+Cut+Design)
 > Confluence page. Where this repo and that page conflict, the page wins.
@@ -28,7 +26,7 @@ pack_format/schema.sql    prebuilt-pack SQLite format — the distribution/runti
 - **Facts = answer, claims = why** — the correct option is always a verifiable fact;
   contestable claims live only in `explanation` (editorial, enforced at PR review).
 - **Closed taxonomy** — `type` is one of the ten locked values.
-- **Filename stem == `id`** — CI-enforced.
+- **Filename stem == `id`** — enforced by `tools/validate.py`.
 - **Schema is canonical** — git-canonical YAML validated against `schema/pack.schema.json`.
 
 ## Validate locally
@@ -61,10 +59,18 @@ no fork. Install the recommended extension (`redhat.vscode-yaml`, prompted via
 `tools/validate.py` is the single gate: schema validation (MCG-12 structure +
 MCG-13 ship gate / exactly-one-correct) plus non-schema lint (MCG-14: filename==id,
 unique question/option ids, releaseDate <= opens <= closes). One pack fails if
-either pass fails. CI runs this gate on every PR and push to `main`
-(`.github/workflows/validate.yml`); a red run should block merge. After the gate +
-test suite pass, CI builds the packs + `manifest.json`, uploads them as a `packs`
-artifact (MCG-30), and — on push to `main` — publishes them to the Scaleway pack
-bucket `matchcut-packs` (fr-par, EU) at `https://matchcut-packs.s3.fr-par.scw.cloud`
-(MCG-32). Publish needs repo secrets `SCW_ACCESS_KEY` / `SCW_SECRET_KEY`; it skips
-cleanly until those are set.
+either pass fails. **Running `tools/validate.py` locally is the effective gate
+today** — see "Validate locally" above; run it before every push.
+
+The same gate is encoded in CI (`.github/workflows/validate.yml`, MCG-15): on PR and
+push to `main` it runs validation + the test suite, then builds the packs +
+`manifest.json` and uploads them as a `packs` artifact (MCG-30), and — on push to
+`main` — publishes them to the Scaleway pack bucket `matchcut-packs` (fr-par, EU) at
+`https://matchcut-packs.s3.fr-par.scw.cloud` (MCG-32; needs repo secrets
+`SCW_ACCESS_KEY` / `SCW_SECRET_KEY`).
+
+> **CI is currently inactive on this repo** (the GitHub account isn't upgraded), so
+> the workflow does not run and is **not** a blocking check, and there is no
+> branch-protection gate — a red ✗ is the disabled runner, not a validation failure.
+> Until CI is restored, local `validate.py` + PR review are the enforcement. Build +
+> publish to the pack bucket are likewise run manually meanwhile.
