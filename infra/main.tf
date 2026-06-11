@@ -45,9 +45,12 @@ resource "scaleway_object_bucket_policy" "packs" {
     Version = "2023-04-17"
     Statement = [
       {
-        Sid       = "OwnerFullAccess"
+        # The dedicated publish-only identity (MCG-85), not the org-admin
+        # matchcut-terraform. The bucket owner (matchcut-terraform, which created the
+        # bucket) is exempt for policy management, so it can still recover the policy.
+        Sid       = "PublisherFullAccess"
         Effect    = "Allow"
-        Principal = { SCW = "application_id:${var.uploader_application_id}" }
+        Principal = { SCW = "application_id:${scaleway_iam_application.publisher.id}" }
         Action    = ["s3:*"]
         Resource  = [var.bucket_name, "${var.bucket_name}/*"]
       },

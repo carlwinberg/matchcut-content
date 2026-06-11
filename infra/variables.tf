@@ -16,8 +16,6 @@ variable "bucket_name" {
   default     = "matchcut-packs"
 }
 
-variable "uploader_application_id" {
-  description = "IAM application that publishes packs (terraform + CI). Granted full access in the bucket policy so the authoritative policy doesn't lock it out."
-  type        = string
-  default     = "02b3a7da-50b2-4887-bdcf-dafb289aab85" # matchcut-terraform
-}
+# The pack-publish identity is now the dedicated scaleway_iam_application.publisher
+# (matchcut-pack-publisher, iam.tf / MCG-85), referenced directly in the bucket
+# policy — no longer the org-admin matchcut-terraform application.

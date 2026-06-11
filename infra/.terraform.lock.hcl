@@ -5,6 +5,7 @@ provider "registry.terraform.io/scaleway/scaleway" {
   version     = "2.76.0"
   constraints = "~> 2.0"
   hashes = [
+    "h1:3RImo3Jf88dXcIqmBRuO/A85jAxrAQsvYa4zhVqW1tI=",
     "h1:s/x+BPxqMtVCqCZtK9QiHLq+AG+flSqXYM5KmuaYoJQ=",
     "zh:13b6790dca2c91c7478d6e9cd03d84713e0b0ec001c9923d3c93bd12a1f4152f",
     "zh:219582ef77ec6f27d2928684b95603b5a921001631f9eec68c14819fdbc1efea",
