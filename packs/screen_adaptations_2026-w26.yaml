@@ -1,0 +1,188 @@
+# screen_adaptations_2026-w26.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: screen_adaptations_2026-w26
+title: "The Book Was the Answer"
+theme: screen-adaptations
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-06-26
+leaderboard:
+  opens:  2026-06-26
+  closes: 2026-07-03
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A Hollywood producer who has refused a favour wakes in his bed beside the
+      severed head of his prized racehorse. Which 1972 film adapted from a Mario
+      Puzo novel stages that warning?
+    options:
+      - { id: a, text: "The Godfather", correct: true }
+      - { id: b, text: "Chinatown" }
+      - { id: c, text: "The French Connection" }
+      - { id: d, text: "Serpico" }
+    explanation: >
+      Studio chief Jack Woltz finds the head of his stallion Khartoum under the
+      sheets in The Godfather, the Corleones' answer to being told no. Puzo
+      co-wrote the screenplay with Francis Ford Coppola, keeping the novel's
+      most infamous threat intact.
+    entity: { tmdbId: 238, tmdbType: movie, title: "The Godfather", year: 1972 }
+    source: "Coppola, The Godfather (1972); Puzo, The Godfather (1969)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "You keep using that word. I do not think it means what you think it
+      means." In which 1987 film, adapted by William Goldman from his own novel,
+      is a swordsman correcting a man who keeps crying "Inconceivable"?
+    options:
+      - { id: a, text: "The Princess Bride", correct: true }
+      - { id: b, text: "Labyrinth" }
+      - { id: c, text: "Willow" }
+      - { id: d, text: "The NeverEnding Story" }
+    explanation: >
+      Inigo Montoya delivers the line to Vizzini in The Princess Bride. Goldman
+      wrote the 1973 novel and then the screenplay himself, one of the rare
+      cases where the adapter and the original author are the same hand.
+    entity: { tmdbId: 2493, tmdbType: movie, title: "The Princess Bride", year: 1987 }
+    source: "Reiner, The Princess Bride (1987); Goldman, The Princess Bride (1973)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      The Bridge on the River Kwai and Planet of the Apes were both adapted from
+      novels by the same French writer. Who?
+    options:
+      - { id: a, text: "Pierre Boulle", correct: true }
+      - { id: b, text: "Jules Verne" }
+      - { id: c, text: "Georges Simenon" }
+      - { id: d, text: "Albert Camus" }
+    explanation: >
+      Pierre Boulle wrote both Le Pont de la riviere Kwai and La Planete des
+      singes. He even holds a screenwriting Oscar for Bridge despite barely
+      speaking English, a credit that screened the blacklisted writers who
+      actually did the work.
+    source: "Boulle, Le Pont de la riviere Kwai (1952) and La Planete des singes (1963)."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these science fiction films were adapted from Philip K. Dick
+      stories. Which one came from an original screenplay instead?
+    options:
+      - { id: a, text: "Blade Runner" }
+      - { id: b, text: "Total Recall" }
+      - { id: c, text: "Minority Report" }
+      - { id: d, text: "Gattaca", correct: true }
+    explanation: >
+      Blade Runner drew on Do Androids Dream of Electric Sheep, Total Recall on
+      We Can Remember It for You Wholesale, and Minority Report on a Dick short
+      story. Gattaca was an original script by Andrew Niccol, with no Dick
+      source, so it is the outlier.
+    entity: { tmdbId: 782, tmdbType: movie, title: "Gattaca", year: 1997 }
+    source: "Niccol, Gattaca (1997); Philip K. Dick adaptation credits."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      The 1995 high-school comedy Clueless transplants the plot of a classic
+      novel to Beverly Hills, with its heroine renamed Cher. Which novel?
+    options:
+      - { id: a, text: "Emma", correct: true }
+      - { id: b, text: "Pride and Prejudice" }
+      - { id: c, text: "Sense and Sensibility" }
+      - { id: d, text: "Little Women" }
+    explanation: >
+      Amy Heckerling built Clueless on Jane Austen's Emma, recasting the
+      well-meaning matchmaker who misreads everyone around her as a Beverly
+      Hills teenager. The other three are real period favourites, but only Emma
+      maps onto Cher's misguided meddling.
+    source: "Heckerling, Clueless (1995); Austen, Emma (1815)."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Apocalypse Now (1979) relocates the journey upriver of which novella to
+      the Vietnam War?
+    options:
+      - { id: a, text: "Heart of Darkness", correct: true }
+      - { id: b, text: "Lord Jim" }
+      - { id: c, text: "The Naked and the Dead" }
+      - { id: d, text: "Catch-22" }
+    explanation: >
+      Coppola transplanted Joseph Conrad's Heart of Darkness to Southeast Asia,
+      keeping the voyage toward the unreachable Kurtz. Lord Jim is also Conrad,
+      which is the trap, but it is the wrong book.
+    source: "Coppola, Apocalypse Now (1979); Conrad, Heart of Darkness (1899)."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      One writer-director adapted Stephen King three times, for The Shawshank
+      Redemption, The Green Mile and The Mist. Who?
+    options:
+      - { id: a, text: "Frank Darabont", correct: true }
+      - { id: b, text: "Rob Reiner" }
+      - { id: c, text: "Brian De Palma" }
+      - { id: d, text: "Mick Garris" }
+    explanation: >
+      Frank Darabont built a run on King's prison and small-town stories, twice
+      drawing Best Picture nominations. Rob Reiner (Stand by Me, Misery) and
+      Mick Garris also filmed King, but only Darabont directed those three.
+    source: "Darabont adaptations of Stephen King: Shawshank (1994), The Green Mile (1999), The Mist (2007)."
+  - id: q8
+    type: production
+    difficulty: 2
+    prompt: >
+      Which 1975 blockbuster, from Peter Benchley's novel, was nearly wrecked by
+      a malfunctioning mechanical shark, pushing its director to hide the
+      monster and suggest it instead?
+    options:
+      - { id: a, text: "Jaws", correct: true }
+      - { id: b, text: "The Deep" }
+      - { id: c, text: "Orca" }
+      - { id: d, text: "Piranha" }
+    explanation: >
+      The pneumatic sharks built for Jaws, nicknamed Bruce, kept failing in the
+      salt water, so Steven Spielberg withheld the creature and let John
+      Williams' two-note motif carry the dread. The accident of necessity made
+      the film scarier.
+    entity: { tmdbId: 578, tmdbType: movie, title: "Jaws", year: 1975 }
+    source: "Spielberg, Jaws (1975); Benchley, Jaws (1974)."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      In which 1975 adaptation of a Ken Kesey novel does a silent giant smother
+      the lobotomised McMurphy out of mercy, then break out through a window?
+    options:
+      - { id: a, text: "One Flew Over the Cuckoo's Nest", correct: true }
+      - { id: b, text: "Cool Hand Luke" }
+      - { id: c, text: "The Snake Pit" }
+      - { id: d, text: "Awakenings" }
+    explanation: >
+      Chief Bromden ends One Flew Over the Cuckoo's Nest by smothering the
+      hollowed-out McMurphy, then hurls the hydrotherapy console through the
+      window and escapes, the freedom McMurphy never gets. Milos Forman's film
+      went on to sweep the five major Oscars.
+    entity: { tmdbId: 510, tmdbType: movie, title: "One Flew Over the Cuckoo's Nest", year: 1975 }
+    source: "Forman, One Flew Over the Cuckoo's Nest (1975); Kesey novel (1962)."
+  - id: q10
+    type: reception
+    difficulty: 2
+    prompt: >
+      Which 2003 adaptation of a Tolkien novel won every one of its eleven
+      Academy Award nominations, tying the record for most Oscars by a single
+      film?
+    options:
+      - { id: a, text: "The Lord of the Rings: The Return of the King", correct: true }
+      - { id: b, text: "Master and Commander: The Far Side of the World" }
+      - { id: c, text: "Cold Mountain" }
+      - { id: d, text: "The Last Samurai" }
+    explanation: >
+      The Return of the King went eleven for eleven at the Academy Awards,
+      matching Ben-Hur and Titanic for the most wins ever, and remains the only
+      fantasy film to take Best Picture. Its rivals that year went home largely
+      empty-handed.
+    entity: { tmdbId: 122, tmdbType: movie, title: "The Lord of the Rings: The Return of the King", year: 2003 }
+    source: "Jackson, The Return of the King (2003); 76th Academy Awards results."
