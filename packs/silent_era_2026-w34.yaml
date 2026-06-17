@@ -1,0 +1,181 @@
+# silent_era_2026-w34.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: silent_era_2026-w34
+title: "Before the Talkies"
+theme: silent-era
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-08-21
+leaderboard:
+  opens:  2026-08-21
+  closes: 2026-08-28
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A bespectacled young man dangles from the hands of a giant clock high above
+      a city street, the whole city traffic far below. Which 1923 comedy gives us
+      that image?
+    options:
+      - { id: a, text: "The Kid" }
+      - { id: b, text: "Safety Last!", correct: true }
+      - { id: c, text: "Modern Times" }
+      - { id: d, text: "The Cameraman" }
+    explanation: >
+      Harold Lloyd hangs from the clock in Safety Last!, the defining image of
+      silent comedy's daredevil stunts. Lloyd did much of the climb himself, with
+      a hand missing two fingers from an earlier prop accident.
+    entity: { tmdbId: 22596, tmdbType: movie, title: "Safety Last!", year: 1923 }
+    source: "Newmeyer/Taylor, Safety Last! (1923)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "Wait a minute, wait a minute, you ain't heard nothin' yet!" That spoken
+      line, a jolt in a mostly silent film, helped end the silent era. Which 1927
+      film?
+    options:
+      - { id: a, text: "Don Juan" }
+      - { id: b, text: "The Singing Fool" }
+      - { id: c, text: "Lights of New York" }
+      - { id: d, text: "The Jazz Singer", correct: true }
+    explanation: >
+      Al Jolson's ad-libbed line in The Jazz Singer was among the first
+      synchronised dialogue in a feature, and audiences understood at once that
+      silence was finished.
+    entity: { tmdbId: 939, tmdbType: movie, title: "The Jazz Singer", year: 1927 }
+    source: "Crosland, The Jazz Singer (1927)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      In 1919 Charlie Chaplin, Mary Pickford, Douglas Fairbanks and D. W.
+      Griffith joined forces to control their own films, founding which studio?
+    options:
+      - { id: a, text: "United Artists", correct: true }
+      - { id: b, text: "RKO" }
+      - { id: c, text: "Republic Pictures" }
+      - { id: d, text: "Monogram" }
+    explanation: >
+      The four founded United Artists so that the biggest stars and directors
+      could distribute their own work, free of the studios. One executive
+      reportedly groaned that the lunatics had taken over the asylum.
+    source: "Founding of United Artists, 1919."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these are Buster Keaton films. Which one starred Harold Lloyd
+      instead?
+    options:
+      - { id: a, text: "Sherlock Jr." }
+      - { id: b, text: "Steamboat Bill, Jr." }
+      - { id: c, text: "The Freshman", correct: true }
+      - { id: d, text: "Our Hospitality" }
+    explanation: >
+      Sherlock Jr., Steamboat Bill, Jr. and Our Hospitality are all Keaton. The
+      Freshman, in which an eager college boy bluffs his way onto the football
+      team, is Lloyd, so it is the odd one out.
+    entity: { tmdbId: 42359, tmdbType: movie, title: "The Freshman", year: 1925 }
+    source: "Newmeyer/Taylor, The Freshman (1925); Keaton filmography."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      Which 1902 French film, with its rocket lodged in the eye of the Man in the
+      Moon, is widely called the first science fiction film and an ancestor of
+      screen effects?
+    options:
+      - { id: a, text: "The Great Train Robbery" }
+      - { id: b, text: "Metropolis" }
+      - { id: c, text: "Nosferatu" }
+      - { id: d, text: "A Trip to the Moon", correct: true }
+    explanation: >
+      Georges Melies' A Trip to the Moon packed in trick photography, dissolves
+      and painted sets, the seed of fantasy and science fiction cinema. The Great
+      Train Robbery, a year later, did the same for the narrative chase.
+    entity: { tmdbId: 775, tmdbType: movie, title: "A Trip to the Moon", year: 1902 }
+    source: "Melies, A Trip to the Moon (1902)."
+  - id: q6
+    type: production
+    difficulty: 3
+    prompt: >
+      Which 1926 Buster Keaton film staged what is often called the most
+      expensive single shot of the silent era, a real locomotive plunging through
+      a burning bridge?
+    options:
+      - { id: a, text: "Wings" }
+      - { id: b, text: "The General", correct: true }
+      - { id: c, text: "Ben-Hur" }
+      - { id: d, text: "Intolerance" }
+    explanation: >
+      In The General, Keaton sent a genuine engine crashing through a collapsing
+      trestle into the river below, filmed in one take. The wreck lay in the
+      Oregon riverbed as a tourist attraction for years.
+    entity: { tmdbId: 961, tmdbType: movie, title: "The General", year: 1926 }
+    source: "Keaton/Bruckman, The General (1926)."
+  - id: q7
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      The 1925 Phantom of the Opera, with Lon Chaney's self-designed skull-like
+      makeup, was adapted from a novel by which French author?
+    options:
+      - { id: a, text: "Bram Stoker" }
+      - { id: b, text: "Mary Shelley" }
+      - { id: c, text: "Gaston Leroux", correct: true }
+      - { id: d, text: "Victor Hugo" }
+    explanation: >
+      Gaston Leroux wrote the novel. Chaney, the Man of a Thousand Faces, devised
+      the Phantom's makeup himself and kept it hidden for the unmasking. Hugo, the
+      trap, gave Chaney another role, the Hunchback.
+    source: "Julian, The Phantom of the Opera (1925); Leroux novel."
+  - id: q8
+    type: partnership
+    difficulty: 2
+    prompt: >
+      The slight, bowler-hatted Stan Laurel formed one of cinema's great comic
+      double acts, bridging silent and sound, with which heavyset partner?
+    options:
+      - { id: a, text: "Oliver Hardy", correct: true }
+      - { id: b, text: "Roscoe Arbuckle" }
+      - { id: c, text: "Harry Langdon" }
+      - { id: d, text: "Ben Turpin" }
+    explanation: >
+      Laurel and Hardy began teaming in the silent era and carried straight on
+      into sound, one of the few acts to survive the change. The other three were
+      solo silent comedians.
+    source: "Laurel and Hardy partnership."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      Which silent superstar, billed as the Great Lover, died suddenly in 1926 at
+      thirty-one, setting off mass public mourning and riots at his funeral?
+    options:
+      - { id: a, text: "Lon Chaney" }
+      - { id: b, text: "John Gilbert" }
+      - { id: c, text: "Douglas Fairbanks" }
+      - { id: d, text: "Rudolph Valentino", correct: true }
+    explanation: >
+      Rudolph Valentino's death from peritonitis brought enormous crowds into the
+      streets. John Gilbert, the trap, was the lover whose career instead fell
+      apart when sound arrived.
+    source: "Rudolph Valentino, died 1926."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      At the very first Academy Awards, which film won a one-time-only prize for
+      Unique and Artistic Picture, an award never given again?
+    options:
+      - { id: a, text: "Wings" }
+      - { id: b, text: "Sunrise: A Song of Two Humans", correct: true }
+      - { id: c, text: "The Crowd" }
+      - { id: d, text: "7th Heaven" }
+    explanation: >
+      The first ceremony split its top honour in two: Wings took Outstanding
+      Picture, while Murnau's Sunrise took Unique and Artistic Picture, a
+      category the Academy then abolished.
+    entity: { tmdbId: 631, tmdbType: movie, title: "Sunrise: A Song of Two Humans", year: 1927 }
+    source: "Murnau, Sunrise (1927); 1st Academy Awards."

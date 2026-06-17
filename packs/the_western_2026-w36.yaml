@@ -1,0 +1,178 @@
+# the_western_2026-w36.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: the_western_2026-w36
+title: "Once Upon the Frontier"
+theme: the-western
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-09-04
+leaderboard:
+  opens:  2026-09-04
+  closes: 2026-09-11
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A town marshal, deserted by the citizens he protects, waits alone as the
+      clock crawls toward noon and the killers' train. Which 1952 film unfolds
+      almost in real time?
+    options:
+      - { id: a, text: "High Noon", correct: true }
+      - { id: b, text: "3:10 to Yuma" }
+      - { id: c, text: "Rio Bravo" }
+      - { id: d, text: "The Gunfighter" }
+    explanation: >
+      Gary Cooper's Marshal Kane begs the town for help and gets none in High
+      Noon, the runtime ticking along with the story. Rio Bravo was made partly
+      as a rebuttal to its lawman who asks for aid.
+    entity: { tmdbId: 288, tmdbType: movie, title: "High Noon", year: 1952 }
+    source: "Zinnemann, High Noon (1952)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      Two outlaws, chased by a posse they cannot shake, keep muttering "Who are
+      those guys?" Which 1969 film?
+    options:
+      - { id: a, text: "Jeremiah Johnson" }
+      - { id: b, text: "The Outlaw Josey Wales" }
+      - { id: c, text: "Butch Cassidy and the Sundance Kid", correct: true }
+      - { id: d, text: "Little Big Man" }
+    explanation: >
+      Butch and Sundance repeat the line as the relentless super-posse trails
+      them across the West. William Goldman's script leaned on banter over
+      gunplay, and the line became its refrain.
+    entity: { tmdbId: 642, tmdbType: movie, title: "Butch Cassidy and the Sundance Kid", year: 1969 }
+    source: "Hill, Butch Cassidy and the Sundance Kid (1969)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      The Magnificent Seven and A Fistful of Dollars are Western reworkings of
+      films by which Japanese director?
+    options:
+      - { id: a, text: "Yasujiro Ozu" }
+      - { id: b, text: "Akira Kurosawa", correct: true }
+      - { id: c, text: "Kenji Mizoguchi" }
+      - { id: d, text: "Masaki Kobayashi" }
+    explanation: >
+      The Magnificent Seven remakes Seven Samurai, and A Fistful of Dollars lifts
+      Yojimbo so closely that Kurosawa sued and won. The samurai and the gunman
+      kept trading places across the Pacific.
+    source: "Kurosawa sources for the Western."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these westerns were directed by John Ford. Which was directed by
+      Howard Hawks?
+    options:
+      - { id: a, text: "Stagecoach" }
+      - { id: b, text: "Fort Apache" }
+      - { id: c, text: "The Man Who Shot Liberty Valance" }
+      - { id: d, text: "Rio Bravo", correct: true }
+    explanation: >
+      Stagecoach, Fort Apache and The Man Who Shot Liberty Valance are all Ford.
+      Rio Bravo is Hawks, his relaxed, hang-out answer to the lone-lawman western,
+      so it is the odd one out.
+    entity: { tmdbId: 301, tmdbType: movie, title: "Rio Bravo", year: 1959 }
+    source: "Hawks, Rio Bravo (1959); John Ford filmography."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      Clint Eastwood dedicated his 1992 western Unforgiven to "Sergio and Don,"
+      the two directors who shaped him. Sergio Leone was one. Who was the other?
+    options:
+      - { id: a, text: "Don Siegel", correct: true }
+      - { id: b, text: "Budd Boetticher" }
+      - { id: c, text: "Sam Peckinpah" }
+      - { id: d, text: "Sergio Corbucci" }
+    explanation: >
+      Don Siegel directed Eastwood in Dirty Harry and other films and taught him
+      lean, economical staging. Eastwood paired Siegel with Leone in the
+      dedication as the two mentors behind his own filmmaking.
+    source: "Eastwood's Unforgiven (1992) dedication."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      Both the 1957 and 2007 versions of 3:10 to Yuma were adapted from a short
+      story by which author, who also wrote the source for The Tall T and Hombre?
+    options:
+      - { id: a, text: "Louis L'Amour" }
+      - { id: b, text: "Larry McMurtry" }
+      - { id: c, text: "Elmore Leonard", correct: true }
+      - { id: d, text: "Zane Grey" }
+    explanation: >
+      Before the crime novels, Elmore Leonard wrote westerns, including the story
+      behind both 3:10 to Yuma films. His terse dialogue suited the genre as well
+      as it later suited the city.
+    source: "3:10 to Yuma (1957, 2007); Elmore Leonard short story."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Director Budd Boetticher made a lean run of 1950s westerns, the Ranown
+      cycle, with which stoic leading man?
+    options:
+      - { id: a, text: "Joel McCrea" }
+      - { id: b, text: "Audie Murphy" }
+      - { id: c, text: "Glenn Ford" }
+      - { id: d, text: "Randolph Scott", correct: true }
+    explanation: >
+      Boetticher and Randolph Scott made a series of spare, tough westerns,
+      including The Tall T and Ride Lonesome, named Ranown for producer Harry Joe
+      Brown and Scott. They are models of economy.
+    source: "Boetticher and Randolph Scott, the Ranown cycle."
+  - id: q8
+    type: production
+    difficulty: 2
+    prompt: >
+      Which 1974 western spoof broke a Hollywood taboo with a campfire scene of
+      cowboys eating beans and noisily breaking wind?
+    options:
+      - { id: a, text: "Support Your Local Sheriff!" }
+      - { id: b, text: "Blazing Saddles", correct: true }
+      - { id: c, text: "Cat Ballou" }
+      - { id: d, text: "City Slickers" }
+    explanation: >
+      Mel Brooks' Blazing Saddles staged the campfire flatulence as a sly jab at
+      the spotless cowboys of old Hollywood, who, the joke runs, lived on beans
+      and never once passed wind on screen.
+    entity: { tmdbId: 11072, tmdbType: movie, title: "Blazing Saddles", year: 1974 }
+    source: "Brooks, Blazing Saddles (1974)."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      John Wayne won his only competitive Oscar late in his career, playing the
+      one-eyed, hard-drinking marshal Rooster Cogburn. In which 1969 film?
+    options:
+      - { id: a, text: "True Grit", correct: true }
+      - { id: b, text: "The Shootist" }
+      - { id: c, text: "Rio Lobo" }
+      - { id: d, text: "Big Jake" }
+    explanation: >
+      True Grit brought Wayne his Best Actor award after four decades on screen.
+      The Shootist, the trap, was his actual final film, where he played a
+      gunfighter dying of cancer.
+    entity: { tmdbId: 17529, tmdbType: movie, title: "True Grit", year: 1969 }
+    source: "Hathaway, True Grit (1969); 42nd Academy Awards."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 1992 film became only the third western to win Best Picture, after
+      Cimarron and Dances with Wolves?
+    options:
+      - { id: a, text: "Tombstone" }
+      - { id: b, text: "Open Range" }
+      - { id: c, text: "Unforgiven", correct: true }
+      - { id: d, text: "Wyatt Earp" }
+    explanation: >
+      Eastwood's Unforgiven, a grim reckoning with the violence the genre once
+      glorified, took Best Picture and Best Director. Westerns almost never win
+      the top award, which made the result feel like a closing of the books.
+    entity: { tmdbId: 33, tmdbType: movie, title: "Unforgiven", year: 1992 }
+    source: "Eastwood, Unforgiven (1992); 65th Academy Awards."

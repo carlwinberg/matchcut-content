@@ -1,0 +1,183 @@
+# hitchcock_2026-w33.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: hitchcock_2026-w33
+title: "The Master of Suspense"
+theme: hitchcock
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-08-14
+leaderboard:
+  opens:  2026-08-14
+  closes: 2026-08-21
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A fleeing woman is stabbed to death in a motel shower, the murder told in
+      a flurry of quick cuts over shrieking violins. Which 1960 film?
+    options:
+      - { id: a, text: "Dressed to Kill" }
+      - { id: b, text: "Peeping Tom" }
+      - { id: c, text: "Psycho", correct: true }
+      - { id: d, text: "Repulsion" }
+    explanation: >
+      Marion Crane's shower murder in Psycho runs about forty seconds and some
+      fifty cuts, set to Bernard Herrmann's stabbing strings. Hitchcock shot it
+      so the knife never visibly touches flesh, yet audiences swear it does.
+    entity: { tmdbId: 539, tmdbType: movie, title: "Psycho", year: 1960 }
+    source: "Hitchcock, Psycho (1960)."
+  - id: q2
+    type: quote
+    difficulty: 3
+    prompt: >
+      "Two fellows meet accidentally... each one has somebody he'd like to get
+      rid of. Criss-cross." A charming stranger proposes a swap of murders in
+      which 1951 film?
+    options:
+      - { id: a, text: "Strangers on a Train", correct: true }
+      - { id: b, text: "Rope" }
+      - { id: c, text: "Dial M for Murder" }
+      - { id: d, text: "Suspicion" }
+    explanation: >
+      Bruno Antony pitches the perfect scheme to Guy Haines in Strangers on a
+      Train: each kills the other's target, so neither has a motive. The film
+      came from Patricia Highsmith's first novel.
+    entity: { tmdbId: 845, tmdbType: movie, title: "Strangers on a Train", year: 1951 }
+    source: "Hitchcock, Strangers on a Train (1951)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      Hitchcock relied on a regular team. Which collaborator designed the
+      spiralling, dreamlike title sequences for Vertigo, North by Northwest and
+      Psycho?
+    options:
+      - { id: a, text: "Edith Head" }
+      - { id: b, text: "Robert Burks" }
+      - { id: c, text: "George Tomasini" }
+      - { id: d, text: "Saul Bass", correct: true }
+    explanation: >
+      Saul Bass designed those graphic, unsettling titles. Edith Head dressed the
+      films, Robert Burks shot them and George Tomasini cut them, the rest of the
+      recurring crew.
+    source: "Saul Bass title designs for Hitchcock."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these are Hitchcock films. Which polished thriller was made by
+      Stanley Donen, and only nicknamed the best Hitchcock film Hitchcock never
+      made?
+    options:
+      - { id: a, text: "Notorious" }
+      - { id: b, text: "Charade", correct: true }
+      - { id: c, text: "Suspicion" }
+      - { id: d, text: "Spellbound" }
+    explanation: >
+      Notorious, Suspicion and Spellbound are all Hitchcock. Charade, with Cary
+      Grant and Audrey Hepburn, was Stanley Donen's, so close in tone that it is
+      forever compared to the master.
+    entity: { tmdbId: 4808, tmdbType: movie, title: "Charade", year: 1963 }
+    source: "Donen, Charade (1963)."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      Hitchcock remade one of his own British pictures as a bigger 1956
+      Hollywood production, this one ending with the song Que Sera, Sera. Which
+      film did he make twice?
+    options:
+      - { id: a, text: "The 39 Steps" }
+      - { id: b, text: "Sabotage" }
+      - { id: c, text: "The Man Who Knew Too Much", correct: true }
+      - { id: d, text: "The Lady Vanishes" }
+    explanation: >
+      Hitchcock first made The Man Who Knew Too Much in 1934, then remade it in
+      1956 with James Stewart and Doris Day. He told Truffaut the first was the
+      work of a talented amateur, the second of a professional.
+    entity: { tmdbId: 574, tmdbType: movie, title: "The Man Who Knew Too Much", year: 1956 }
+    source: "Hitchcock, The Man Who Knew Too Much (1956); 1934 original."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Hitchcock filmed Jamaica Inn and the story behind The Birds from the work
+      of which English author of gothic Cornish tales?
+    options:
+      - { id: a, text: "Daphne du Maurier", correct: true }
+      - { id: b, text: "Patricia Highsmith" }
+      - { id: c, text: "Cornell Woolrich" }
+      - { id: d, text: "Robert Bloch" }
+    explanation: >
+      Daphne du Maurier wrote both, as well as Rebecca. The other three also gave
+      Hitchcock source material, which is the trap, but the Cornish gothic is du
+      Maurier's.
+    source: "Daphne du Maurier sources for Hitchcock."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Which cool blonde starred in Dial M for Murder, Rear Window and To Catch a
+      Thief for Hitchcock, then left Hollywood to become a princess?
+    options:
+      - { id: a, text: "Ingrid Bergman" }
+      - { id: b, text: "Grace Kelly", correct: true }
+      - { id: c, text: "Kim Novak" }
+      - { id: d, text: "Tippi Hedren" }
+    explanation: >
+      Grace Kelly made three films with Hitchcock in quick succession, then
+      married Prince Rainier of Monaco in 1956 and retired from the screen at
+      twenty-six.
+    source: "Grace Kelly's films with Hitchcock."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Which 1954 Hitchcock film was shot entirely on one enormous courtyard set,
+      built on a Paramount soundstage so the audience sees only what the
+      housebound hero can see?
+    options:
+      - { id: a, text: "Rope" }
+      - { id: b, text: "Lifeboat" }
+      - { id: c, text: "Dial M for Murder" }
+      - { id: d, text: "Rear Window", correct: true }
+    explanation: >
+      Rear Window confines us to L. B. Jefferies' apartment and the courtyard
+      beyond, an entire block built indoors. Rope and Lifeboat are Hitchcock's
+      other single-space experiments, the traps here.
+    entity: { tmdbId: 567, tmdbType: movie, title: "Rear Window", year: 1954 }
+    source: "Hitchcock, Rear Window (1954)."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      Hitchcock was nominated five times for Best Director and never won. What
+      did the Academy hand him in 1968 instead, accepted with a famously terse
+      thank-you?
+    options:
+      - { id: a, text: "the Irving G. Thalberg Memorial Award", correct: true }
+      - { id: b, text: "an Honorary Oscar for Best Director" }
+      - { id: c, text: "the AFI Life Achievement Award" }
+      - { id: d, text: "the Cecil B. DeMille Award" }
+    explanation: >
+      The Academy gave Hitchcock the Thalberg Award, for a body of producing
+      work, never a competitive Oscar. He stepped up, said only a few words, and
+      sat down.
+    source: "40th Academy Awards; Hitchcock's Thalberg Award (1968)."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Only one Hitchcock film ever won Best Picture, his first Hollywood
+      production. Which?
+    options:
+      - { id: a, text: "Notorious" }
+      - { id: b, text: "Foreign Correspondent" }
+      - { id: c, text: "Rebecca", correct: true }
+      - { id: d, text: "Spellbound" }
+    explanation: >
+      Rebecca took Best Picture for 1940, though the award went to producer David
+      O. Selznick, not Hitchcock, who lost Director. It remains his only film to
+      win the top prize.
+    entity: { tmdbId: 223, tmdbType: movie, title: "Rebecca", year: 1940 }
+    source: "Hitchcock, Rebecca (1940); 13th Academy Awards."

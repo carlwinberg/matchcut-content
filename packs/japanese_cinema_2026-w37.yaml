@@ -1,0 +1,182 @@
+# japanese_cinema_2026-w37.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: japanese_cinema_2026-w37
+title: "The Films That Travelled West"
+theme: japanese-cinema
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-09-11
+leaderboard:
+  opens:  2026-09-11
+  closes: 2026-09-18
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A towering, atomic-breathing reptile rises from the sea to flatten Tokyo,
+      an open allegory for nuclear devastation. Which 1954 Japanese film launched
+      a long franchise?
+    options:
+      - { id: a, text: "Rodan" }
+      - { id: b, text: "Godzilla", correct: true }
+      - { id: c, text: "Mothra" }
+      - { id: d, text: "The Mysterians" }
+    explanation: >
+      Ishiro Honda's Godzilla turned the fresh trauma of the bomb and the Lucky
+      Dragon fallout incident into a city-crushing monster. Beneath the rubber
+      suit and miniatures lies one of the era's most serious films.
+    entity: { tmdbId: 1678, tmdbType: movie, title: "Godzilla", year: 1954 }
+    source: "Honda, Godzilla (1954)."
+  - id: q2
+    type: quote
+    difficulty: 3
+    prompt: >
+      "Isn't life disappointing?" "Yes, it is." Two women share that quiet
+      exchange in which 1953 Yasujiro Ozu film about ageing parents and their
+      neglectful grown children?
+    options:
+      - { id: a, text: "Late Spring" }
+      - { id: b, text: "Floating Weeds" }
+      - { id: c, text: "An Autumn Afternoon" }
+      - { id: d, text: "Tokyo Story", correct: true }
+    explanation: >
+      The line lands near the end of Tokyo Story, after the visiting parents have
+      been gently shuffled aside. Ozu states the film's whole melancholy in a few
+      plain words.
+    entity: { tmdbId: 18148, tmdbType: movie, title: "Tokyo Story", year: 1953 }
+    source: "Ozu, Tokyo Story (1953)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      Yasujiro Ozu is famous for placing his camera very low, around three feet
+      off the floor, at the eye level of a person kneeling. What is this called?
+    options:
+      - { id: a, text: "the tatami-level shot", correct: true }
+      - { id: b, text: "the long take" }
+      - { id: c, text: "deep focus" }
+      - { id: d, text: "the whip pan" }
+    explanation: >
+      The tatami-level shot puts the viewer down on the mat with the characters,
+      the still, low vantage that gives Ozu's domestic dramas their calm,
+      formal feel.
+    source: "Ozu's tatami-level camera."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these are films by Akira Kurosawa. Which was directed by Kenji
+      Mizoguchi?
+    options:
+      - { id: a, text: "Ikiru" }
+      - { id: b, text: "Throne of Blood" }
+      - { id: c, text: "Ugetsu", correct: true }
+      - { id: d, text: "Drunken Angel" }
+    explanation: >
+      Ikiru, Throne of Blood and Drunken Angel are all Kurosawa. Ugetsu, a ghostly
+      tale of a potter led astray in wartime, is Mizoguchi, so it is the outlier.
+    entity: { tmdbId: 14696, tmdbType: movie, title: "Ugetsu", year: 1953 }
+    source: "Mizoguchi, Ugetsu (1953); Kurosawa filmography."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      George Lucas has said Star Wars borrowed its two bickering low-life
+      narrators and other ideas from which 1958 Akira Kurosawa film?
+    options:
+      - { id: a, text: "Sanjuro" }
+      - { id: b, text: "The Hidden Fortress", correct: true }
+      - { id: c, text: "Stray Dog" }
+      - { id: d, text: "Red Beard" }
+    explanation: >
+      The Hidden Fortress follows two squabbling peasants escorting a hidden
+      princess and a general, a structure Lucas reshaped into R2-D2 and C-3PO. He
+      has named it among his clearest influences.
+    entity: { tmdbId: 1059, tmdbType: movie, title: "The Hidden Fortress", year: 1958 }
+    source: "Kurosawa, The Hidden Fortress (1958); Lucas on Star Wars."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      Kurosawa's Throne of Blood and Ran transpose two tragedies, Macbeth and
+      King Lear, of which playwright to feudal Japan?
+    options:
+      - { id: a, text: "Anton Chekhov" }
+      - { id: b, text: "Henrik Ibsen" }
+      - { id: c, text: "Sophocles" }
+      - { id: d, text: "William Shakespeare", correct: true }
+    explanation: >
+      Throne of Blood reworks Macbeth on a fog-bound mountain, and Ran turns King
+      Lear into a warlord dividing his domain among three sons. Kurosawa found in
+      Shakespeare a frame for Japanese tragedy.
+    source: "Kurosawa's Shakespeare adaptations."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Akira Kurosawa made sixteen films with which commanding actor, from Drunken
+      Angel to Yojimbo, before a lasting estrangement ended the partnership?
+    options:
+      - { id: a, text: "Takashi Shimura" }
+      - { id: b, text: "Tatsuya Nakadai" }
+      - { id: c, text: "Toshiro Mifune", correct: true }
+      - { id: d, text: "Masayuki Mori" }
+    explanation: >
+      Toshiro Mifune was Kurosawa's great leading man for sixteen films, the
+      restless energy at the centre of the samurai pictures, until the two parted
+      ways after Red Beard and never worked together again.
+    source: "Kurosawa and Mifune collaboration."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Which 1965 anthology of ghost stories was shot entirely on vast
+      hand-painted soundstage sets with eerie artificial skies, and won a Special
+      Jury Prize at Cannes?
+    options:
+      - { id: a, text: "Kwaidan", correct: true }
+      - { id: b, text: "Onibaba" }
+      - { id: c, text: "Kuroneko" }
+      - { id: d, text: "Jigoku" }
+    explanation: >
+      Masaki Kobayashi built whole stylised worlds indoors for Kwaidan, painting
+      skies with giant eyes and stretching the four tales to a stately length.
+      The artifice is the point, dreamlike rather than real.
+    entity: { tmdbId: 30959, tmdbType: movie, title: "Kwaidan", year: 1965 }
+    source: "Kobayashi, Kwaidan (1965)."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      In which 1962 Masaki Kobayashi film does a destitute ronin arrive at a
+      clan's gate asking to commit ritual suicide, his true aim a devastating
+      indictment of samurai honour?
+    options:
+      - { id: a, text: "The Sword of Doom" }
+      - { id: b, text: "Samurai Rebellion" }
+      - { id: c, text: "Sanjuro" }
+      - { id: d, text: "Harakiri", correct: true }
+    explanation: >
+      Harakiri uses the old ronin's request to peel back the cruelty and
+      hypocrisy beneath the samurai code. What begins as a formal ceremony becomes
+      a quiet, scorching act of vengeance.
+    entity: { tmdbId: 14537, tmdbType: movie, title: "Harakiri", year: 1962 }
+    source: "Kobayashi, Harakiri (1962)."
+  - id: q10
+    type: reception
+    difficulty: 2
+    prompt: >
+      Which 1950 Kurosawa film, telling one crime through four contradictory
+      accounts, won the Golden Lion at Venice and an honorary Oscar, opening the
+      West to Japanese cinema?
+    options:
+      - { id: a, text: "Gate of Hell" }
+      - { id: b, text: "Rashomon", correct: true }
+      - { id: c, text: "Seven Samurai" }
+      - { id: d, text: "Ikiru" }
+    explanation: >
+      Rashomon stunned the 1951 Venice festival and led to a wave of Western
+      interest in Japanese film. Its name became shorthand for a story told from
+      irreconcilable points of view.
+    entity: { tmdbId: 548, tmdbType: movie, title: "Rashomon", year: 1950 }
+    source: "Kurosawa, Rashomon (1950); Venice 1951 and honorary Oscar."

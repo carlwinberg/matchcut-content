@@ -1,0 +1,178 @@
+# mgm_musicals_2026-w35.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: mgm_musicals_2026-w35
+title: "That's Entertainment"
+theme: mgm-musicals
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-08-28
+leaderboard:
+  opens:  2026-08-28
+  closes: 2026-09-04
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A man in a soaked suit swings around a lamppost and splashes through
+      puddles, singing in a downpour out of sheer joy. Which 1952 MGM musical?
+    options:
+      - { id: a, text: "Easter Parade" }
+      - { id: b, text: "Top Hat" }
+      - { id: c, text: "42nd Street" }
+      - { id: d, text: "Singin' in the Rain", correct: true }
+    explanation: >
+      Gene Kelly performs the title number of Singin' in the Rain on a studio
+      street drenched by sprinklers, reportedly running a high fever as he
+      filmed. The umbrella and lamppost have been imitated ever since.
+    entity: { tmdbId: 872, tmdbType: movie, title: "Singin' in the Rain", year: 1952 }
+    source: "Kelly/Donen, Singin' in the Rain (1952)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "Toto, I've a feeling we're not in Kansas anymore." A girl says it on
+      stepping into a Technicolor land in which 1939 MGM musical?
+    options:
+      - { id: a, text: "Easter Parade" }
+      - { id: b, text: "The Wizard of Oz", correct: true }
+      - { id: c, text: "The Wiz" }
+      - { id: d, text: "Babes in Arms" }
+    explanation: >
+      Dorothy says it to her dog as the film bursts from sepia Kansas into the
+      colour of Oz, in The Wizard of Oz. The switch from black and white to
+      Technicolor is the moment the picture takes flight.
+    entity: { tmdbId: 630, tmdbType: movie, title: "The Wizard of Oz", year: 1939 }
+    source: "Fleming, The Wizard of Oz (1939, MGM)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      Singin' in the Rain, An American in Paris and The Band Wagon all came from
+      one celebrated MGM production unit, named for its producer. Which?
+    options:
+      - { id: a, text: "the Loew Unit" }
+      - { id: b, text: "the Thalberg Unit" }
+      - { id: c, text: "the Freed Unit", correct: true }
+      - { id: d, text: "the Mayer Unit" }
+    explanation: >
+      Arthur Freed, a songwriter turned producer, ran the unit that made MGM's
+      greatest musicals, gathering Kelly, Minnelli, Comden and Green and the rest
+      under one roof.
+    source: "The Freed Unit at MGM."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these MGM musicals starred Gene Kelly. Which one starred Fred
+      Astaire instead?
+    options:
+      - { id: a, text: "The Band Wagon", correct: true }
+      - { id: b, text: "On the Town" }
+      - { id: c, text: "Anchors Aweigh" }
+      - { id: d, text: "Brigadoon" }
+    explanation: >
+      Kelly led On the Town, Anchors Aweigh and Brigadoon. The Band Wagon, with
+      its Girl Hunt ballet, was Astaire's, so it is the outlier.
+    entity: { tmdbId: 29376, tmdbType: movie, title: "The Band Wagon", year: 1953 }
+    source: "Minnelli, The Band Wagon (1953); Kelly filmography."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      Gene Kelly's athletic, ground-level dancing was a deliberate contrast to
+      the top-hatted elegance of which earlier star, the standard every MGM
+      hoofer was measured against?
+    options:
+      - { id: a, text: "Bill Robinson" }
+      - { id: b, text: "Donald O'Connor" }
+      - { id: c, text: "Cyd Charisse" }
+      - { id: d, text: "Fred Astaire", correct: true }
+    explanation: >
+      Astaire set the template of effortless white-tie grace; Kelly answered it
+      with a muscular, everyman style in sailor suits and rolled sleeves. The two
+      approaches define the era between them.
+    source: "Astaire and Kelly contrasting styles."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Gigi (1958), itself a Best Picture winner, was adapted from a novella by
+      which French author?
+    options:
+      - { id: a, text: "Guy de Maupassant" }
+      - { id: b, text: "Colette", correct: true }
+      - { id: c, text: "Marcel Proust" }
+      - { id: d, text: "Emile Zola" }
+    explanation: >
+      Colette wrote Gigi, about a girl groomed to be a courtesan who instead
+      wins a marriage. Lerner and Loewe set it to song for Minnelli, fresh off
+      My Fair Lady on stage.
+    source: "Minnelli, Gigi (1958); Colette novella."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Gene Kelly co-directed Singin' in the Rain and On the Town with which
+      partner, his frequent collaborator behind the camera?
+    options:
+      - { id: a, text: "Stanley Donen", correct: true }
+      - { id: b, text: "Vincente Minnelli" }
+      - { id: c, text: "Busby Berkeley" }
+      - { id: d, text: "Charles Walters" }
+    explanation: >
+      Kelly and Stanley Donen shared the director's chair on both, blending
+      Kelly's choreography with Donen's command of the camera. Minnelli, the
+      trap, directed Kelly elsewhere but not these.
+    source: "Kelly and Donen co-directing credits."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Which 1954 MGM musical features an acrobatic barn-raising dance that breaks
+      into a brawl, choreographed by Michael Kidd?
+    options:
+      - { id: a, text: "Kiss Me Kate" }
+      - { id: b, text: "Brigadoon" }
+      - { id: c, text: "Seven Brides for Seven Brothers", correct: true }
+      - { id: d, text: "Calamity Jane" }
+    explanation: >
+      Kidd turned the barn raising in Seven Brides for Seven Brothers into a
+      competitive dance of leaps and axe-handle vaults, performed by trained
+      dancers doubling as frontier brothers. It is one of the great athletic set
+      pieces of the genre.
+    entity: { tmdbId: 16563, tmdbType: movie, title: "Seven Brides for Seven Brothers", year: 1954 }
+    source: "Donen, Seven Brides for Seven Brothers (1954); Michael Kidd choreography."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      Which beloved MGM musical star was put on a punishing studio regime of
+      pills as a teenager to control her weight and energy, a practice central to
+      her later tragedy?
+    options:
+      - { id: a, text: "Debbie Reynolds" }
+      - { id: b, text: "Judy Garland", correct: true }
+      - { id: c, text: "Ann Miller" }
+      - { id: d, text: "Leslie Caron" }
+    explanation: >
+      Judy Garland was given uppers and downers by the studio as a young
+      contract player, a routine she never fully escaped. Her MGM stardom and its
+      cost are inseparable in her story.
+    source: "Judy Garland at MGM."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 1951 MGM musical, ending in a seventeen-minute ballet, won the Best
+      Picture Oscar, a rare top prize for the genre?
+    options:
+      - { id: a, text: "Meet Me in St. Louis" }
+      - { id: b, text: "Gigi" }
+      - { id: c, text: "Brigadoon" }
+      - { id: d, text: "An American in Paris", correct: true }
+    explanation: >
+      An American in Paris closed on a lavish dance set to Gershwin and evoking
+      French painters, and took Best Picture. Singin' in the Rain, the more
+      beloved film today, was not even nominated for the top award.
+    entity: { tmdbId: 2769, tmdbType: movie, title: "An American in Paris", year: 1951 }
+    source: "Minnelli, An American in Paris (1951); 24th Academy Awards."
