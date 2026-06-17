@@ -1,0 +1,196 @@
+# pre_code_hollywood_2026-w25.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: pre_code_hollywood_2026-w25
+title: "Before the Code Came Down"
+theme: pre-code-hollywood
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-06-19
+leaderboard:
+  opens:  2026-06-19
+  closes: 2026-06-26
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      Over breakfast, a snarling gangster grinds half a grapefruit into his
+      girlfriend's face. Which 1931 Warner Bros film made James Cagney a star
+      with that moment?
+    options:
+      - { id: a, text: "The Public Enemy", correct: true }
+      - { id: b, text: "Little Caesar" }
+      - { id: c, text: "Scarface" }
+      - { id: d, text: "The Roaring Twenties" }
+    explanation: >
+      William Wellman's The Public Enemy shoves the grapefruit into Mae Clarke's
+      face, and the casual cruelty did the trick: Cagney, originally cast in the
+      smaller role, was promoted to the lead during production. The Roaring
+      Twenties is the wrong era, made in 1939 once the Code was in force.
+    entity: { tmdbId: 17687, tmdbType: movie, title: "The Public Enemy", year: 1931 }
+    source: "Wellman, The Public Enemy (1931, Warner Bros)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "Mother of mercy, is this the end of Rico?" Which 1931 film closes on its
+      fallen mobster gasping that line in a gutter?
+    options:
+      - { id: a, text: "Little Caesar", correct: true }
+      - { id: b, text: "The Public Enemy" }
+      - { id: c, text: "Angels with Dirty Faces" }
+      - { id: d, text: "The Petrified Forest" }
+    explanation: >
+      Edward G. Robinson's Caesar Enrico Bandello dies behind a billboard in
+      Little Caesar, and the line became the template for every gangster who
+      rose fast and fell hard. It is often misremembered as ending with "Rico?"
+      alone, but the full sentence is the famous one.
+    entity: { tmdbId: 27899, tmdbType: movie, title: "Little Caesar", year: 1931 }
+    source: "LeRoy, Little Caesar (1931, Warner Bros)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      42nd Street, Gold Diggers of 1933 and Footlight Parade all share one
+      creative hand: the kaleidoscopic overhead dance numbers. Whose?
+    options:
+      - { id: a, text: "Busby Berkeley", correct: true }
+      - { id: b, text: "Fred Astaire" }
+      - { id: c, text: "Hermes Pan" }
+      - { id: d, text: "Bob Fosse" }
+    explanation: >
+      Busby Berkeley staged all three 1933 Warner Bros musicals, arranging
+      chorus girls into the blooming geometric patterns shot from directly
+      above that became his signature. Hermes Pan and Fred Astaire were the
+      RKO team; Bob Fosse belonged to a later generation entirely.
+    source: "Warner Bros musicals of 1933; Berkeley choreography credits."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these pre-Code films headlined Barbara Stanwyck. Which one
+      starred Jean Harlow instead?
+    options:
+      - { id: a, text: "Night Nurse" }
+      - { id: b, text: "Baby Face" }
+      - { id: c, text: "Ladies of Leisure" }
+      - { id: d, text: "Red-Headed Woman", correct: true }
+    explanation: >
+      Stanwyck carried Night Nurse, Baby Face and Ladies of Leisure, three of
+      the boldest woman-centred films of the era. Red-Headed Woman was Harlow's
+      vehicle, written by Anita Loos as a comedy about a gold-digger who gets
+      away with everything, which is exactly the kind of unpunished sin the
+      Code would soon forbid.
+    entity: { tmdbId: 77966, tmdbType: movie, title: "Red-Headed Woman", year: 1932 }
+    source: "Conway, Red-Headed Woman (1932, MGM); Stanwyck filmography."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      A 1932 gangster picture loosely modelled on Al Capone was remade in 1983
+      with Al Pacino as a Cuban refugee in Miami. Name the 1932 original.
+    options:
+      - { id: a, text: "Scarface", correct: true }
+      - { id: b, text: "The Public Enemy" }
+      - { id: c, text: "Little Caesar" }
+      - { id: d, text: "Quick Millions" }
+    explanation: >
+      Howard Hawks directed Scarface for producer Howard Hughes, subtitled The
+      Shame of a Nation to placate censors who held it back for months. Brian
+      De Palma's 1983 Scarface kept the rise-and-fall shape and the doomed
+      sibling bond while moving the story to the cocaine trade.
+    entity: { tmdbId: 877, tmdbType: movie, title: "Scarface", year: 1932 }
+    source: "Hawks, Scarface (1932); De Palma, Scarface (1983)."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Mae West adapted She Done Him Wrong (1933) from her own scandalous
+      Broadway hit. What was the stage play called?
+    options:
+      - { id: a, text: "Diamond Lil", correct: true }
+      - { id: b, text: "Sex" }
+      - { id: c, text: "The Constant Sinner" }
+      - { id: d, text: "Klondike Annie" }
+    explanation: >
+      West's 1928 play Diamond Lil became She Done Him Wrong, with the heroine
+      renamed Lady Lou. Sex and The Constant Sinner were other West stage works,
+      and Klondike Annie was a later film of hers, so the trap is that all four
+      are genuinely West titles.
+    source: "West, Diamond Lil (Broadway, 1928); Sherman, She Done Him Wrong (1933)."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Marlene Dietrich and her director made a run of seven features draped in
+      smoke and shadow. Which 1932 film, set aboard a train through a China in
+      civil war, is one of theirs?
+    options:
+      - { id: a, text: "Shanghai Express", correct: true }
+      - { id: b, text: "Queen Christina" }
+      - { id: c, text: "Trouble in Paradise" }
+      - { id: d, text: "Red Dust" }
+    explanation: >
+      Josef von Sternberg directed Dietrich in Shanghai Express, the peak of a
+      partnership that ran from Morocco to The Devil Is a Woman. Queen Christina
+      was Garbo and Mamoulian, Trouble in Paradise was Lubitsch, and Red Dust
+      paired Gable with Harlow, so none of the distractors is a Sternberg and
+      Dietrich film.
+    entity: { tmdbId: 875, tmdbType: movie, title: "Shanghai Express", year: 1932 }
+    source: "von Sternberg, Shanghai Express (1932, Paramount)."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Which 1934 jungle adventure included an underwater nude swim, performed
+      by an Olympic swimmer doubling the leading lady, that censors later cut
+      from the film?
+    options:
+      - { id: a, text: "Tarzan and His Mate", correct: true }
+      - { id: b, text: "King Kong" }
+      - { id: c, text: "Trader Horn" }
+      - { id: d, text: "The Most Dangerous Game" }
+    explanation: >
+      In Tarzan and His Mate, Maureen O'Sullivan's Jane swims nude in a sequence
+      doubled by Olympic champion Josephine McKim. Three versions were prepared
+      for different censor boards, and the nude cut was suppressed for decades
+      before restoration brought it back.
+    entity: { tmdbId: 18994, tmdbType: movie, title: "Tarzan and His Mate", year: 1934 }
+    source: "Gibbons/Conway, Tarzan and His Mate (1934, MGM)."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      A wronged man, now a hunted fugitive, edges back into the dark. Asked
+      "How do you live?" he whispers "I steal" and is gone. Which 1932 film
+      ends on that?
+    options:
+      - { id: a, text: "I Am a Fugitive from a Chain Gang", correct: true }
+      - { id: b, text: "20,000 Years in Sing Sing" }
+      - { id: c, text: "The Big House" }
+      - { id: d, text: "Hell's Highway" }
+    explanation: >
+      Mervyn LeRoy's I Am a Fugitive from a Chain Gang, with Paul Muni as a
+      veteran ground down by a brutal penal system, fades to black on that
+      exchange. A studio power cut on set reportedly produced the darkness by
+      accident, and they kept it, leaving the bleakest of pre-Code endings.
+    entity: { tmdbId: 29740, tmdbType: movie, title: "I Am a Fugitive from a Chain Gang", year: 1932 }
+    source: "LeRoy, I Am a Fugitive from a Chain Gang (1932, Warner Bros)."
+  - id: q10
+    type: reception
+    difficulty: 2
+    prompt: >
+      Released early in 1934, which film became the first ever to sweep all
+      five major Academy Awards: Picture, Director, Actor, Actress and
+      Screenplay?
+    options:
+      - { id: a, text: "It Happened One Night", correct: true }
+      - { id: b, text: "Grand Hotel" }
+      - { id: c, text: "Cavalcade" }
+      - { id: d, text: "The Thin Man" }
+    explanation: >
+      Frank Capra's It Happened One Night took all five top Oscars, a feat only
+      two films have matched since. It slipped out before the Production Code
+      was strictly enforced that July, so its runaway-heiress romance still
+      carries a pre-Code lightness about sex and class.
+    entity: { tmdbId: 3078, tmdbType: movie, title: "It Happened One Night", year: 1934 }
+    source: "Capra, It Happened One Night (1934); 7th Academy Awards results."

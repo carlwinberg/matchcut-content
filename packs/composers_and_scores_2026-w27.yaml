@@ -1,0 +1,191 @@
+# composers_and_scores_2026-w27.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: composers_and_scores_2026-w27
+title: "The People Who Wrote the Sound"
+theme: composers-and-scores
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-07-03
+leaderboard:
+  opens:  2026-07-03
+  closes: 2026-07-10
+questions:
+  - id: q1
+    type: scene
+    difficulty: 2
+    prompt: >
+      Scientists answer an alien craft not with words but with a five-note
+      musical phrase, played back and forth until it becomes a duet. Which 1977
+      film builds first contact on those notes?
+    options:
+      - { id: a, text: "Close Encounters of the Third Kind", correct: true }
+      - { id: b, text: "Contact" }
+      - { id: c, text: "The Day the Earth Stood Still" }
+      - { id: d, text: "Arrival" }
+    explanation: >
+      Steven Spielberg and John Williams worked the five-tone motif of Close
+      Encounters of the Third Kind into the plot itself, so the score is not
+      decoration but the language of the meeting. Williams tested hundreds of
+      combinations before settling on those five notes.
+    entity: { tmdbId: 840, tmdbType: movie, title: "Close Encounters of the Third Kind", year: 1977 }
+    source: "Spielberg, Close Encounters of the Third Kind (1977)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "There are simply too many notes. Just cut a few and it will be perfect."
+      An emperor offers that critique in which 1984 film about a composer?
+    options:
+      - { id: a, text: "Amadeus", correct: true }
+      - { id: b, text: "Immortal Beloved" }
+      - { id: c, text: "Impromptu" }
+      - { id: d, text: "A Song to Remember" }
+    explanation: >
+      Emperor Joseph II fumbles the verdict to Mozart's face in Amadeus, the
+      complaint of a man out of his depth. Milos Forman's film, told through the
+      jealous Salieri, leans almost entirely on Mozart's own music for its
+      score.
+    entity: { tmdbId: 279, tmdbType: movie, title: "Amadeus", year: 1984 }
+    source: "Forman, Amadeus (1984)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      La Strada, La Dolce Vita, 8 and a half, and Amarcord were all scored by
+      the same composer, the constant musical voice of Federico Fellini. Who?
+    options:
+      - { id: a, text: "Nino Rota", correct: true }
+      - { id: b, text: "Ennio Morricone" }
+      - { id: c, text: "Riz Ortolani" }
+      - { id: d, text: "Pino Donaggio" }
+    explanation: >
+      Nino Rota scored nearly all of Fellini's films across a partnership of
+      almost thirty years. The other three are real Italian film composers, but
+      none was Fellini's regular hand.
+    source: "Rota scores for Fellini: La Strada (1954), La Dolce Vita (1960), 8 and a half (1963), Amarcord (1973)."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these films were scored by John Williams. Which one was not?
+    options:
+      - { id: a, text: "Star Wars" }
+      - { id: b, text: "Superman" }
+      - { id: c, text: "Jurassic Park" }
+      - { id: d, text: "Gladiator", correct: true }
+    explanation: >
+      Williams wrote the themes for Star Wars, Superman and Jurassic Park.
+      Gladiator was scored by Hans Zimmer with Lisa Gerrard, whose wordless
+      vocals define its sound, so it is the outlier.
+    entity: { tmdbId: 98, tmdbType: movie, title: "Gladiator", year: 2000 }
+    source: "Zimmer and Gerrard, Gladiator (2000); Williams score credits."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      John Williams' habit of giving each character a recurring musical theme,
+      as with the Imperial March, revives a technique from nineteenth-century
+      opera. Which composer is most associated with originating it?
+    options:
+      - { id: a, text: "Richard Wagner", correct: true }
+      - { id: b, text: "Giuseppe Verdi" }
+      - { id: c, text: "Pyotr Ilyich Tchaikovsky" }
+      - { id: d, text: "Johannes Brahms" }
+    explanation: >
+      The leitmotif, a short theme tied to a character or idea and varied as the
+      drama turns, is most associated with Richard Wagner's operas, above all
+      the Ring cycle. Film scoring inherited the device, and Williams is its
+      most famous modern practitioner.
+    source: "Leitmotif technique in Wagner's Ring cycle; standard film-music scholarship."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      Leonard Bernstein's music powers which 1961 film, adapted from a Broadway
+      musical that itself relocated Romeo and Juliet to warring New York street
+      gangs?
+    options:
+      - { id: a, text: "West Side Story", correct: true }
+      - { id: b, text: "Guys and Dolls" }
+      - { id: c, text: "On the Town" }
+      - { id: d, text: "The Music Man" }
+    explanation: >
+      West Side Story turns the feuding houses of Verona into the Jets and the
+      Sharks, set to Bernstein's score and Stephen Sondheim's lyrics. On the
+      Town is also Bernstein, which is the trap, but it is not the Shakespeare
+      reworking.
+    entity: { tmdbId: 1725, tmdbType: movie, title: "West Side Story", year: 1961 }
+    source: "Wise and Robbins, West Side Story (1961); Bernstein and Sondheim stage musical (1957)."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Bernard Herrmann scored some of Hitchcock's greatest films, then the
+      partnership shattered when Hitchcock threw out his score for which 1966
+      Cold War thriller?
+    options:
+      - { id: a, text: "Torn Curtain", correct: true }
+      - { id: b, text: "Marnie" }
+      - { id: c, text: "Frenzy" }
+      - { id: d, text: "Topaz" }
+    explanation: >
+      Under studio pressure for something more commercial, Hitchcock rejected
+      Herrmann's recorded score for Torn Curtain, and the two never worked
+      together again. Marnie had been their last completed collaboration; Frenzy
+      and Topaz were scored by other hands.
+    entity: { tmdbId: 5780, tmdbType: movie, title: "Torn Curtain", year: 1966 }
+    source: "Hitchcock and Herrmann split over Torn Curtain (1966); Steven Smith, A Heart at Fire's Center."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      The entire score of which 1949 thriller was performed solo on a zither by
+      Anton Karas, whom the director had discovered playing in a Vienna wine
+      tavern?
+    options:
+      - { id: a, text: "The Third Man", correct: true }
+      - { id: b, text: "Notorious" }
+      - { id: c, text: "The Maltese Falcon" }
+      - { id: d, text: "Odd Man Out" }
+    explanation: >
+      Carol Reed heard Anton Karas at a Vienna heuriger and built the whole
+      score of The Third Man around his solo zither. The Harry Lime Theme
+      became an international hit and made Karas famous overnight.
+    entity: { tmdbId: 1092, tmdbType: movie, title: "The Third Man", year: 1949 }
+    source: "Reed, The Third Man (1949); Anton Karas zither score."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      Gabriel Yared spent more than a year scoring which 2004 historical epic,
+      only for his music to be junked after a test screening and replaced by
+      James Horner in a matter of weeks?
+    options:
+      - { id: a, text: "Troy", correct: true }
+      - { id: b, text: "Alexander" }
+      - { id: c, text: "Kingdom of Heaven" }
+      - { id: d, text: "King Arthur" }
+    explanation: >
+      After a poor test screening, the makers of Troy discarded Yared's
+      completed score weeks before release and had James Horner write a
+      replacement at speed. Yared later released his rejected version, widely
+      admired by score enthusiasts, on its own.
+    entity: { tmdbId: 652, tmdbType: movie, title: "Troy", year: 2004 }
+    source: "Petersen, Troy (2004); Yared score rejected and replaced by Horner."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      After decades of nominations and a 2007 honorary award, Ennio Morricone
+      finally won a competitive Oscar for scoring which 2015 Tarantino western?
+    options:
+      - { id: a, text: "The Hateful Eight", correct: true }
+      - { id: b, text: "Django Unchained" }
+      - { id: c, text: "Once Upon a Time in Hollywood" }
+      - { id: d, text: "Kill Bill: Volume 1" }
+    explanation: >
+      Morricone won Best Original Score for The Hateful Eight, his first
+      competitive Oscar at eighty-seven after five earlier nominations and an
+      honorary statuette. He had contributed only existing tracks to Django
+      Unchained, not an original score.
+    entity: { tmdbId: 273248, tmdbType: movie, title: "The Hateful Eight", year: 2015 }
+    source: "Tarantino, The Hateful Eight (2015); 88th Academy Awards, Best Original Score."
