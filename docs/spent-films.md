@@ -47,6 +47,33 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Killers (1946) — tmdbId 14638 [q6]
 - The Maltese Falcon (1941) — tmdbId 963 [q2]
 
+## hitchcock_2026-w33
+
+- Charade (1963) — tmdbId 4808 [q4]
+- Psycho (1960) — tmdbId 539 [q1]
+- Rear Window (1954) — tmdbId 567 [q8]
+- Rebecca (1940) — tmdbId 223 [q10]
+- Strangers on a Train (1951) — tmdbId 845 [q2]
+- The Man Who Knew Too Much (1956) — tmdbId 574 [q5]
+
+## japanese_cinema_2026-w37
+
+- Godzilla (1954) — tmdbId 1678 [q1]
+- Harakiri (1962) — tmdbId 14537 [q9]
+- Kwaidan (1965) — tmdbId 30959 [q8]
+- Rashomon (1950) — tmdbId 548 [q10]
+- The Hidden Fortress (1958) — tmdbId 1059 [q5]
+- Tokyo Story (1953) — tmdbId 18148 [q2]
+- Ugetsu (1953) — tmdbId 14696 [q4]
+
+## mgm_musicals_2026-w35
+
+- An American in Paris (1951) — tmdbId 2769 [q10]
+- Seven Brides for Seven Brothers (1954) — tmdbId 16563 [q8]
+- Singin' in the Rain (1952) — tmdbId 872 [q1]
+- The Band Wagon (1953) — tmdbId 29376 [q4]
+- The Wizard of Oz (1939) — tmdbId 630 [q2]
+
 ## noir_shadows_2026-w23
 
 - Sunset Boulevard (1950) — tmdbId 599 [q1]
@@ -82,6 +109,15 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Lord of the Rings: The Return of the King (2003) — tmdbId 122 [q10]
 - The Princess Bride (1987) — tmdbId 2493 [q2]
 
+## silent_era_2026-w34
+
+- A Trip to the Moon (1902) — tmdbId 775 [q5]
+- Safety Last! (1923) — tmdbId 22596 [q1]
+- Sunrise: A Song of Two Humans (1927) — tmdbId 631 [q10]
+- The Freshman (1925) — tmdbId 42359 [q4]
+- The General (1926) — tmdbId 961 [q6]
+- The Jazz Singer (1927) — tmdbId 939 [q2]
+
 ## the_remake_2026-w30
 
 - Ben-Hur (1959) — tmdbId 665 [q8]
@@ -92,13 +128,27 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Fly (1986) — tmdbId 9426 [q10]
 - The Others (2001) — tmdbId 1933 [q4]
 
-## All spent films (59)
+## the_western_2026-w36
 
+- Blazing Saddles (1974) — tmdbId 11072 [q8]
+- Butch Cassidy and the Sundance Kid (1969) — tmdbId 642 [q2]
+- High Noon (1952) — tmdbId 288 [q1]
+- Rio Bravo (1959) — tmdbId 301 [q4]
+- True Grit (1969) — tmdbId 17529 [q9]
+- Unforgiven (1992) — tmdbId 33 [q10]
+
+## All spent films (89)
+
+- A Trip to the Moon (1902) — tmdbId 775 — silent_era_2026-w34/q5
 - Amadeus (1984) — tmdbId 279 — composers_and_scores_2026-w27/q2
+- An American in Paris (1951) — tmdbId 2769 — mgm_musicals_2026-w35/q10
 - Apocalypse Now (1979) — tmdbId 28 — cinematographers_2026-w28/q2
 - Ben-Hur (1959) — tmdbId 665 — the_remake_2026-w30/q8
+- Blazing Saddles (1974) — tmdbId 11072 — the_western_2026-w36/q8
+- Butch Cassidy and the Sundance Kid (1969) — tmdbId 642 — the_western_2026-w36/q2
 - Cape Fear (1991) — tmdbId 1598 — the_remake_2026-w30/q7
 - Casablanca (1943) — tmdbId 289 — oscars_best_picture_2026-w31/q2
+- Charade (1963) — tmdbId 4808 — hitchcock_2026-w33/q4
 - Chariots of Fire (1981) — tmdbId 9443 — british_cinema_2026-w29/q10
 - Close Encounters of the Third Kind (1977) — tmdbId 840 — composers_and_scores_2026-w27/q1
 - Dances with Wolves (1990) — tmdbId 581 — oscars_best_picture_2026-w31/q9
@@ -110,12 +160,16 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Get Carter (1971) — tmdbId 1485 — british_cinema_2026-w29/q2
 - Gilda (1946) — tmdbId 3767 — film_noir_2026-w32/q4
 - Gladiator (2000) — tmdbId 98 — composers_and_scores_2026-w27/q4
+- Godzilla (1954) — tmdbId 1678 — japanese_cinema_2026-w37/q1
 - Godzilla (1998) — tmdbId 929 — the_remake_2026-w30/q9
+- Harakiri (1962) — tmdbId 14537 — japanese_cinema_2026-w37/q9
+- High Noon (1952) — tmdbId 288 — the_western_2026-w36/q1
 - I Am a Fugitive from a Chain Gang (1932) — tmdbId 29740 — pre_code_hollywood_2026-w25/q9
 - It Happened One Night (1934) — tmdbId 3078 — pre_code_hollywood_2026-w25/q10
 - Jaws (1975) — tmdbId 578 — screen_adaptations_2026-w26/q8
 - Kes (1970) — tmdbId 13384 — british_cinema_2026-w29/q8
 - Kiss Me Deadly (1955) — tmdbId 18030 — film_noir_2026-w32/q5
+- Kwaidan (1965) — tmdbId 30959 — japanese_cinema_2026-w37/q8
 - Little Caesar (1931) — tmdbId 27899 — pre_code_hollywood_2026-w25/q2
 - Moonlight (2016) — tmdbId 376867 — oscars_best_picture_2026-w31/q8
 - Mudbound (2017) — tmdbId 414425 — cinematographers_2026-w28/q10
@@ -123,33 +177,54 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - One Flew Over the Cuckoo's Nest (1975) — tmdbId 510 — screen_adaptations_2026-w26/q9
 - Out of Africa (1985) — tmdbId 606 — cinematographers_2026-w28/q6
 - Parasite (2019) — tmdbId 496243 — oscars_best_picture_2026-w31/q10
+- Psycho (1960) — tmdbId 539 — hitchcock_2026-w33/q1
+- Rashomon (1950) — tmdbId 548 — japanese_cinema_2026-w37/q10
+- Rear Window (1954) — tmdbId 567 — hitchcock_2026-w33/q8
+- Rebecca (1940) — tmdbId 223 — hitchcock_2026-w33/q10
 - Red-Headed Woman (1932) — tmdbId 77966 — pre_code_hollywood_2026-w25/q4
+- Rio Bravo (1959) — tmdbId 301 — the_western_2026-w36/q4
 - Road to Perdition (2002) — tmdbId 4147 — cinematographers_2026-w28/q9
 - Roma (2018) — tmdbId 426426 — cinematographers_2026-w28/q4
+- Safety Last! (1923) — tmdbId 22596 — silent_era_2026-w34/q1
 - Saving Private Ryan (1998) — tmdbId 857 — oscars_best_picture_2026-w31/q4
 - Scarface (1932) — tmdbId 877 — pre_code_hollywood_2026-w25/q5
 - Scarlet Street (1945) — tmdbId 17058 — film_noir_2026-w32/q7
 - Schindler's List (1993) — tmdbId 424 — cinematographers_2026-w28/q1
+- Seven Brides for Seven Brothers (1954) — tmdbId 16563 — mgm_musicals_2026-w35/q8
 - Shanghai Express (1932) — tmdbId 875 — pre_code_hollywood_2026-w25/q7
+- Singin' in the Rain (1952) — tmdbId 872 — mgm_musicals_2026-w35/q1
+- Strangers on a Train (1951) — tmdbId 845 — hitchcock_2026-w33/q2
+- Sunrise: A Song of Two Humans (1927) — tmdbId 631 — silent_era_2026-w34/q10
 - Sunset Boulevard (1950) — tmdbId 599 — noir_shadows_2026-w23/q1
 - Tarzan and His Mate (1934) — tmdbId 18994 — pre_code_hollywood_2026-w25/q8
 - The Asphalt Jungle (1950) — tmdbId 16958 — film_noir_2026-w32/q8
+- The Band Wagon (1953) — tmdbId 29376 — mgm_musicals_2026-w35/q4
 - The Departed (2006) — tmdbId 1422 — the_remake_2026-w30/q2
 - The Fly (1986) — tmdbId 9426 — the_remake_2026-w30/q10
+- The Freshman (1925) — tmdbId 42359 — silent_era_2026-w34/q4
+- The General (1926) — tmdbId 961 — silent_era_2026-w34/q6
 - The Godfather (1972) — tmdbId 238 — screen_adaptations_2026-w26/q1
 - The Godfather Part II (1974) — tmdbId 240 — oscars_best_picture_2026-w31/q5
 - The Hateful Eight (2015) — tmdbId 273248 — composers_and_scores_2026-w27/q10
+- The Hidden Fortress (1958) — tmdbId 1059 — japanese_cinema_2026-w37/q5
+- The Jazz Singer (1927) — tmdbId 939 — silent_era_2026-w34/q2
 - The Killers (1946) — tmdbId 14638 — film_noir_2026-w32/q6
 - The Loneliness of the Long Distance Runner (1962) — tmdbId 16103 — british_cinema_2026-w29/q9
 - The Lord of the Rings: The Return of the King (2003) — tmdbId 122 — screen_adaptations_2026-w26/q10
 - The Maltese Falcon (1941) — tmdbId 963 — film_noir_2026-w32/q2
+- The Man Who Knew Too Much (1956) — tmdbId 574 — hitchcock_2026-w33/q5
 - The Others (2001) — tmdbId 1933 — the_remake_2026-w30/q4
 - The Princess Bride (1987) — tmdbId 2493 — screen_adaptations_2026-w26/q2
 - The Public Enemy (1931) — tmdbId 17687 — pre_code_hollywood_2026-w25/q1
 - The Shape of Water (2017) — tmdbId 399055 — oscars_best_picture_2026-w31/q1
 - The Third Man (1949) — tmdbId 1092 — composers_and_scores_2026-w27/q8
 - The Wicker Man (1973) — tmdbId 16307 — british_cinema_2026-w29/q1
+- The Wizard of Oz (1939) — tmdbId 630 — mgm_musicals_2026-w35/q2
+- Tokyo Story (1953) — tmdbId 18148 — japanese_cinema_2026-w37/q2
 - Torn Curtain (1966) — tmdbId 5780 — composers_and_scores_2026-w27/q7
 - Troy (2004) — tmdbId 652 — composers_and_scores_2026-w27/q9
+- True Grit (1969) — tmdbId 17529 — the_western_2026-w36/q9
+- Ugetsu (1953) — tmdbId 14696 — japanese_cinema_2026-w37/q4
+- Unforgiven (1992) — tmdbId 33 — the_western_2026-w36/q10
 - West Side Story (1961) — tmdbId 1725 — composers_and_scores_2026-w27/q6
 - Witchfinder General (1968) — tmdbId 31965 — british_cinema_2026-w29/q4
