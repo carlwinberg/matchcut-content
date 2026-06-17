@@ -17,10 +17,10 @@ questions:
       musical phrase, played back and forth until it becomes a duet. Which 1977
       film builds first contact on those notes?
     options:
-      - { id: a, text: "Close Encounters of the Third Kind", correct: true }
-      - { id: b, text: "Contact" }
-      - { id: c, text: "The Day the Earth Stood Still" }
-      - { id: d, text: "Arrival" }
+      - { id: a, text: "Contact" }
+      - { id: b, text: "The Day the Earth Stood Still" }
+      - { id: c, text: "Arrival" }
+      - { id: d, text: "Close Encounters of the Third Kind", correct: true }
     explanation: >
       Steven Spielberg and John Williams worked the five-tone motif of Close
       Encounters of the Third Kind into the plot itself, so the score is not
@@ -35,8 +35,8 @@ questions:
       "There are simply too many notes. Just cut a few and it will be perfect."
       An emperor offers that critique in which 1984 film about a composer?
     options:
-      - { id: a, text: "Amadeus", correct: true }
-      - { id: b, text: "Immortal Beloved" }
+      - { id: a, text: "Immortal Beloved" }
+      - { id: b, text: "Amadeus", correct: true }
       - { id: c, text: "Impromptu" }
       - { id: d, text: "A Song to Remember" }
     explanation: >
@@ -53,9 +53,9 @@ questions:
       La Strada, La Dolce Vita, 8 and a half, and Amarcord were all scored by
       the same composer, the constant musical voice of Federico Fellini. Who?
     options:
-      - { id: a, text: "Nino Rota", correct: true }
-      - { id: b, text: "Ennio Morricone" }
-      - { id: c, text: "Riz Ortolani" }
+      - { id: a, text: "Ennio Morricone" }
+      - { id: b, text: "Riz Ortolani" }
+      - { id: c, text: "Nino Rota", correct: true }
       - { id: d, text: "Pino Donaggio" }
     explanation: >
       Nino Rota scored nearly all of Fellini's films across a partnership of
@@ -68,10 +68,10 @@ questions:
     prompt: >
       Three of these films were scored by John Williams. Which one was not?
     options:
-      - { id: a, text: "Star Wars" }
-      - { id: b, text: "Superman" }
-      - { id: c, text: "Jurassic Park" }
-      - { id: d, text: "Gladiator", correct: true }
+      - { id: a, text: "Gladiator", correct: true }
+      - { id: b, text: "Star Wars" }
+      - { id: c, text: "Superman" }
+      - { id: d, text: "Jurassic Park" }
     explanation: >
       Williams wrote the themes for Star Wars, Superman and Jurassic Park.
       Gladiator was scored by Hans Zimmer with Lisa Gerrard, whose wordless
@@ -86,8 +86,8 @@ questions:
       as with the Imperial March, revives a technique from nineteenth-century
       opera. Which composer is most associated with originating it?
     options:
-      - { id: a, text: "Richard Wagner", correct: true }
-      - { id: b, text: "Giuseppe Verdi" }
+      - { id: a, text: "Giuseppe Verdi" }
+      - { id: b, text: "Richard Wagner", correct: true }
       - { id: c, text: "Pyotr Ilyich Tchaikovsky" }
       - { id: d, text: "Johannes Brahms" }
     explanation: >
@@ -104,10 +104,10 @@ questions:
       musical that itself relocated Romeo and Juliet to warring New York street
       gangs?
     options:
-      - { id: a, text: "West Side Story", correct: true }
-      - { id: b, text: "Guys and Dolls" }
-      - { id: c, text: "On the Town" }
-      - { id: d, text: "The Music Man" }
+      - { id: a, text: "Guys and Dolls" }
+      - { id: b, text: "On the Town" }
+      - { id: c, text: "The Music Man" }
+      - { id: d, text: "West Side Story", correct: true }
     explanation: >
       West Side Story turns the feuding houses of Verona into the Jets and the
       Sharks, set to Bernstein's score and Stephen Sondheim's lyrics. On the
@@ -142,9 +142,9 @@ questions:
       Anton Karas, whom the director had discovered playing in a Vienna wine
       tavern?
     options:
-      - { id: a, text: "The Third Man", correct: true }
-      - { id: b, text: "Notorious" }
-      - { id: c, text: "The Maltese Falcon" }
+      - { id: a, text: "Notorious" }
+      - { id: b, text: "The Maltese Falcon" }
+      - { id: c, text: "The Third Man", correct: true }
       - { id: d, text: "Odd Man Out" }
     explanation: >
       Carol Reed heard Anton Karas at a Vienna heuriger and built the whole
@@ -160,8 +160,8 @@ questions:
       only for his music to be junked after a test screening and replaced by
       James Horner in a matter of weeks?
     options:
-      - { id: a, text: "Troy", correct: true }
-      - { id: b, text: "Alexander" }
+      - { id: a, text: "Alexander" }
+      - { id: b, text: "Troy", correct: true }
       - { id: c, text: "Kingdom of Heaven" }
       - { id: d, text: "King Arthur" }
     explanation: >
@@ -178,10 +178,10 @@ questions:
       After decades of nominations and a 2007 honorary award, Ennio Morricone
       finally won a competitive Oscar for scoring which 2015 Tarantino western?
     options:
-      - { id: a, text: "The Hateful Eight", correct: true }
-      - { id: b, text: "Django Unchained" }
-      - { id: c, text: "Once Upon a Time in Hollywood" }
-      - { id: d, text: "Kill Bill: Volume 1" }
+      - { id: a, text: "Django Unchained" }
+      - { id: b, text: "Once Upon a Time in Hollywood" }
+      - { id: c, text: "Kill Bill: Volume 1" }
+      - { id: d, text: "The Hateful Eight", correct: true }
     explanation: >
       Morricone won Best Original Score for The Hateful Eight, his first
       competitive Oscar at eighty-seven after five earlier nominations and an

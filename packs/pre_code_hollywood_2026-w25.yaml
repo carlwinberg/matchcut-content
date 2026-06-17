@@ -17,8 +17,8 @@ questions:
       girlfriend's face. Which 1931 Warner Bros film made James Cagney a star
       with that moment?
     options:
-      - { id: a, text: "The Public Enemy", correct: true }
-      - { id: b, text: "Little Caesar" }
+      - { id: a, text: "Little Caesar" }
+      - { id: b, text: "The Public Enemy", correct: true }
       - { id: c, text: "Scarface" }
       - { id: d, text: "The Roaring Twenties" }
     explanation: >
@@ -35,9 +35,9 @@ questions:
       "Mother of mercy, is this the end of Rico?" Which 1931 film closes on its
       fallen mobster gasping that line in a gutter?
     options:
-      - { id: a, text: "Little Caesar", correct: true }
-      - { id: b, text: "The Public Enemy" }
-      - { id: c, text: "Angels with Dirty Faces" }
+      - { id: a, text: "The Public Enemy" }
+      - { id: b, text: "Angels with Dirty Faces" }
+      - { id: c, text: "Little Caesar", correct: true }
       - { id: d, text: "The Petrified Forest" }
     explanation: >
       Edward G. Robinson's Caesar Enrico Bandello dies behind a billboard in
@@ -89,8 +89,8 @@ questions:
       A 1932 gangster picture loosely modelled on Al Capone was remade in 1983
       with Al Pacino as a Cuban refugee in Miami. Name the 1932 original.
     options:
-      - { id: a, text: "Scarface", correct: true }
-      - { id: b, text: "The Public Enemy" }
+      - { id: a, text: "The Public Enemy" }
+      - { id: b, text: "Scarface", correct: true }
       - { id: c, text: "Little Caesar" }
       - { id: d, text: "Quick Millions" }
     explanation: >
@@ -107,9 +107,9 @@ questions:
       Mae West adapted She Done Him Wrong (1933) from her own scandalous
       Broadway hit. What was the stage play called?
     options:
-      - { id: a, text: "Diamond Lil", correct: true }
-      - { id: b, text: "Sex" }
-      - { id: c, text: "The Constant Sinner" }
+      - { id: a, text: "Sex" }
+      - { id: b, text: "The Constant Sinner" }
+      - { id: c, text: "Diamond Lil", correct: true }
       - { id: d, text: "Klondike Annie" }
     explanation: >
       West's 1928 play Diamond Lil became She Done Him Wrong, with the heroine
@@ -125,10 +125,10 @@ questions:
       smoke and shadow. Which 1932 film, set aboard a train through a China in
       civil war, is one of theirs?
     options:
-      - { id: a, text: "Shanghai Express", correct: true }
-      - { id: b, text: "Queen Christina" }
-      - { id: c, text: "Trouble in Paradise" }
-      - { id: d, text: "Red Dust" }
+      - { id: a, text: "Queen Christina" }
+      - { id: b, text: "Trouble in Paradise" }
+      - { id: c, text: "Red Dust" }
+      - { id: d, text: "Shanghai Express", correct: true }
     explanation: >
       Josef von Sternberg directed Dietrich in Shanghai Express, the peak of a
       partnership that ran from Morocco to The Devil Is a Woman. Queen Christina
@@ -164,9 +164,9 @@ questions:
       "How do you live?" he whispers "I steal" and is gone. Which 1932 film
       ends on that?
     options:
-      - { id: a, text: "I Am a Fugitive from a Chain Gang", correct: true }
-      - { id: b, text: "20,000 Years in Sing Sing" }
-      - { id: c, text: "The Big House" }
+      - { id: a, text: "20,000 Years in Sing Sing" }
+      - { id: b, text: "The Big House" }
+      - { id: c, text: "I Am a Fugitive from a Chain Gang", correct: true }
       - { id: d, text: "Hell's Highway" }
     explanation: >
       Mervyn LeRoy's I Am a Fugitive from a Chain Gang, with Paul Muni as a
@@ -183,8 +183,8 @@ questions:
       five major Academy Awards: Picture, Director, Actor, Actress and
       Screenplay?
     options:
-      - { id: a, text: "It Happened One Night", correct: true }
-      - { id: b, text: "Grand Hotel" }
+      - { id: a, text: "Grand Hotel" }
+      - { id: b, text: "It Happened One Night", correct: true }
       - { id: c, text: "Cavalcade" }
       - { id: d, text: "The Thin Man" }
     explanation: >

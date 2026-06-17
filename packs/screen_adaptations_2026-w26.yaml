@@ -17,9 +17,9 @@ questions:
       severed head of his prized racehorse. Which 1972 film adapted from a Mario
       Puzo novel stages that warning?
     options:
-      - { id: a, text: "The Godfather", correct: true }
-      - { id: b, text: "Chinatown" }
-      - { id: c, text: "The French Connection" }
+      - { id: a, text: "Chinatown" }
+      - { id: b, text: "The French Connection" }
+      - { id: c, text: "The Godfather", correct: true }
       - { id: d, text: "Serpico" }
     explanation: >
       Studio chief Jack Woltz finds the head of his stallion Khartoum under the
@@ -36,10 +36,10 @@ questions:
       means." In which 1987 film, adapted by William Goldman from his own novel,
       is a swordsman correcting a man who keeps crying "Inconceivable"?
     options:
-      - { id: a, text: "The Princess Bride", correct: true }
-      - { id: b, text: "Labyrinth" }
-      - { id: c, text: "Willow" }
-      - { id: d, text: "The NeverEnding Story" }
+      - { id: a, text: "Labyrinth" }
+      - { id: b, text: "Willow" }
+      - { id: c, text: "The NeverEnding Story" }
+      - { id: d, text: "The Princess Bride", correct: true }
     explanation: >
       Inigo Montoya delivers the line to Vizzini in The Princess Bride. Goldman
       wrote the 1973 novel and then the screenplay himself, one of the rare
@@ -53,8 +53,8 @@ questions:
       The Bridge on the River Kwai and Planet of the Apes were both adapted from
       novels by the same French writer. Who?
     options:
-      - { id: a, text: "Pierre Boulle", correct: true }
-      - { id: b, text: "Jules Verne" }
+      - { id: a, text: "Jules Verne" }
+      - { id: b, text: "Pierre Boulle", correct: true }
       - { id: c, text: "Georges Simenon" }
       - { id: d, text: "Albert Camus" }
     explanation: >
@@ -70,10 +70,10 @@ questions:
       Three of these science fiction films were adapted from Philip K. Dick
       stories. Which one came from an original screenplay instead?
     options:
-      - { id: a, text: "Blade Runner" }
-      - { id: b, text: "Total Recall" }
-      - { id: c, text: "Minority Report" }
-      - { id: d, text: "Gattaca", correct: true }
+      - { id: a, text: "Gattaca", correct: true }
+      - { id: b, text: "Blade Runner" }
+      - { id: c, text: "Total Recall" }
+      - { id: d, text: "Minority Report" }
     explanation: >
       Blade Runner drew on Do Androids Dream of Electric Sheep, Total Recall on
       We Can Remember It for You Wholesale, and Minority Report on a Dick short
@@ -88,10 +88,10 @@ questions:
       The 1995 high-school comedy Clueless transplants the plot of a classic
       novel to Beverly Hills, with its heroine renamed Cher. Which novel?
     options:
-      - { id: a, text: "Emma", correct: true }
-      - { id: b, text: "Pride and Prejudice" }
-      - { id: c, text: "Sense and Sensibility" }
-      - { id: d, text: "Little Women" }
+      - { id: a, text: "Pride and Prejudice" }
+      - { id: b, text: "Sense and Sensibility" }
+      - { id: c, text: "Little Women" }
+      - { id: d, text: "Emma", correct: true }
     explanation: >
       Amy Heckerling built Clueless on Jane Austen's Emma, recasting the
       well-meaning matchmaker who misreads everyone around her as a Beverly
@@ -105,8 +105,8 @@ questions:
       Apocalypse Now (1979) relocates the journey upriver of which novella to
       the Vietnam War?
     options:
-      - { id: a, text: "Heart of Darkness", correct: true }
-      - { id: b, text: "Lord Jim" }
+      - { id: a, text: "Lord Jim" }
+      - { id: b, text: "Heart of Darkness", correct: true }
       - { id: c, text: "The Naked and the Dead" }
       - { id: d, text: "Catch-22" }
     explanation: >
@@ -121,9 +121,9 @@ questions:
       One writer-director adapted Stephen King three times, for The Shawshank
       Redemption, The Green Mile and The Mist. Who?
     options:
-      - { id: a, text: "Frank Darabont", correct: true }
-      - { id: b, text: "Rob Reiner" }
-      - { id: c, text: "Brian De Palma" }
+      - { id: a, text: "Rob Reiner" }
+      - { id: b, text: "Brian De Palma" }
+      - { id: c, text: "Frank Darabont", correct: true }
       - { id: d, text: "Mick Garris" }
     explanation: >
       Frank Darabont built a run on King's prison and small-town stories, twice
@@ -138,10 +138,10 @@ questions:
       a malfunctioning mechanical shark, pushing its director to hide the
       monster and suggest it instead?
     options:
-      - { id: a, text: "Jaws", correct: true }
-      - { id: b, text: "The Deep" }
-      - { id: c, text: "Orca" }
-      - { id: d, text: "Piranha" }
+      - { id: a, text: "The Deep" }
+      - { id: b, text: "Orca" }
+      - { id: c, text: "Piranha" }
+      - { id: d, text: "Jaws", correct: true }
     explanation: >
       The pneumatic sharks built for Jaws, nicknamed Bruce, kept failing in the
       salt water, so Steven Spielberg withheld the creature and let John
@@ -175,9 +175,9 @@ questions:
       Academy Award nominations, tying the record for most Oscars by a single
       film?
     options:
-      - { id: a, text: "The Lord of the Rings: The Return of the King", correct: true }
-      - { id: b, text: "Master and Commander: The Far Side of the World" }
-      - { id: c, text: "Cold Mountain" }
+      - { id: a, text: "Master and Commander: The Far Side of the World" }
+      - { id: b, text: "Cold Mountain" }
+      - { id: c, text: "The Lord of the Rings: The Return of the King", correct: true }
       - { id: d, text: "The Last Samurai" }
     explanation: >
       The Return of the King went eleven for eleven at the Academy Awards,
