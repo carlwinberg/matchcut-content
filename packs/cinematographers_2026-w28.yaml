@@ -1,0 +1,183 @@
+# cinematographers_2026-w28.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: cinematographers_2026-w28
+title: "The Eye Behind the Camera"
+theme: cinematographers
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-07-10
+leaderboard:
+  opens:  2026-07-10
+  closes: 2026-07-17
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      Amid an otherwise black-and-white film, a small girl's coat glows red as
+      she drifts through a ghetto being cleared. Which 1993 film uses that one
+      splash of colour?
+    options:
+      - { id: a, text: "The Pianist" }
+      - { id: b, text: "Schindler's List", correct: true }
+      - { id: c, text: "Life Is Beautiful" }
+      - { id: d, text: "Sophie's Choice" }
+    explanation: >
+      Cinematographer Janusz Kaminski shot Schindler's List in stark
+      documentary monochrome, breaking it only for the girl in the red coat, the
+      single spot of colour Steven Spielberg allowed. It is the image the whole
+      film turns on.
+    entity: { tmdbId: 424, tmdbType: movie, title: "Schindler's List", year: 1993 }
+    source: "Spielberg, Schindler's List (1993); Kaminski cinematography."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "I love the smell of napalm in the morning." A surf-obsessed cavalry
+      colonel says it in which 1979 war film, photographed by Vittorio Storaro?
+    options:
+      - { id: a, text: "Platoon" }
+      - { id: b, text: "The Deer Hunter" }
+      - { id: c, text: "Full Metal Jacket" }
+      - { id: d, text: "Apocalypse Now", correct: true }
+    explanation: >
+      Robert Duvall's Colonel Kilgore delivers the line in Apocalypse Now.
+      Storaro's smoky, fire-lit images of the river journey won him the Academy
+      Award for cinematography.
+    entity: { tmdbId: 28, tmdbType: movie, title: "Apocalypse Now", year: 1979 }
+    source: "Coppola, Apocalypse Now (1979); Storaro cinematography."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      The frozen calm of Fargo, the single-take illusion of 1917, and the dusty
+      menace of No Country for Old Men were all shot by the same cinematographer.
+      Who?
+    options:
+      - { id: a, text: "Roger Deakins", correct: true }
+      - { id: b, text: "Robert Richardson" }
+      - { id: c, text: "Emmanuel Lubezki" }
+      - { id: d, text: "Roger Pratt" }
+    explanation: >
+      Roger Deakins, the Coen brothers' longtime collaborator, shot all three.
+      After more than a dozen nominations he finally won, for Blade Runner 2049
+      and again for 1917.
+    source: "Deakins cinematography credits; Coen brothers collaborations."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Emmanuel Lubezki won the cinematography Oscar three years in a row. Which
+      of these did he not shoot?
+    options:
+      - { id: a, text: "Gravity" }
+      - { id: b, text: "Birdman" }
+      - { id: c, text: "Roma", correct: true }
+      - { id: d, text: "The Revenant" }
+    explanation: >
+      Lubezki took the award for Gravity, Birdman and The Revenant in
+      consecutive years. Roma was photographed by its own director, Alfonso
+      Cuaron, who won that Oscar himself, so it is the outlier.
+    entity: { tmdbId: 426426, tmdbType: movie, title: "Roma", year: 2018 }
+    source: "Cuaron, Roma (2018); Lubezki's three consecutive wins."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      The jagged shadows and tilted frames of 1920s German Expressionism,
+      carried to Hollywood by emigre cameramen, most directly shaped the look of
+      which later style?
+    options:
+      - { id: a, text: "The Western" }
+      - { id: b, text: "Film noir", correct: true }
+      - { id: c, text: "The musical" }
+      - { id: d, text: "Screwball comedy" }
+    explanation: >
+      The hard, low-key lighting and warped angles of films like Caligari and M
+      became the chiaroscuro of 1940s film noir, brought over by the European
+      cinematographers who fled to America.
+    source: "German Expressionism to film noir; emigre cinematographers."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      David Watkin won the cinematography Oscar for which 1985 film, adapted
+      from Isak Dinesen's memoir of a coffee farm in Kenya?
+    options:
+      - { id: a, text: "The English Patient" }
+      - { id: b, text: "A Passage to India" }
+      - { id: c, text: "Gorillas in the Mist" }
+      - { id: d, text: "Out of Africa", correct: true }
+    explanation: >
+      Sydney Pollack's Out of Africa, drawn from the memoir Karen Blixen wrote as
+      Isak Dinesen, gave Watkin sweeping golden landscapes that took the Academy
+      Award.
+    entity: { tmdbId: 606, tmdbType: movie, title: "Out of Africa", year: 1985 }
+    source: "Pollack, Out of Africa (1985); Dinesen memoir (1937); Watkin cinematography."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Which cinematographer shot Oliver Stone's run of charged, mixed-format
+      films, from Platoon and JFK to Natural Born Killers?
+    options:
+      - { id: a, text: "Vilmos Zsigmond" }
+      - { id: b, text: "Gordon Willis" }
+      - { id: c, text: "Robert Richardson", correct: true }
+      - { id: d, text: "Conrad Hall" }
+    explanation: >
+      Robert Richardson won his first Oscar for Stone's JFK and its restless
+      collage of film stocks. He went on to become the regular eye for Scorsese
+      and Tarantino as well.
+    source: "Richardson cinematography for Oliver Stone; JFK (1991)."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Which 1978 Terrence Malick film was shot mostly in the twenty-odd minutes
+      of dusk known as the magic hour, a punishing schedule that still won its
+      cinematographer an Oscar?
+    options:
+      - { id: a, text: "Days of Heaven", correct: true }
+      - { id: b, text: "Barry Lyndon" }
+      - { id: c, text: "The New World" }
+      - { id: d, text: "McCabe & Mrs. Miller" }
+    explanation: >
+      Nestor Almendros shot Days of Heaven almost entirely in the brief glow
+      after sunset, giving it a backlit, amber look. He took the Academy Award,
+      with Haskell Wexler shooting additional footage as the schedule stretched.
+    entity: { tmdbId: 16642, tmdbType: movie, title: "Days of Heaven", year: 1978 }
+    source: "Malick, Days of Heaven (1978); Almendros cinematography."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      Cinematographer Conrad Hall won his third Academy Award after his death,
+      the statuette accepted by his son. For which 2002 film, his last?
+    options:
+      - { id: a, text: "American Beauty" }
+      - { id: b, text: "In Cold Blood" }
+      - { id: c, text: "Searching for Bobby Fischer" }
+      - { id: d, text: "Road to Perdition", correct: true }
+    explanation: >
+      Hall died early in 2003, and his rain-soaked, shadowed work on the
+      Depression-era Road to Perdition brought a posthumous Oscar. American
+      Beauty and In Cold Blood were earlier landmarks of his career.
+    entity: { tmdbId: 4147, tmdbType: movie, title: "Road to Perdition", year: 2002 }
+    source: "Mendes, Road to Perdition (2002); Conrad Hall posthumous Oscar."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 2017 film made Rachel Morrison the first woman ever nominated for
+      the Academy Award for Best Cinematography?
+    options:
+      - { id: a, text: "Lady Bird" }
+      - { id: b, text: "Mudbound", correct: true }
+      - { id: c, text: "Wonder Woman" }
+      - { id: d, text: "Call Me by Your Name" }
+    explanation: >
+      Morrison's nomination for the muddy Mississippi vistas of Mudbound broke a
+      ninety-year all-male run in the category. She went on to shoot Black
+      Panther.
+    entity: { tmdbId: 414425, tmdbType: movie, title: "Mudbound", year: 2017 }
+    source: "Rees, Mudbound (2017); 90th Academy Awards nominations."

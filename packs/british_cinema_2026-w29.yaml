@@ -1,0 +1,185 @@
+# british_cinema_2026-w29.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: british_cinema_2026-w29
+title: "This Sceptred Screen"
+theme: british-cinema
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-07-17
+leaderboard:
+  opens:  2026-07-17
+  closes: 2026-07-24
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A devout mainland policeman, lured to a remote Scottish island, is burned
+      alive inside a towering wicker effigy as the islanders sing. Which 1973
+      film ends this way?
+    options:
+      - { id: a, text: "Don't Look Now" }
+      - { id: b, text: "The Innocents" }
+      - { id: c, text: "The Wicker Man", correct: true }
+      - { id: d, text: "The Blood on Satan's Claw" }
+    explanation: >
+      Sergeant Howie meets the flames of The Wicker Man at the hands of Lord
+      Summerisle's pagan community, played by Christopher Lee. The cheerful
+      folk-song over the horror is what made it a cult landmark of British
+      cinema.
+    entity: { tmdbId: 16307, tmdbType: movie, title: "The Wicker Man", year: 1973 }
+    source: "Hardy, The Wicker Man (1973)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "You're a big man, but you're in bad shape. With me it's a full-time job."
+      Michael Caine's vengeful gangster says it in which 1971 film?
+    options:
+      - { id: a, text: "Get Carter", correct: true }
+      - { id: b, text: "The Long Good Friday" }
+      - { id: c, text: "Mona Lisa" }
+      - { id: d, text: "The Italian Job" }
+    explanation: >
+      Jack Carter returns north to avenge his brother in Get Carter, Mike
+      Hodges' bleak thriller shot on location in Newcastle. The line is Caine at
+      his coldest.
+    entity: { tmdbId: 1485, tmdbType: movie, title: "Get Carter", year: 1971 }
+    source: "Hodges, Get Carter (1971)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      The vast 007 Stage, one of the largest sound stages in the world, was
+      built in 1976 at which British studio, long the home of the James Bond
+      films?
+    options:
+      - { id: a, text: "Ealing Studios" }
+      - { id: b, text: "Shepperton Studios" }
+      - { id: c, text: "Elstree Studios" }
+      - { id: d, text: "Pinewood Studios", correct: true }
+    explanation: >
+      Pinewood raised the enormous stage for The Spy Who Loved Me and has housed
+      the Bond series for decades. Ealing, Shepperton and Elstree are all real
+      British studios, but the 007 Stage is Pinewood's.
+    source: "Pinewood Studios; the 007 Stage built 1976."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these are Hammer horror films. Which came from a rival studio
+      instead?
+    options:
+      - { id: a, text: "Dracula" }
+      - { id: b, text: "Witchfinder General", correct: true }
+      - { id: c, text: "The Curse of Frankenstein" }
+      - { id: d, text: "The Mummy" }
+    explanation: >
+      Hammer made Dracula, The Curse of Frankenstein and The Mummy with Peter
+      Cushing and Christopher Lee. Witchfinder General, with Vincent Price as the
+      witch-hunter Matthew Hopkins, was a Tigon production, not Hammer.
+    entity: { tmdbId: 31965, tmdbType: movie, title: "Witchfinder General", year: 1968 }
+    source: "Reeves, Witchfinder General (1968, Tigon); Hammer filmography."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      The gritty British New Wave kitchen-sink dramas of around 1959 to 1963
+      grew straight out of a theatre and literary movement nicknamed after which
+      group?
+    options:
+      - { id: a, text: "the Angry Young Men", correct: true }
+      - { id: b, text: "the Bloomsbury Group" }
+      - { id: c, text: "the Beat Generation" }
+      - { id: d, text: "the Pre-Raphaelites" }
+    explanation: >
+      John Osborne's play Look Back in Anger gave the Angry Young Men their
+      label, and their working-class realism flowed onto the screen in films like
+      Saturday Night and Sunday Morning.
+    source: "Angry Young Men and the British New Wave."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Which Graham Greene novel did the Boulting brothers film in 1948, with
+      Richard Attenborough as the baby-faced razor-gang leader Pinkie?
+    options:
+      - { id: a, text: "The Third Man" }
+      - { id: b, text: "Our Man in Havana" }
+      - { id: c, text: "Brighton Rock", correct: true }
+      - { id: d, text: "The Quiet American" }
+    explanation: >
+      Brighton Rock came from Greene's novel, and he helped write the script. The
+      Third Man is the trap: Greene wrote that one directly for the screen, never
+      as a novel.
+    source: "Boulting, Brighton Rock (1948); Greene novel (1938)."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Which writing-directing partnership billed their films jointly as "written,
+      produced and directed by," making The Red Shoes and A Matter of Life and
+      Death?
+    options:
+      - { id: a, text: "Launder and Gilliat" }
+      - { id: b, text: "the Boulting brothers" }
+      - { id: c, text: "Dearden and Relph" }
+      - { id: d, text: "Powell and Pressburger", correct: true }
+    explanation: >
+      Michael Powell and Emeric Pressburger, trading as The Archers, shared a
+      single credit card across their run of Technicolor classics, an
+      arrangement almost unique in film.
+    source: "Powell and Pressburger, The Archers."
+  - id: q8
+    type: production
+    difficulty: 2
+    prompt: >
+      Which Ken Loach film about a boy and his kestrel was shot in Yorkshire with
+      local non-actors, in dialogue so broad that American distributors wanted
+      subtitles?
+    options:
+      - { id: a, text: "Saturday Night and Sunday Morning" }
+      - { id: b, text: "Kes", correct: true }
+      - { id: c, text: "Billy Liar" }
+      - { id: d, text: "A Taste of Honey" }
+    explanation: >
+      Loach cast David Bradley and other locals from the South Yorkshire
+      coalfield for Kes and shot in their own broad accents, thick enough that
+      its American release was nearly subtitled.
+    entity: { tmdbId: 13384, tmdbType: movie, title: "Kes", year: 1970 }
+    source: "Loach, Kes (1969); Barry Hines novel A Kestrel for a Knave."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      In which 1962 borstal drama does a gifted young runner deliberately stop
+      dead just short of the finish line, throwing the race to spite the
+      governor?
+    options:
+      - { id: a, text: "The Loneliness of the Long Distance Runner", correct: true }
+      - { id: b, text: "If...." }
+      - { id: c, text: "This Sporting Life" }
+      - { id: d, text: "A Kind of Loving" }
+    explanation: >
+      Colin Smith, played by Tom Courtenay, halts before the tape as his final
+      act of defiance in Tony Richardson's The Loneliness of the Long Distance
+      Runner, choosing the gesture over the prize.
+    entity: { tmdbId: 16103, tmdbType: movie, title: "The Loneliness of the Long Distance Runner", year: 1962 }
+    source: "Richardson, The Loneliness of the Long Distance Runner (1962); Sillitoe story."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 1981 film about two British Olympic runners won the Best Picture
+      Oscar, prompting its screenwriter to declare from the podium, "The British
+      are coming!"?
+    options:
+      - { id: a, text: "Gandhi" }
+      - { id: b, text: "The Killing Fields" }
+      - { id: c, text: "Chariots of Fire", correct: true }
+      - { id: d, text: "A Room with a View" }
+    explanation: >
+      Chariots of Fire took Best Picture, and Colin Welland's cry of "The British
+      are coming!" became the era's rallying line. Vangelis's electronic score,
+      unusual for a period film, won an Oscar of its own.
+    entity: { tmdbId: 9443, tmdbType: movie, title: "Chariots of Fire", year: 1981 }
+    source: "Hudson, Chariots of Fire (1981); 54th Academy Awards."

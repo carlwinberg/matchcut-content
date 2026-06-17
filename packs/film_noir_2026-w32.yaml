@@ -1,0 +1,184 @@
+# film_noir_2026-w32.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: film_noir_2026-w32
+title: "Out of the Past"
+theme: film-noir
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-08-07
+leaderboard:
+  opens:  2026-08-07
+  closes: 2026-08-14
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      An insurance salesman and a married woman scheme to kill her husband and
+      collect double on an accident clause, the man narrating his own doom into a
+      dictaphone. Which 1944 film?
+    options:
+      - { id: a, text: "The Postman Always Rings Twice" }
+      - { id: b, text: "Mildred Pierce" }
+      - { id: c, text: "Double Indemnity", correct: true }
+      - { id: d, text: "Leave Her to Heaven" }
+    explanation: >
+      Walter Neff and Phyllis Dietrichson hatch the plot in Double Indemnity,
+      Billy Wilder's adaptation of James M. Cain, with Neff confessing the whole
+      scheme into an office dictaphone.
+    entity: { tmdbId: 996, tmdbType: movie, title: "Double Indemnity", year: 1944 }
+    source: "Wilder, Double Indemnity (1944); Cain novella."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      Asked what the black bird statuette is made of, a detective answers, "The
+      stuff that dreams are made of." Which 1941 film closes on that line?
+    options:
+      - { id: a, text: "The Maltese Falcon", correct: true }
+      - { id: b, text: "The Big Sleep" }
+      - { id: c, text: "This Gun for Hire" }
+      - { id: d, text: "The Glass Key" }
+    explanation: >
+      Sam Spade delivers the closing line in The Maltese Falcon, John Huston's
+      directorial debut. It paraphrases Shakespeare and seals the film's place as
+      an early cornerstone of noir.
+    entity: { tmdbId: 963, tmdbType: movie, title: "The Maltese Falcon", year: 1941 }
+    source: "Huston, The Maltese Falcon (1941)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      The Big Sleep and Murder, My Sweet both put the same wisecracking private
+      eye, Philip Marlowe, on screen. Which novelist created him?
+    options:
+      - { id: a, text: "Dashiell Hammett" }
+      - { id: b, text: "Raymond Chandler", correct: true }
+      - { id: c, text: "James M. Cain" }
+      - { id: d, text: "Cornell Woolrich" }
+    explanation: >
+      Chandler created Marlowe, filmed from The Big Sleep and from Farewell, My
+      Lovely as Murder, My Sweet. Hammett, the trap, gave noir its other great
+      detective, Sam Spade.
+    source: "Raymond Chandler's Philip Marlowe."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these noirs starred Humphrey Bogart. Which starred Rita Hayworth
+      instead?
+    options:
+      - { id: a, text: "In a Lonely Place" }
+      - { id: b, text: "Dark Passage" }
+      - { id: c, text: "Key Largo" }
+      - { id: d, text: "Gilda", correct: true }
+    explanation: >
+      Bogart anchored In a Lonely Place, Dark Passage and Key Largo. Gilda was
+      Rita Hayworth's defining noir, her glove-peel number opposite Glenn Ford,
+      so it is the odd one out.
+    entity: { tmdbId: 3767, tmdbType: movie, title: "Gilda", year: 1946 }
+    source: "Vidor, Gilda (1946); Bogart noir filmography."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      A glowing, lethal "great whatsit" locked in a suitcase, from which 1955
+      noir, is widely cited as the model for the mysterious briefcase in Pulp
+      Fiction?
+    options:
+      - { id: a, text: "Kiss Me Deadly", correct: true }
+      - { id: b, text: "The Big Combo" }
+      - { id: c, text: "D.O.A." }
+      - { id: d, text: "The Killing" }
+    explanation: >
+      Robert Aldrich's Kiss Me Deadly ends on a radioactive box that hums and
+      glows, an image Tarantino and others openly borrowed. It pushed noir toward
+      atomic-age dread.
+    entity: { tmdbId: 18030, tmdbType: movie, title: "Kiss Me Deadly", year: 1955 }
+    source: "Aldrich, Kiss Me Deadly (1955)."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Which 1946 noir, expanded from an Ernest Hemingway short story, opens with
+      two hitmen arriving in a small town to kill a resigned ex-boxer, and made
+      Burt Lancaster a star?
+    options:
+      - { id: a, text: "Out of the Past" }
+      - { id: b, text: "Criss Cross" }
+      - { id: c, text: "The Killers", correct: true }
+      - { id: d, text: "Body and Soul" }
+    explanation: >
+      The Killers opens almost word for word from Hemingway before inventing the
+      story behind the murder. Robert Siodmak directed, and the doomed Swede was
+      Burt Lancaster's debut.
+    entity: { tmdbId: 14638, tmdbType: movie, title: "The Killers", year: 1946 }
+    source: "Siodmak, The Killers (1946); Hemingway short story."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Fritz Lang and Edward G. Robinson made two noirs in which a meek man is
+      ruined by a femme fatale played by Joan Bennett. In the 1945 one he is a
+      hobbyist painter. Name it.
+    options:
+      - { id: a, text: "The Woman in the Window" }
+      - { id: b, text: "Scarlet Street", correct: true }
+      - { id: c, text: "The Big Heat" }
+      - { id: d, text: "While the City Sleeps" }
+    explanation: >
+      Scarlet Street has Robinson's cashier and Sunday painter Chris Cross undone
+      by Bennett. Lang had directed the same trio in The Woman in the Window the
+      year before, which is the trap.
+    entity: { tmdbId: 17058, tmdbType: movie, title: "Scarlet Street", year: 1945 }
+    source: "Lang, Scarlet Street (1945); Lang/Robinson/Bennett collaborations."
+  - id: q8
+    type: production
+    difficulty: 2
+    prompt: >
+      Which 1950 John Huston caper, an early and influential heist film, gave a
+      young Marilyn Monroe one of her first notable bit parts?
+    options:
+      - { id: a, text: "The Killing" }
+      - { id: b, text: "White Heat" }
+      - { id: c, text: "Gun Crazy" }
+      - { id: d, text: "The Asphalt Jungle", correct: true }
+    explanation: >
+      The Asphalt Jungle lays out a robbery from the crooks' side with cool
+      detail, and slips in Monroe as the much younger companion of an ageing
+      lawyer, a small role that drew real notice.
+    entity: { tmdbId: 16958, tmdbType: movie, title: "The Asphalt Jungle", year: 1950 }
+    source: "Huston, The Asphalt Jungle (1950)."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      In which threadbare 1945 noir does a hitchhiking pianist, narrating in
+      flashback, accidentally kill a blackmailing woman and resign himself to a
+      doom he believes was always coming?
+    options:
+      - { id: a, text: "Detour", correct: true }
+      - { id: b, text: "The Hitch-Hiker" }
+      - { id: c, text: "Nightmare Alley" }
+      - { id: d, text: "Pitfall" }
+    explanation: >
+      Edgar G. Ulmer shot Detour for almost nothing, and its hero Al Roberts
+      narrates a spiral of bad luck and worse choices, ending on the conviction
+      that fate had it in for him all along.
+    entity: { tmdbId: 20367, tmdbType: movie, title: "Detour", year: 1945 }
+    source: "Ulmer, Detour (1945)."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      The very term "film noir" was coined by critics from which country, who
+      noticed a dark new turn in American movies after the war?
+    options:
+      - { id: a, text: "the United States" }
+      - { id: b, text: "Germany" }
+      - { id: c, text: "France", correct: true }
+      - { id: d, text: "Italy" }
+    explanation: >
+      French critics coined "film noir" in 1946 and a 1955 book by Borde and
+      Chaumeton fixed it. The American directors who made these films never used
+      the label themselves.
+    source: "French origin of the term film noir."

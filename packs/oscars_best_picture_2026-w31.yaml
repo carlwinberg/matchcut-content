@@ -1,0 +1,177 @@
+# oscars_best_picture_2026-w31.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: oscars_best_picture_2026-w31
+title: "And the Award Goes To"
+theme: oscars-best-picture
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-07-31
+leaderboard:
+  opens:  2026-07-31
+  closes: 2026-08-07
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A mute cleaning lady falls in love with an amphibious creature held in a
+      Cold War government lab. Which Best Picture winner is this?
+    options:
+      - { id: a, text: "Pan's Labyrinth" }
+      - { id: b, text: "The Shape of Water", correct: true }
+      - { id: c, text: "Splash" }
+      - { id: d, text: "The Creature Walks Among Us" }
+    explanation: >
+      Guillermo del Toro's The Shape of Water, with Sally Hawkins as the silent
+      Elisa, won Best Picture. Pan's Labyrinth is also del Toro, the trap, but it
+      never won the top award.
+    entity: { tmdbId: 399055, tmdbType: movie, title: "The Shape of Water", year: 2017 }
+    source: "del Toro, The Shape of Water (2017); 90th Academy Awards."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "Here's looking at you, kid." A jaded nightclub owner says it to his lost
+      love in which Best Picture winner?
+    options:
+      - { id: a, text: "Gone with the Wind" }
+      - { id: b, text: "From Here to Eternity" }
+      - { id: c, text: "An Affair to Remember" }
+      - { id: d, text: "Casablanca", correct: true }
+    explanation: >
+      Rick Blaine says it to Ilsa in Casablanca, which took Best Picture at the
+      16th Academy Awards. The line was improvised by Bogart and became the
+      film's signature.
+    entity: { tmdbId: 289, tmdbType: movie, title: "Casablanca", year: 1943 }
+    source: "Curtiz, Casablanca; 16th Academy Awards, Best Picture."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      It Happened One Night, One Flew Over the Cuckoo's Nest and The Silence of
+      the Lambs share a rare Oscar feat. What?
+    options:
+      - { id: a, text: "they were all remakes" }
+      - { id: b, text: "they all lost money on release" }
+      - { id: c, text: "they swept the five biggest awards", correct: true }
+      - { id: d, text: "each was the first film of a trilogy" }
+    explanation: >
+      Only these three have taken the Big Five in a single night: Picture,
+      Director, Actor, Actress and Screenplay. No film has matched them since
+      1991.
+    source: "The Big Five Oscar sweeps."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these won Best Picture. Which one lost, in a famous upset?
+    options:
+      - { id: a, text: "Saving Private Ryan", correct: true }
+      - { id: b, text: "Shakespeare in Love" }
+      - { id: c, text: "American Beauty" }
+      - { id: d, text: "Chicago" }
+    explanation: >
+      Shakespeare in Love, American Beauty and Chicago all took the top prize.
+      Saving Private Ryan lost the 1998 race to Shakespeare in Love, an outcome
+      still held up as a classic Academy upset.
+    entity: { tmdbId: 857, tmdbType: movie, title: "Saving Private Ryan", year: 1998 }
+    source: "71st Academy Awards; Saving Private Ryan's Best Picture loss."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      Only one sequel has won Best Picture after the film before it had also won.
+      Name the sequel.
+    options:
+      - { id: a, text: "The Lord of the Rings: The Return of the King" }
+      - { id: b, text: "Rocky II" }
+      - { id: c, text: "The Godfather Part II", correct: true }
+      - { id: d, text: "Toy Story 3" }
+    explanation: >
+      The Godfather Part II won, following The Godfather's own win, a back-to-back
+      unique in Oscar history. Return of the King also won as a sequel, but its
+      predecessors did not, so it does not fit.
+    entity: { tmdbId: 240, tmdbType: movie, title: "The Godfather Part II", year: 1974 }
+    source: "47th Academy Awards; The Godfather Part II."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Which 1994 Best Picture winner was adapted from Winston Groom's novel about
+      a slow-witted man who keeps stumbling into the great events of his age?
+    options:
+      - { id: a, text: "Rain Man" }
+      - { id: b, text: "Forrest Gump", correct: true }
+      - { id: c, text: "Big Fish" }
+      - { id: d, text: "The Green Mile" }
+    explanation: >
+      Forrest Gump came from Groom's novel, though the film softened its sharper,
+      more satirical hero. Robert Zemeckis directed and Tom Hanks won Best Actor.
+    entity: { tmdbId: 13, tmdbType: movie, title: "Forrest Gump", year: 1994 }
+    source: "Zemeckis, Forrest Gump (1994); Groom novel (1986)."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Producer Saul Zaentz won Best Picture three times, twice with one director,
+      who made both One Flew Over the Cuckoo's Nest and Amadeus. Who was the
+      director?
+    options:
+      - { id: a, text: "Norman Jewison" }
+      - { id: b, text: "Robert Wise" }
+      - { id: c, text: "Mike Nichols" }
+      - { id: d, text: "Milos Forman", correct: true }
+    explanation: >
+      Milos Forman directed both Zaentz-produced winners. Zaentz's third Best
+      Picture came later with The English Patient, under a different director.
+    source: "Saul Zaentz and Milos Forman; Best Picture wins."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      At the 2017 ceremony, which film was the real Best Picture winner after La
+      La Land had been mistakenly announced and had to hand the award back?
+    options:
+      - { id: a, text: "Moonlight", correct: true }
+      - { id: b, text: "Manchester by the Sea" }
+      - { id: c, text: "Hidden Figures" }
+      - { id: d, text: "Arrival" }
+    explanation: >
+      A wrong envelope handed La La Land the announcement, but Moonlight was the
+      actual winner, and the correction played out live on stage, the most famous
+      gaffe in Oscar history.
+    entity: { tmdbId: 376867, tmdbType: movie, title: "Moonlight", year: 2016 }
+    source: "89th Academy Awards; the Best Picture envelope error."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      Which 1990 Best Picture winner beat Goodfellas to the prize, a result
+      critics have second-guessed ever since?
+    options:
+      - { id: a, text: "Driving Miss Daisy" }
+      - { id: b, text: "Dances with Wolves", correct: true }
+      - { id: c, text: "Ghost" }
+      - { id: d, text: "Born on the Fourth of July" }
+    explanation: >
+      Kevin Costner's Dances with Wolves took Picture and Director over
+      Goodfellas. Its standing has slipped as Scorsese's film has only grown in
+      stature.
+    entity: { tmdbId: 581, tmdbType: movie, title: "Dances with Wolves", year: 1990 }
+    source: "63rd Academy Awards; Dances with Wolves over Goodfellas."
+  - id: q10
+    type: reception
+    difficulty: 2
+    prompt: >
+      Which 2019 film became the first ever made in a language other than English
+      to win Best Picture?
+    options:
+      - { id: a, text: "Roma" }
+      - { id: b, text: "Crouching Tiger, Hidden Dragon" }
+      - { id: c, text: "Life Is Beautiful" }
+      - { id: d, text: "Parasite", correct: true }
+    explanation: >
+      Bong Joon-ho's Parasite broke the English-language barrier at the 2020
+      ceremony, also winning Director, Original Screenplay and International
+      Feature. Roma had come close the year before but lost the top prize.
+    entity: { tmdbId: 496243, tmdbType: movie, title: "Parasite", year: 2019 }
+    source: "Bong Joon-ho, Parasite (2019); 92nd Academy Awards."

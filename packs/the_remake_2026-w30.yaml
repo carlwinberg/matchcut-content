@@ -1,0 +1,183 @@
+# the_remake_2026-w30.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: the_remake_2026-w30
+title: "Better the Second Time"
+theme: the-remake
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-07-24
+leaderboard:
+  opens:  2026-07-24
+  closes: 2026-07-31
+questions:
+  - id: q1
+    type: scene
+    difficulty: 2
+    prompt: >
+      Fresh out of prison, a silver-tongued thief assembles a crew of eleven to
+      rob three Las Vegas casinos on the same night. Which 2001 remake opens this
+      way?
+    options:
+      - { id: a, text: "Heat" }
+      - { id: b, text: "The Italian Job" }
+      - { id: c, text: "Now You See Me" }
+      - { id: d, text: "Ocean's Eleven", correct: true }
+    explanation: >
+      Danny Ocean walks out of prison and straight into the heist in Steven
+      Soderbergh's Ocean's Eleven, a remake of the 1960 Rat Pack film that is
+      widely judged the sharper of the two.
+    entity: { tmdbId: 161, tmdbType: movie, title: "Ocean's Eleven", year: 2001 }
+    source: "Soderbergh, Ocean's Eleven (2001)."
+  - id: q2
+    type: quote
+    difficulty: 3
+    prompt: >
+      "I don't want to be a product of my environment. I want my environment to
+      be a product of me." A Boston crime boss opens which 2006 film with that
+      line?
+    options:
+      - { id: a, text: "The Town" }
+      - { id: b, text: "The Departed", correct: true }
+      - { id: c, text: "Mystic River" }
+      - { id: d, text: "Black Mass" }
+    explanation: >
+      Frank Costello, played by Jack Nicholson, narrates the opening of The
+      Departed, Martin Scorsese's remake of Hong Kong's Infernal Affairs. It won
+      Best Picture and his only directing Oscar.
+    entity: { tmdbId: 1422, tmdbType: movie, title: "The Departed", year: 2006 }
+    source: "Scorsese, The Departed (2006)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      The Birdcage, Twelve Monkeys and True Lies are all Hollywood remakes of
+      films from which national cinema?
+    options:
+      - { id: a, text: "French", correct: true }
+      - { id: b, text: "Japanese" }
+      - { id: c, text: "Italian" }
+      - { id: d, text: "German" }
+    explanation: >
+      They rework La Cage aux Folles, La Jetee and La Totale! in turn. Hollywood
+      has long mined French cinema for English-language do-overs, with very mixed
+      results.
+    source: "American remakes of French films."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these were Hollywood remakes of Japanese horror films. Which was
+      an original?
+    options:
+      - { id: a, text: "The Ring" }
+      - { id: b, text: "The Grudge" }
+      - { id: c, text: "The Others", correct: true }
+      - { id: d, text: "Dark Water" }
+    explanation: >
+      The Ring, The Grudge and Dark Water all remade J-horror hits. The Others,
+      Alejandro Amenabar's ghost story with Nicole Kidman, was an original, so it
+      is the odd one out.
+    entity: { tmdbId: 1933, tmdbType: movie, title: "The Others", year: 2001 }
+    source: "Amenabar, The Others (2001); J-horror remake cycle."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      Nosferatu (1922), Werner Herzog's 1979 version and the 2024 film all
+      descend from one novel the silent original could not legally name. Which?
+    options:
+      - { id: a, text: "Carmilla" }
+      - { id: b, text: "Varney the Vampire" }
+      - { id: c, text: "Frankenstein" }
+      - { id: d, text: "Dracula", correct: true }
+    explanation: >
+      Murnau's Nosferatu was an unauthorised adaptation of Bram Stoker's Dracula,
+      changing the names to dodge the estate, which sued anyway. Every later
+      Nosferatu openly traces back to the same book.
+    source: "Murnau, Nosferatu (1922); Stoker, Dracula (1897)."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      John Carpenter's The Thing (1982) and the 1951 film it remade both adapt
+      which science fiction novella?
+    options:
+      - { id: a, text: "Who Goes There?", correct: true }
+      - { id: b, text: "I Am Legend" }
+      - { id: c, text: "The Body Snatchers" }
+      - { id: d, text: "The Colour Out of Space" }
+    explanation: >
+      Both come from John W. Campbell's novella Who Goes There?, about a
+      shape-shifting alien thawed out in the Antarctic. Carpenter's version
+      restored the paranoia and body horror the 1951 film had set aside.
+    source: "Carpenter, The Thing (1982); Campbell, Who Goes There? (1938)."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Robert De Niro and Martin Scorsese reunited for a 1991 remake of a 1962
+      thriller, casting the original's stars Robert Mitchum and Gregory Peck in
+      cameos. Name the film.
+    options:
+      - { id: a, text: "Mean Streets" }
+      - { id: b, text: "Cape Fear", correct: true }
+      - { id: c, text: "Casino" }
+      - { id: d, text: "Goodfellas" }
+    explanation: >
+      In Cape Fear, De Niro plays the vengeful Max Cady, the role Mitchum
+      originated. Scorsese wove both Mitchum and Peck into the remake as a salute
+      to the 1962 version.
+    entity: { tmdbId: 1598, tmdbType: movie, title: "Cape Fear", year: 1991 }
+    source: "Scorsese, Cape Fear (1991); J. Lee Thompson, Cape Fear (1962)."
+  - id: q8
+    type: production
+    difficulty: 2
+    prompt: >
+      Which 1959 epic, itself a remake of a 1925 silent, staged a nine-minute
+      chariot race on a vast eighteen-acre set and went on to win a record eleven
+      Oscars?
+    options:
+      - { id: a, text: "Spartacus" }
+      - { id: b, text: "Cleopatra" }
+      - { id: c, text: "El Cid" }
+      - { id: d, text: "Ben-Hur", correct: true }
+    explanation: >
+      Ben-Hur rebuilt its source as a widescreen blockbuster, the chariot race
+      filmed over months on a huge set near Rome. Its eleven Academy Awards
+      stood as the record for decades.
+    entity: { tmdbId: 665, tmdbType: movie, title: "Ben-Hur", year: 1959 }
+    source: "Wyler, Ben-Hur (1959); remake of the 1925 silent."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      Which 1998 American take on a Japanese monster was so disowned that the
+      creature's home studio, Toho, later renamed that incarnation "Zilla" to
+      disavow it?
+    options:
+      - { id: a, text: "Pacific Rim" }
+      - { id: b, text: "Cloverfield" }
+      - { id: c, text: "Godzilla", correct: true }
+      - { id: d, text: "King Kong" }
+    explanation: >
+      Roland Emmerich's Godzilla let down fans and Toho alike, so the studio
+      rebranded the leaner American beast as Zilla, the joke being that it had
+      lost the God. The name stuck in later Toho films.
+    entity: { tmdbId: 929, tmdbType: movie, title: "Godzilla", year: 1998 }
+    source: "Emmerich, Godzilla (1998); Toho's Zilla rebrand."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 1986 David Cronenberg film, a remake of a 1958 horror picture, was a
+      hit with critics and audiences and won an Academy Award for its makeup?
+    options:
+      - { id: a, text: "The Fly", correct: true }
+      - { id: b, text: "Re-Animator" }
+      - { id: c, text: "Scanners" }
+      - { id: d, text: "Hellraiser" }
+    explanation: >
+      The Fly, with Jeff Goldblum slowly fusing with an insect, is one of the few
+      remakes widely judged better than its source. Its grisly transformation
+      effects took the makeup Oscar.
+    entity: { tmdbId: 9426, tmdbType: movie, title: "The Fly", year: 1986 }
+    source: "Cronenberg, The Fly (1986); 59th Academy Awards, Best Makeup."
