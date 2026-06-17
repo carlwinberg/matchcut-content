@@ -9,6 +9,12 @@ field names):
     `date` format asserted, against schema/pack.schema.json.
   * Lint (MCG-14): the checks JSON Schema can't express — filename stem == id,
     unique question/option ids, and releaseDate <= opens <= closes.
+  * Cross-pack lint: a film used as a correct answer must not be reused as an
+    answer in another pack (the "spent films" no-reuse rule from the theme
+    schedule). Keyed on the answer's TMDB entity id — the unambiguous single-film
+    signal; non-film answers (people, novels, plays) carry no entity and are not
+    spent. Always evaluated over the whole packs/ corpus, so it holds even when a
+    single pack is passed on the command line.
 
 Not yet wired here:
   - CI as a required, blocking check  -> MCG-15
@@ -135,6 +141,61 @@ def lint_pack(path: Path, data) -> list[str]:
     return out
 
 
+def spent_answer_films(data):
+    """Yield (tmdbId, title, year, qid) for each correct-answer film in a pack.
+
+    A film is "spent" through its `entity` block — the TMDB anchor the schema
+    only attaches to a correct answer that is a single titled work. Answers that
+    are people, novels or plays carry no entity and are deliberately not spent.
+    Defensive against missing/ill-typed keys so it can run alongside a failing
+    schema pass.
+    """
+    if not isinstance(data, dict):
+        return
+    for q in data.get("questions") or []:
+        if not isinstance(q, dict):
+            continue
+        entity = q.get("entity")
+        if isinstance(entity, dict) and isinstance(entity.get("tmdbId"), int):
+            yield entity["tmdbId"], entity.get("title"), entity.get("year"), q.get("id")
+
+
+def reuse_errors(packs) -> list[str]:
+    """Cross-pack lint: no answer film (by TMDB id) may be spent by two packs.
+
+    `packs` is an iterable of (pack_id, parsed_data). Catches a film reused as a
+    correct answer in a later pack, and also the same film answered twice within
+    one pack. First spend wins; every later spend is reported against it.
+    """
+    seen: dict[int, tuple] = {}
+    out: list[str] = []
+    for pack_id, data in packs:
+        for tmdb_id, title, year, qid in spent_answer_films(data):
+            if tmdb_id in seen:
+                p0, q0, t0, _ = seen[tmdb_id]
+                out.append(
+                    f"  {pack_id}/{qid}: answer film '{title}' ({year}, tmdbId "
+                    f"{tmdb_id}) already spent by {p0}/{q0} ('{t0}')"
+                )
+            else:
+                seen[tmdb_id] = (pack_id, qid, title, year)
+    return out
+
+
+def load_corpus(paths) -> list[tuple]:
+    """[(pack_id, data)] for each parseable pack; skips YAML/non-object failures
+    (those are reported by the per-file schema/lint pass)."""
+    corpus = []
+    for path in paths:
+        try:
+            data = load_pack(path)
+        except yaml.YAMLError:
+            continue
+        if isinstance(data, dict):
+            corpus.append((data.get("id") or path.stem, data))
+    return corpus
+
+
 def check_pack(validator: Draft202012Validator, path: Path) -> list[str]:
     try:
         data = load_pack(path)
@@ -158,8 +219,19 @@ def main(argv: list[str]) -> int:
             print("\n".join(errs))
         else:
             print(f"ok   {path.name}")
+
+    # Cross-pack: always evaluated over the whole corpus, not just the files
+    # passed in, so reuse is caught even when one pack is validated on its own.
+    reuse = reuse_errors(load_corpus(sorted((ROOT / "packs").glob("*.yaml"))))
+    if reuse:
+        failed += 1
+        print("FAIL (cross-pack: answer-film reuse)")
+        print("\n".join(reuse))
+    else:
+        print("ok   (cross-pack: no answer-film reuse)")
+
     if failed:
-        print(f"\n{failed} pack(s) failed validation", file=sys.stderr)
+        print(f"\n{failed} check(s) failed validation", file=sys.stderr)
     return 1 if failed else 0
 
 

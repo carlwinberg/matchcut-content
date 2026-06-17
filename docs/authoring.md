@@ -13,7 +13,11 @@ app in v1; that's deferred until the weekly rhythm earns it).
 2. **Fact-check** the TMDB anchors: `TMDB_API_KEY=… python3 tools/tmdb_verify.py`
    confirms each `entity`'s canonical title/year (MCG-49). Report-only — it never
    edits packs or gates the build.
-3. **Validate**: `python3 tools/validate.py` — schema + non-schema lint. Must pass.
+3. **Validate**: `python3 tools/validate.py` — schema + non-schema lint, plus the
+   cross-pack no-reuse guard (a film already used as an answer can't be answered
+   again). Must pass. List what's spent with `python3 tools/spent_films.py`, and
+   refresh the ledger with `python3 tools/spent_films.py --write`
+   (→ `docs/spent-films.md`).
 4. **Build** (optional, to preview the artifact): `python3 tools/build_packs.py`
    → `dist/<id>-<packVersion>.sqlite` + `manifest.json`.
 5. **PR** to `main`. CI re-runs validate + tests + build and, on merge, publishes
@@ -65,6 +69,12 @@ value-independent (no "as shown above" / option-letter references).
   (movie/tv); nothing in the game depends on it. Omit it when the answer isn't a
   single title (a `connection`'s shared DP, a `partnership`'s pair). `source` is
   required regardless.
+- **No film spent twice** — a film used as a correct answer is *spent* and can't
+  be the answer in another pack (keyed on the answer's `entity` TMDB id;
+  entity-less answers like people, novels and plays are not spent). Enforced
+  across the whole `packs/` corpus by `validate.py`; the derived ledger lives in
+  `docs/spent-films.md` (`tools/spent_films.py`). It's a film, not a *theme*,
+  rule: marquee themes still recur a year apart, just with fresh answers.
 
 ## Weekly cadence
 
