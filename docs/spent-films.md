@@ -6,6 +6,25 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 `tools/validate.py`; this file is the browsable view. Refresh with
 `python3 tools/spent_films.py --write`.
 
+## british_cinema_2026-w29
+
+- Chariots of Fire (1981) — tmdbId 9443 [q10]
+- Get Carter (1971) — tmdbId 1485 [q2]
+- Kes (1970) — tmdbId 13384 [q8]
+- The Loneliness of the Long Distance Runner (1962) — tmdbId 16103 [q9]
+- The Wicker Man (1973) — tmdbId 16307 [q1]
+- Witchfinder General (1968) — tmdbId 31965 [q4]
+
+## cinematographers_2026-w28
+
+- Apocalypse Now (1979) — tmdbId 28 [q2]
+- Days of Heaven (1978) — tmdbId 16642 [q8]
+- Mudbound (2017) — tmdbId 414425 [q10]
+- Out of Africa (1985) — tmdbId 606 [q6]
+- Road to Perdition (2002) — tmdbId 4147 [q9]
+- Roma (2018) — tmdbId 426426 [q4]
+- Schindler's List (1993) — tmdbId 424 [q1]
+
 ## composers_and_scores_2026-w27
 
 - Amadeus (1984) — tmdbId 279 [q2]
@@ -17,9 +36,31 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Troy (2004) — tmdbId 652 [q9]
 - West Side Story (1961) — tmdbId 1725 [q6]
 
+## film_noir_2026-w32
+
+- Detour (1945) — tmdbId 20367 [q9]
+- Double Indemnity (1944) — tmdbId 996 [q1]
+- Gilda (1946) — tmdbId 3767 [q4]
+- Kiss Me Deadly (1955) — tmdbId 18030 [q5]
+- Scarlet Street (1945) — tmdbId 17058 [q7]
+- The Asphalt Jungle (1950) — tmdbId 16958 [q8]
+- The Killers (1946) — tmdbId 14638 [q6]
+- The Maltese Falcon (1941) — tmdbId 963 [q2]
+
 ## noir_shadows_2026-w23
 
 - Sunset Boulevard (1950) — tmdbId 599 [q1]
+
+## oscars_best_picture_2026-w31
+
+- Casablanca (1943) — tmdbId 289 [q2]
+- Dances with Wolves (1990) — tmdbId 581 [q9]
+- Forrest Gump (1994) — tmdbId 13 [q6]
+- Moonlight (2016) — tmdbId 376867 [q8]
+- Parasite (2019) — tmdbId 496243 [q10]
+- Saving Private Ryan (1998) — tmdbId 857 [q4]
+- The Godfather Part II (1974) — tmdbId 240 [q5]
+- The Shape of Water (2017) — tmdbId 399055 [q1]
 
 ## pre_code_hollywood_2026-w25
 
@@ -41,28 +82,74 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Lord of the Rings: The Return of the King (2003) — tmdbId 122 [q10]
 - The Princess Bride (1987) — tmdbId 2493 [q2]
 
-## All spent films (23)
+## the_remake_2026-w30
+
+- Ben-Hur (1959) — tmdbId 665 [q8]
+- Cape Fear (1991) — tmdbId 1598 [q7]
+- Godzilla (1998) — tmdbId 929 [q9]
+- Ocean's Eleven (2001) — tmdbId 161 [q1]
+- The Departed (2006) — tmdbId 1422 [q2]
+- The Fly (1986) — tmdbId 9426 [q10]
+- The Others (2001) — tmdbId 1933 [q4]
+
+## All spent films (59)
 
 - Amadeus (1984) — tmdbId 279 — composers_and_scores_2026-w27/q2
+- Apocalypse Now (1979) — tmdbId 28 — cinematographers_2026-w28/q2
+- Ben-Hur (1959) — tmdbId 665 — the_remake_2026-w30/q8
+- Cape Fear (1991) — tmdbId 1598 — the_remake_2026-w30/q7
+- Casablanca (1943) — tmdbId 289 — oscars_best_picture_2026-w31/q2
+- Chariots of Fire (1981) — tmdbId 9443 — british_cinema_2026-w29/q10
 - Close Encounters of the Third Kind (1977) — tmdbId 840 — composers_and_scores_2026-w27/q1
+- Dances with Wolves (1990) — tmdbId 581 — oscars_best_picture_2026-w31/q9
+- Days of Heaven (1978) — tmdbId 16642 — cinematographers_2026-w28/q8
+- Detour (1945) — tmdbId 20367 — film_noir_2026-w32/q9
+- Double Indemnity (1944) — tmdbId 996 — film_noir_2026-w32/q1
+- Forrest Gump (1994) — tmdbId 13 — oscars_best_picture_2026-w31/q6
 - Gattaca (1997) — tmdbId 782 — screen_adaptations_2026-w26/q4
+- Get Carter (1971) — tmdbId 1485 — british_cinema_2026-w29/q2
+- Gilda (1946) — tmdbId 3767 — film_noir_2026-w32/q4
 - Gladiator (2000) — tmdbId 98 — composers_and_scores_2026-w27/q4
+- Godzilla (1998) — tmdbId 929 — the_remake_2026-w30/q9
 - I Am a Fugitive from a Chain Gang (1932) — tmdbId 29740 — pre_code_hollywood_2026-w25/q9
 - It Happened One Night (1934) — tmdbId 3078 — pre_code_hollywood_2026-w25/q10
 - Jaws (1975) — tmdbId 578 — screen_adaptations_2026-w26/q8
+- Kes (1970) — tmdbId 13384 — british_cinema_2026-w29/q8
+- Kiss Me Deadly (1955) — tmdbId 18030 — film_noir_2026-w32/q5
 - Little Caesar (1931) — tmdbId 27899 — pre_code_hollywood_2026-w25/q2
+- Moonlight (2016) — tmdbId 376867 — oscars_best_picture_2026-w31/q8
+- Mudbound (2017) — tmdbId 414425 — cinematographers_2026-w28/q10
+- Ocean's Eleven (2001) — tmdbId 161 — the_remake_2026-w30/q1
 - One Flew Over the Cuckoo's Nest (1975) — tmdbId 510 — screen_adaptations_2026-w26/q9
+- Out of Africa (1985) — tmdbId 606 — cinematographers_2026-w28/q6
+- Parasite (2019) — tmdbId 496243 — oscars_best_picture_2026-w31/q10
 - Red-Headed Woman (1932) — tmdbId 77966 — pre_code_hollywood_2026-w25/q4
+- Road to Perdition (2002) — tmdbId 4147 — cinematographers_2026-w28/q9
+- Roma (2018) — tmdbId 426426 — cinematographers_2026-w28/q4
+- Saving Private Ryan (1998) — tmdbId 857 — oscars_best_picture_2026-w31/q4
 - Scarface (1932) — tmdbId 877 — pre_code_hollywood_2026-w25/q5
+- Scarlet Street (1945) — tmdbId 17058 — film_noir_2026-w32/q7
+- Schindler's List (1993) — tmdbId 424 — cinematographers_2026-w28/q1
 - Shanghai Express (1932) — tmdbId 875 — pre_code_hollywood_2026-w25/q7
 - Sunset Boulevard (1950) — tmdbId 599 — noir_shadows_2026-w23/q1
 - Tarzan and His Mate (1934) — tmdbId 18994 — pre_code_hollywood_2026-w25/q8
+- The Asphalt Jungle (1950) — tmdbId 16958 — film_noir_2026-w32/q8
+- The Departed (2006) — tmdbId 1422 — the_remake_2026-w30/q2
+- The Fly (1986) — tmdbId 9426 — the_remake_2026-w30/q10
 - The Godfather (1972) — tmdbId 238 — screen_adaptations_2026-w26/q1
+- The Godfather Part II (1974) — tmdbId 240 — oscars_best_picture_2026-w31/q5
 - The Hateful Eight (2015) — tmdbId 273248 — composers_and_scores_2026-w27/q10
+- The Killers (1946) — tmdbId 14638 — film_noir_2026-w32/q6
+- The Loneliness of the Long Distance Runner (1962) — tmdbId 16103 — british_cinema_2026-w29/q9
 - The Lord of the Rings: The Return of the King (2003) — tmdbId 122 — screen_adaptations_2026-w26/q10
+- The Maltese Falcon (1941) — tmdbId 963 — film_noir_2026-w32/q2
+- The Others (2001) — tmdbId 1933 — the_remake_2026-w30/q4
 - The Princess Bride (1987) — tmdbId 2493 — screen_adaptations_2026-w26/q2
 - The Public Enemy (1931) — tmdbId 17687 — pre_code_hollywood_2026-w25/q1
+- The Shape of Water (2017) — tmdbId 399055 — oscars_best_picture_2026-w31/q1
 - The Third Man (1949) — tmdbId 1092 — composers_and_scores_2026-w27/q8
+- The Wicker Man (1973) — tmdbId 16307 — british_cinema_2026-w29/q1
 - Torn Curtain (1966) — tmdbId 5780 — composers_and_scores_2026-w27/q7
 - Troy (2004) — tmdbId 652 — composers_and_scores_2026-w27/q9
 - West Side Story (1961) — tmdbId 1725 — composers_and_scores_2026-w27/q6
+- Witchfinder General (1968) — tmdbId 31965 — british_cinema_2026-w29/q4
