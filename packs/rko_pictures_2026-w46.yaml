@@ -1,0 +1,178 @@
+# rko_pictures_2026-w46.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: rko_pictures_2026-w46
+title: "The Smallest Major"
+theme: rko-pictures
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-11-13
+leaderboard:
+  opens:  2026-11-13
+  closes: 2026-11-20
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A giant ape, smitten with a captured woman, makes his last stand atop the
+      Empire State Building, swatting at the biplanes circling him. Which 1933
+      film?
+    options:
+      - { id: a, text: "Mighty Joe Young" }
+      - { id: b, text: "The Lost World" }
+      - { id: c, text: "Son of Kong" }
+      - { id: d, text: "King Kong", correct: true }
+    explanation: >
+      King Kong climbs the new Empire State Building and falls to the planes, the
+      film's tragic finish. The hit reportedly helped pull RKO back from the brink
+      during the Depression.
+    entity: { tmdbId: 244, tmdbType: movie, title: "King Kong", year: 1933 }
+    source: "Cooper/Schoedsack, King Kong (1933, RKO)."
+  - id: q2
+    type: quote
+    difficulty: 3
+    prompt: >
+      A doomed private eye, asked whether there is a way to win, answers, "There's
+      a way to lose more slowly." Which 1947 RKO noir?
+    options:
+      - { id: a, text: "Murder, My Sweet" }
+      - { id: b, text: "Out of the Past", correct: true }
+      - { id: c, text: "Crossfire" }
+      - { id: d, text: "The Set-Up" }
+    explanation: >
+      Jeff Bailey knows he is trapped in Out of the Past, and the line sums up the
+      whole fatalistic mood. Robert Mitchum's weary cool became the model for the
+      noir antihero.
+    entity: { tmdbId: 678, tmdbType: movie, title: "Out of the Past", year: 1947 }
+    source: "Tourneur, Out of the Past (1947, RKO)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      RKO's low-budget horror unit of the 1940s, which made Cat People and I
+      Walked with a Zombie, was led by which producer who turned cheapness into
+      atmosphere?
+    options:
+      - { id: a, text: "Roger Corman" }
+      - { id: b, text: "William Castle" }
+      - { id: c, text: "Val Lewton", correct: true }
+      - { id: d, text: "Herman Cohen" }
+    explanation: >
+      Val Lewton made suggestive, shadowy horror on tiny budgets, letting the
+      unseen do the work. His unit proved that mood could matter more than
+      monsters.
+    source: "Val Lewton's RKO horror unit."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these were RKO productions. Which came from David O. Selznick and
+      MGM instead?
+    options:
+      - { id: a, text: "Gone with the Wind", correct: true }
+      - { id: b, text: "Bringing Up Baby" }
+      - { id: c, text: "Swing Time" }
+      - { id: d, text: "Suspicion" }
+    explanation: >
+      Bringing Up Baby, Swing Time and Suspicion are all RKO. Gone with the Wind
+      was Selznick's, released through MGM, so it is the outlier.
+    entity: { tmdbId: 770, tmdbType: movie, title: "Gone with the Wind", year: 1939 }
+    source: "Fleming, Gone with the Wind (1939); RKO filmography."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      King Kong's groundbreaking stop-motion animation was created by which
+      pioneer, who went on to mentor Ray Harryhausen?
+    options:
+      - { id: a, text: "George Pal" }
+      - { id: b, text: "Eiji Tsuburaya" }
+      - { id: c, text: "Jim Danforth" }
+      - { id: d, text: "Willis O'Brien", correct: true }
+    explanation: >
+      Willis O'Brien animated Kong frame by frame and later guided the young Ray
+      Harryhausen, who carried the craft forward for decades. The line of
+      stop-motion creatures runs straight from Kong.
+    source: "Willis O'Brien, King Kong animation."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      RKO's lavish 1939 production of The Hunchback of Notre Dame, starring
+      Charles Laughton, was adapted from a novel by which author?
+    options:
+      - { id: a, text: "Alexandre Dumas" }
+      - { id: b, text: "Victor Hugo", correct: true }
+      - { id: c, text: "Gaston Leroux" }
+      - { id: d, text: "Emile Zola" }
+    explanation: >
+      Victor Hugo wrote the novel, and Laughton's tender, tormented Quasimodo made
+      the RKO film a classic. Leroux, the trap, wrote the other great hunchbacked
+      figure of horror, the Phantom.
+    source: "Dieterle, The Hunchback of Notre Dame (1939, RKO); Hugo novel."
+  - id: q7
+    type: partnership
+    difficulty: 2
+    prompt: >
+      Which dancing duo defined RKO's 1930s musicals, gliding through Top Hat and
+      Swing Time?
+    options:
+      - { id: a, text: "Fred Astaire and Ginger Rogers", correct: true }
+      - { id: b, text: "Gene Kelly and Cyd Charisse" }
+      - { id: c, text: "Mickey Rooney and Judy Garland" }
+      - { id: d, text: "Donald O'Connor and Debbie Reynolds" }
+    explanation: >
+      Astaire and Rogers made a celebrated run of musicals at RKO, his polish and
+      her warmth carrying the studio through the decade. They were among its most
+      reliable draws.
+    source: "Astaire and Rogers at RKO."
+  - id: q8
+    type: production
+    difficulty: 4
+    prompt: >
+      Cat People (1942) pioneered a trick of building tension and then snapping it
+      with a sudden, loud but harmless shock. The technique is nicknamed after its
+      producer. What is it called?
+    options:
+      - { id: a, text: "the jump cut" }
+      - { id: b, text: "the Vorkapich" }
+      - { id: c, text: "the Lewton Bus", correct: true }
+      - { id: d, text: "the Kuleshov effect" }
+    explanation: >
+      In Cat People a hissing bus arrives just as dread peaks, releasing the
+      tension with a jolt. The false scare became known as the Lewton Bus and a
+      staple of horror ever since.
+    source: "The Lewton Bus, from Cat People (1942)."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      RKO's decline sharpened after the studio was bought in 1948 by which
+      eccentric aviator-tycoon, whose erratic control hastened its end?
+    options:
+      - { id: a, text: "Joseph P. Kennedy" }
+      - { id: b, text: "Howard Hughes", correct: true }
+      - { id: c, text: "William Randolph Hearst" }
+      - { id: d, text: "Samuel Goldwyn" }
+    explanation: >
+      Howard Hughes took over RKO and ran it with whim and suspicion, draining
+      its talent and finances. Within a few years the oldest of the majors had
+      effectively stopped making films.
+    source: "Howard Hughes and the decline of RKO."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 1946 Hitchcock spy thriller for RKO paired Cary Grant and Ingrid
+      Bergman, and is celebrated for a long kiss that slyly skirted the Code's
+      three-second rule?
+    options:
+      - { id: a, text: "Suspicion" }
+      - { id: b, text: "Spellbound" }
+      - { id: c, text: "To Catch a Thief" }
+      - { id: d, text: "Notorious", correct: true }
+    explanation: >
+      In Notorious Grant and Bergman keep breaking off and resuming, nuzzling
+      through a near-three-minute embrace that never holds a single kiss too long.
+      It teased the Code without ever quite breaking it.
+    entity: { tmdbId: 303, tmdbType: movie, title: "Notorious", year: 1946 }
+    source: "Hitchcock, Notorious (1946, RKO)."

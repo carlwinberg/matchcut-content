@@ -1,0 +1,175 @@
+# german_expressionism_2026-w45.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: german_expressionism_2026-w45
+title: "Caligari's Shadow"
+theme: german-expressionism
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-11-06
+leaderboard:
+  opens:  2026-11-06
+  closes: 2026-11-13
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      In a towering future city, a scientist transfers a woman's likeness onto a
+      gleaming robot to stir up the downtrodden workers below. Which 1927 film?
+    options:
+      - { id: a, text: "Metropolis", correct: true }
+      - { id: b, text: "Things to Come" }
+      - { id: c, text: "Aelita" }
+      - { id: d, text: "Just Imagine" }
+    explanation: >
+      Fritz Lang's Metropolis gives the false Maria to the workers as an
+      agitator, its vision of a divided machine city still echoing through science
+      fiction. Its motto is that the heart must mediate between head and hands.
+    entity: { tmdbId: 19, tmdbType: movie, title: "Metropolis", year: 1927 }
+    source: "Lang, Metropolis (1927)."
+  - id: q2
+    type: quote
+    difficulty: 3
+    prompt: >
+      A man is haunted by a command that flashes at him again and again: "You
+      must become Caligari!" Which 1920 film, the founding work of German
+      Expressionism?
+    options:
+      - { id: a, text: "Nosferatu" }
+      - { id: b, text: "The Golem" }
+      - { id: c, text: "The Cabinet of Dr. Caligari", correct: true }
+      - { id: d, text: "Waxworks" }
+    explanation: >
+      The hallucinated order drives the asylum director in The Cabinet of Dr.
+      Caligari. Its painted, crooked world made it the cornerstone of the whole
+      movement.
+    entity: { tmdbId: 234, tmdbType: movie, title: "The Cabinet of Dr. Caligari", year: 1920 }
+    source: "Wiene, The Cabinet of Dr. Caligari (1920)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      What links the later careers of Fritz Lang, Billy Wilder, Robert Siodmak
+      and Edgar Ulmer after the early 1930s?
+    options:
+      - { id: a, text: "they all died young" }
+      - { id: b, text: "they fled Germany for Hollywood", correct: true }
+      - { id: c, text: "they abandoned film for the theatre" }
+      - { id: d, text: "they had all been cinematographers first" }
+    explanation: >
+      All four left as the Nazis rose and rebuilt their careers in America,
+      carrying the Expressionist sense of shadow with them. It is one reason film
+      noir looks so German.
+    source: "German emigre filmmakers in Hollywood."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these German films were directed by Fritz Lang. Which was directed
+      by Paul Wegener?
+    options:
+      - { id: a, text: "Die Nibelungen" }
+      - { id: b, text: "Spies" }
+      - { id: c, text: "Dr. Mabuse the Gambler" }
+      - { id: d, text: "The Golem", correct: true }
+    explanation: >
+      Die Nibelungen, Spies and Dr. Mabuse are all Lang. The Golem, the clay giant
+      brought to life in old Prague, was Wegener's, who also starred as the
+      creature.
+    entity: { tmdbId: 2972, tmdbType: movie, title: "The Golem: How He Came into the World", year: 1920 }
+    source: "Wegener, The Golem (1920); Fritz Lang filmography."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      German Expressionism's shadows and skewed angles fed not only film noir but
+      also which Hollywood horror cycle of the 1930s?
+    options:
+      - { id: a, text: "Universal Monsters", correct: true }
+      - { id: b, text: "the MGM musical" }
+      - { id: c, text: "the screwball comedy" }
+      - { id: d, text: "the singing Western" }
+    explanation: >
+      Universal's horror films drew their look straight from Expressionism, often
+      through emigre crew like Karl Freund. The misty graveyards and clawed
+      shadows are a German inheritance.
+    source: "Expressionism's influence on Universal horror."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      The Golem (1920) was based on a folk legend of a clay man brought to life,
+      tied to the old ghetto of which city?
+    options:
+      - { id: a, text: "Vienna" }
+      - { id: b, text: "Berlin" }
+      - { id: c, text: "Prague", correct: true }
+      - { id: d, text: "Warsaw" }
+    explanation: >
+      The Golem legend belongs to the Jewish quarter of Prague, where a rabbi is
+      said to have shaped a protector from clay. The film made that figure a
+      lasting image of horror cinema.
+    source: "The Golem of Prague legend."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Fritz Lang's monumental silent epics, including Metropolis and Die
+      Nibelungen, were co-written by his wife and collaborator. Who?
+    options:
+      - { id: a, text: "Lotte Eisner" }
+      - { id: b, text: "Leni Riefenstahl" }
+      - { id: c, text: "Vicki Baum" }
+      - { id: d, text: "Thea von Harbou", correct: true }
+    explanation: >
+      Thea von Harbou wrote with Lang through his German years, then stayed and
+      worked on when he fled. Their partnership produced his grandest silent
+      visions before it broke apart.
+    source: "Thea von Harbou and Fritz Lang."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Caligari's nightmarish look came not from camera tricks but from what,
+      created by Expressionist painters?
+    options:
+      - { id: a, text: "double exposures" }
+      - { id: b, text: "painted sets", correct: true }
+      - { id: c, text: "distorting lenses" }
+      - { id: d, text: "coloured gels" }
+    explanation: >
+      The crooked walls, leaning houses and even the shadows in Caligari were
+      painted directly onto flat sets and canvas. The distortion is art, not
+      optics, which is what makes it so dreamlike.
+    source: "The painted sets of Caligari."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      By his own much-repeated account, which director fled Germany the night
+      after Joseph Goebbels offered him a leading role in Nazi cinema?
+    options:
+      - { id: a, text: "Fritz Lang", correct: true }
+      - { id: b, text: "F.W. Murnau" }
+      - { id: c, text: "Robert Wiene" }
+      - { id: d, text: "G.W. Pabst" }
+    explanation: >
+      Lang told and retold the story of slipping out of Germany after Goebbels
+      offered to put him in charge of the film industry. The details may have
+      grown in the telling, but he did leave.
+    source: "Fritz Lang's account of fleeing Germany."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      The Cabinet of Dr. Caligari, often called the first true horror film, ends
+      with a twist revealing its narrator to be what?
+    options:
+      - { id: a, text: "a ghost" }
+      - { id: b, text: "the killer himself" }
+      - { id: c, text: "an inmate in an asylum", correct: true }
+      - { id: d, text: "already dead" }
+    explanation: >
+      The framing reveals Francis as a patient and Caligari as the asylum's
+      director, turning the whole tale into a delusion. That late switch has been
+      argued over ever since as a stroke of genius or a studio compromise.
+    source: "The framing twist of Caligari."

@@ -1,0 +1,178 @@
+# stage_to_screen_2026-w47.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: stage_to_screen_2026-w47
+title: "Opened Up for the Screen"
+theme: stage-to-screen
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-11-20
+leaderboard:
+  opens:  2026-11-20
+  closes: 2026-11-27
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      Drenched and anguished, a brutish man bellows his wife's name up a New
+      Orleans stairwell: "STELLA!" Which 1951 film of a Tennessee Williams play?
+    options:
+      - { id: a, text: "Cat on a Hot Tin Roof" }
+      - { id: b, text: "The Glass Menagerie" }
+      - { id: c, text: "A Streetcar Named Desire", correct: true }
+      - { id: d, text: "Baby Doll" }
+    explanation: >
+      Marlon Brando's Stanley howls up the stairs in A Streetcar Named Desire,
+      the raw, sweaty performance that announced Method acting on screen. Elia
+      Kazan brought much of the original stage cast with him.
+    entity: { tmdbId: 702, tmdbType: movie, title: "A Streetcar Named Desire", year: 1951 }
+    source: "Kazan, A Streetcar Named Desire (1951); Williams play."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      On the witness stand a furious colonel snaps, "You can't handle the truth!"
+      Which 1992 film of an Aaron Sorkin play?
+    options:
+      - { id: a, text: "A Few Good Men", correct: true }
+      - { id: b, text: "The Caine Mutiny" }
+      - { id: c, text: "Judgment at Nuremberg" }
+      - { id: d, text: "...And Justice for All" }
+    explanation: >
+      Jack Nicholson's Colonel Jessup erupts under questioning in A Few Good Men,
+      adapted by Sorkin from his own play. The courtroom showdown is pure stage
+      writing brought to the screen.
+    entity: { tmdbId: 881, tmdbType: movie, title: "A Few Good Men", year: 1992 }
+    source: "Reiner, A Few Good Men (1992); Sorkin play."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      A Streetcar Named Desire, Cat on a Hot Tin Roof and Suddenly, Last Summer
+      were all adapted from plays by which American playwright?
+    options:
+      - { id: a, text: "Arthur Miller" }
+      - { id: b, text: "Eugene O'Neill" }
+      - { id: c, text: "Edward Albee" }
+      - { id: d, text: "Tennessee Williams", correct: true }
+    explanation: >
+      All three came from Tennessee Williams, whose steamy Southern dramas were
+      catnip for Hollywood, even when the censors softened them. Miller and Albee,
+      the traps, supplied other stage-to-screen landmarks.
+    source: "Tennessee Williams adaptations."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these films were adapted from stage plays. Which came from an
+      original screenplay?
+    options:
+      - { id: a, text: "Glengarry Glen Ross" }
+      - { id: b, text: "Network", correct: true }
+      - { id: c, text: "Doubt" }
+      - { id: d, text: "Fences" }
+    explanation: >
+      Glengarry Glen Ross, Doubt and Fences were all plays first. Network was an
+      original screenplay by Paddy Chayefsky, even if its ranting monologues feel
+      written for a stage.
+    entity: { tmdbId: 10774, tmdbType: movie, title: "Network", year: 1976 }
+    source: "Lumet, Network (1976); original screenplay."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      Alfred Hitchcock filmed which Patrick Hamilton play as an experiment in
+      long, seemingly unbroken takes, confined to a single apartment?
+    options:
+      - { id: a, text: "Dial M for Murder" }
+      - { id: b, text: "Lifeboat" }
+      - { id: c, text: "Rope", correct: true }
+      - { id: d, text: "Sleuth" }
+    explanation: >
+      Rope keeps to one apartment in near-continuous shots, hiding its cuts in
+      bodies and furniture. The play's single set became the whole point of the
+      film.
+    entity: { tmdbId: 1580, tmdbType: movie, title: "Rope", year: 1948 }
+    source: "Hitchcock, Rope (1948); Hamilton play."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      The musical My Fair Lady set to song which George Bernard Shaw play, about a
+      phonetics professor remaking a flower girl?
+    options:
+      - { id: a, text: "Pygmalion", correct: true }
+      - { id: b, text: "Major Barbara" }
+      - { id: c, text: "Man and Superman" }
+      - { id: d, text: "Saint Joan" }
+    explanation: >
+      My Fair Lady musicalised Pygmalion, keeping Shaw's wit about class and
+      speech. The other three are also Shaw, the traps, but only Pygmalion gave
+      us Eliza Doolittle.
+    source: "My Fair Lady; Shaw's Pygmalion."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Mike Nichols filmed Edward Albee's savage play Who's Afraid of Virginia
+      Woolf? with which real-life married couple as the warring George and Martha?
+    options:
+      - { id: a, text: "Paul Newman and Joanne Woodward" }
+      - { id: b, text: "Richard Burton and Elizabeth Taylor", correct: true }
+      - { id: c, text: "Laurence Olivier and Vivien Leigh" }
+      - { id: d, text: "Humphrey Bogart and Lauren Bacall" }
+    explanation: >
+      Burton and Taylor, married and famously volatile, tore into Albee's bitter
+      couple. The film's frankness helped push the old Production Code toward
+      collapse.
+    source: "Nichols, Who's Afraid of Virginia Woolf? (1966)."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      For the single-room drama 12 Angry Men (1957), the director shot with
+      progressively longer lenses so the jury room seemed to close in. Name the
+      film.
+    options:
+      - { id: a, text: "The Caine Mutiny" }
+      - { id: b, text: "Witness for the Prosecution" }
+      - { id: c, text: "Inherit the Wind" }
+      - { id: d, text: "12 Angry Men", correct: true }
+    explanation: >
+      Sidney Lumet raised the camera and lengthened the lenses through 12 Angry
+      Men, so the walls press in as tempers fray. Almost the entire film plays out
+      in one sweltering room.
+    entity: { tmdbId: 389, tmdbType: movie, title: "12 Angry Men", year: 1957 }
+    source: "Lumet, 12 Angry Men (1957); Reginald Rose play."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      Which playwright, author of Death of a Salesman, was hauled before the House
+      Un-American Activities Committee and later married Marilyn Monroe?
+    options:
+      - { id: a, text: "Arthur Miller", correct: true }
+      - { id: b, text: "Clifford Odets" }
+      - { id: c, text: "Lillian Hellman" }
+      - { id: d, text: "Thornton Wilder" }
+    explanation: >
+      Arthur Miller refused to name names before HUAC and was convicted of
+      contempt, later overturned. His plays and his marriage to Monroe kept him in
+      the public eye for decades.
+    source: "Arthur Miller, HUAC and Marilyn Monroe."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 1989 film, adapted from Alfred Uhry's stage play about an elderly
+      Southern woman and her chauffeur, won the Best Picture Oscar?
+    options:
+      - { id: a, text: "Fried Green Tomatoes" }
+      - { id: b, text: "Steel Magnolias" }
+      - { id: c, text: "Driving Miss Daisy", correct: true }
+      - { id: d, text: "The Trip to Bountiful" }
+    explanation: >
+      Driving Miss Daisy took Best Picture, one of the few comedies of manners to
+      do so, and made Jessica Tandy the oldest Best Actress winner at the time. It
+      began as a small off-Broadway play.
+    entity: { tmdbId: 403, tmdbType: movie, title: "Driving Miss Daisy", year: 1989 }
+    source: "Beresford, Driving Miss Daisy (1989); Uhry play."

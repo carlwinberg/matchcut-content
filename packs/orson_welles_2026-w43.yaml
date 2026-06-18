@@ -1,0 +1,177 @@
+# orson_welles_2026-w43.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: orson_welles_2026-w43
+title: "Welles: Battles and Recuts"
+theme: orson-welles
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-10-23
+leaderboard:
+  opens:  2026-10-23
+  closes: 2026-10-30
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A dying tycoon drops a snow globe and whispers a single word, "Rosebud,"
+      sending a reporter hunting for its meaning. Which 1941 film?
+    options:
+      - { id: a, text: "The Magnificent Ambersons" }
+      - { id: b, text: "The Aviator" }
+      - { id: c, text: "Citizen Kane", correct: true }
+      - { id: d, text: "Mank" }
+    explanation: >
+      Citizen Kane opens on Kane's death and the word Rosebud, then circles his
+      life through clashing memories. The mystery of that word frames Welles's
+      whole shattered portrait of a great man.
+    entity: { tmdbId: 15, tmdbType: movie, title: "Citizen Kane", year: 1941 }
+    source: "Welles, Citizen Kane (1941)."
+  - id: q2
+    type: quote
+    difficulty: 3
+    prompt: >
+      Over the body of a corrupt policeman, a brothel madam shrugs, "He was some
+      kind of a man. What does it matter what you say about people?" Which 1958
+      film?
+    options:
+      - { id: a, text: "Touch of Evil", correct: true }
+      - { id: b, text: "The Stranger" }
+      - { id: c, text: "The Lady from Shanghai" }
+      - { id: d, text: "Mr. Arkadin" }
+    explanation: >
+      Marlene Dietrich's Tana delivers the epitaph for Welles's bloated Captain
+      Quinlan in Touch of Evil. The studio recut the film, and Welles's own
+      preferred version was only reconstructed decades later.
+    entity: { tmdbId: 1480, tmdbType: movie, title: "Touch of Evil", year: 1958 }
+    source: "Welles, Touch of Evil (1958)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      Welles shared the writing credit, and an Academy Award, for Citizen Kane
+      with which screenwriter, later the subject of a David Fincher film?
+    options:
+      - { id: a, text: "Ben Hecht" }
+      - { id: b, text: "Pauline Kael" }
+      - { id: c, text: "John Houseman" }
+      - { id: d, text: "Herman J. Mankiewicz", correct: true }
+    explanation: >
+      Herman J. Mankiewicz shared the screenplay Oscar, and the long argument
+      over how much of Kane was his runs through Fincher's Mank. Pauline Kael, the
+      trap, only fanned that debate as a critic.
+    source: "Mankiewicz and the Citizen Kane screenplay."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these films were directed by Orson Welles. Which did he only star
+      in, as Edward Rochester?
+    options:
+      - { id: a, text: "The Lady from Shanghai" }
+      - { id: b, text: "Jane Eyre", correct: true }
+      - { id: c, text: "Mr. Arkadin" }
+      - { id: d, text: "Chimes at Midnight" }
+    explanation: >
+      The Lady from Shanghai, Mr. Arkadin and Chimes at Midnight are all Welles
+      as director. In the 1943 Jane Eyre he was only the brooding Rochester, with
+      Robert Stevenson directing.
+    entity: { tmdbId: 22744, tmdbType: movie, title: "Jane Eyre", year: 1943 }
+    source: "Stevenson, Jane Eyre (1943); Welles directing credits."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      Welles's second feature, The Magnificent Ambersons, was cut by more than an
+      hour and given a new ending while he was abroad, by which studio?
+    options:
+      - { id: a, text: "MGM" }
+      - { id: b, text: "Paramount" }
+      - { id: c, text: "RKO", correct: true }
+      - { id: d, text: "Universal" }
+    explanation: >
+      RKO recut Ambersons after a poor preview and reshot a happier ending; the
+      excised footage was destroyed. It became the model for the studio-butchered
+      masterpiece, a story that followed Welles for the rest of his life.
+    source: "RKO's recut of The Magnificent Ambersons (1942)."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Welles returned again and again to one playwright on film, in Macbeth,
+      Othello and Chimes at Midnight. Who?
+    options:
+      - { id: a, text: "William Shakespeare", correct: true }
+      - { id: b, text: "Christopher Marlowe" }
+      - { id: c, text: "Ben Jonson" }
+      - { id: d, text: "George Bernard Shaw" }
+    explanation: >
+      Welles built much of his later career on Shakespeare, weaving several plays
+      into Chimes at Midnight to centre the doomed Falstaff. He had been staging
+      Shakespeare since his teens.
+    source: "Welles's Shakespeare films."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Welles ran the innovative Mercury Theatre with which producer and
+      collaborator, before a bitter falling-out?
+    options:
+      - { id: a, text: "David O. Selznick" }
+      - { id: b, text: "John Houseman", correct: true }
+      - { id: c, text: "Pare Lorentz" }
+      - { id: d, text: "Darryl Zanuck" }
+    explanation: >
+      John Houseman co-founded the Mercury Theatre with Welles and produced the
+      famous radio work, until the partnership soured. Houseman went on to a long
+      career and a late-life Oscar as an actor.
+    source: "Welles and John Houseman, the Mercury Theatre."
+  - id: q8
+    type: production
+    difficulty: 2
+    prompt: >
+      In 1938 Welles caused a national panic with a radio drama staged as live
+      news of an alien invasion, adapting which H. G. Wells novel?
+    options:
+      - { id: a, text: "The Time Machine" }
+      - { id: b, text: "The Invisible Man" }
+      - { id: c, text: "The First Men in the Moon" }
+      - { id: d, text: "The War of the Worlds", correct: true }
+    explanation: >
+      The Mercury radio broadcast of The War of the Worlds, told as breaking
+      bulletins, convinced some listeners that Martians had really landed. The
+      scare made Welles famous overnight and helped carry him to Hollywood.
+    source: "Welles, The War of the Worlds radio broadcast (1938)."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      Welles spent his last years unable to finish projects; one, about an ageing
+      director, sat incomplete for decades and was finally released in 2018. Name
+      it.
+    options:
+      - { id: a, text: "The Other Side of the Wind", correct: true }
+      - { id: b, text: "Don Quixote" }
+      - { id: c, text: "The Deep" }
+      - { id: d, text: "The Dreamers" }
+    explanation: >
+      The Other Side of the Wind was assembled and released long after Welles's
+      death from footage he never completed. His unfinished Don Quixote, the trap,
+      remains a scattered legend.
+    entity: { tmdbId: 299782, tmdbType: movie, title: "The Other Side of the Wind", year: 2018 }
+    source: "Welles, The Other Side of the Wind (completed and released 2018)."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Citizen Kane received nine Oscar nominations but won only one, the
+      announcement reportedly jeered by part of the room. In which category?
+    options:
+      - { id: a, text: "Best Picture" }
+      - { id: b, text: "Best Director" }
+      - { id: c, text: "Best Original Screenplay", correct: true }
+      - { id: d, text: "Best Cinematography" }
+    explanation: >
+      Kane took only Best Original Screenplay, with William Randolph Hearst's
+      papers campaigning hard against it. The film the world later called the
+      greatest left the ceremony nearly empty-handed.
+    source: "14th Academy Awards; Citizen Kane's single win."

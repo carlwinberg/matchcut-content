@@ -1,0 +1,178 @@
+# universal_monsters_2026-w44.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: universal_monsters_2026-w44
+title: "Children of the Night"
+theme: universal-monsters
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-10-30
+leaderboard:
+  opens:  2026-10-30
+  closes: 2026-11-06
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A scientist watches his stitched-together creature's hand twitch and
+      shrieks, "It's alive! It's alive!" Which 1931 film?
+    options:
+      - { id: a, text: "The Bride of Frankenstein" }
+      - { id: b, text: "Frankenstein", correct: true }
+      - { id: c, text: "The Golem" }
+      - { id: d, text: "Young Frankenstein" }
+    explanation: >
+      Henry Frankenstein cries it as the monster stirs in the 1931 Frankenstein.
+      A line about playing God was cut by censors, but the raw thrill of creation
+      stayed in.
+    entity: { tmdbId: 3035, tmdbType: movie, title: "Frankenstein", year: 1931 }
+    source: "Whale, Frankenstein (1931, Universal)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      A caped count tells a guest, "I never drink... wine," in an accent that
+      fixed the vampire in the popular imagination. Which 1931 film?
+    options:
+      - { id: a, text: "Nosferatu" }
+      - { id: b, text: "Horror of Dracula" }
+      - { id: c, text: "Son of Dracula" }
+      - { id: d, text: "Dracula", correct: true }
+    explanation: >
+      Bela Lugosi's Count delivers the line in Dracula, and his courtly menace
+      became the template every later vampire answered to. Nosferatu, the trap,
+      came nine years earlier and is a different, unlicensed beast.
+    entity: { tmdbId: 138, tmdbType: movie, title: "Dracula", year: 1931 }
+    source: "Browning, Dracula (1931, Universal)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      Which Universal makeup artist created the flat-headed, neck-bolted
+      Frankenstein Monster and Karloff's Mummy?
+    options:
+      - { id: a, text: "Jack Pierce", correct: true }
+      - { id: b, text: "Lon Chaney" }
+      - { id: c, text: "Bud Westmore" }
+      - { id: d, text: "Dick Smith" }
+    explanation: >
+      Jack Pierce built the looks that still define the monsters, the flat skull
+      he reasoned came from crude surgery to insert the brain. The makeup took
+      hours each day and Karloff endured it in silence.
+    source: "Jack Pierce, Universal makeup."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these were Universal monster movies. Which 1931 horror, with an
+      Oscar-winning transformation, came from Paramount?
+    options:
+      - { id: a, text: "The Invisible Man" }
+      - { id: b, text: "The Wolf Man" }
+      - { id: c, text: "Dr. Jekyll and Mr. Hyde", correct: true }
+      - { id: d, text: "The Bride of Frankenstein" }
+    explanation: >
+      The Invisible Man, The Wolf Man and The Bride of Frankenstein are all
+      Universal. Dr. Jekyll and Mr. Hyde was Paramount's, and won Fredric March a
+      Best Actor Oscar for his split role.
+    entity: { tmdbId: 3019, tmdbType: movie, title: "Dr. Jekyll and Mr. Hyde", year: 1931 }
+    source: "Mamoulian, Dr. Jekyll and Mr. Hyde (1931, Paramount)."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      Universal's monster cycle wound down into comedy, the classic era ending
+      with which 1948 crossover that set its creatures against two bumbling
+      comics?
+    options:
+      - { id: a, text: "House of Frankenstein" }
+      - { id: b, text: "The Ghost of Frankenstein" }
+      - { id: c, text: "House of Dracula" }
+      - { id: d, text: "Abbott and Costello Meet Frankenstein", correct: true }
+    explanation: >
+      Abbott and Costello Meet Frankenstein brought back Dracula, the Wolf Man and
+      the Monster for laughs, gently closing the original cycle. The monster
+      rallies before it had already worn the formula thin.
+    entity: { tmdbId: 3073, tmdbType: movie, title: "Bud Abbott and Lou Costello Meet Frankenstein", year: 1948 }
+    source: "Barton, Abbott and Costello Meet Frankenstein (1948)."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Frankenstein (1931) reached the screen via a stage play, but the original
+      novel was written by whom?
+    options:
+      - { id: a, text: "Bram Stoker" }
+      - { id: b, text: "Mary Shelley", correct: true }
+      - { id: c, text: "John Polidori" }
+      - { id: d, text: "H. G. Wells" }
+    explanation: >
+      Mary Shelley wrote Frankenstein as a teenager, on the same stormy holiday
+      that produced Polidori's vampire tale. Stoker, the trap, gave Universal its
+      other monster, Dracula.
+    source: "Mary Shelley, Frankenstein (1818)."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Universal's two horror stars, Bela Lugosi and Boris Karloff, first shared
+      the screen in which 1934 film, loosely titled after a Poe story?
+    options:
+      - { id: a, text: "The Raven" }
+      - { id: b, text: "Son of Frankenstein" }
+      - { id: c, text: "The Black Cat", correct: true }
+      - { id: d, text: "The Invisible Ray" }
+    explanation: >
+      The Black Cat first paired Lugosi and Karloff, and they went on to several
+      more films together. It borrows little from Poe beyond the title and the
+      mood.
+    entity: { tmdbId: 24106, tmdbType: movie, title: "The Black Cat", year: 1934 }
+    source: "Ulmer, The Black Cat (1934, Universal)."
+  - id: q8
+    type: production
+    difficulty: 4
+    prompt: >
+      The Mummy (1932), with Karloff buried under hours of wrappings and makeup,
+      was the directing debut of which German cinematographer, who had shot
+      Dracula?
+    options:
+      - { id: a, text: "Karl Freund", correct: true }
+      - { id: b, text: "James Whale" }
+      - { id: c, text: "Tod Browning" }
+      - { id: d, text: "Robert Florey" }
+    explanation: >
+      Karl Freund came from German Expressionism, shooting Dracula before
+      directing The Mummy. That European eye for shadow gave Universal horror much
+      of its look.
+    source: "Karl Freund, The Mummy (1932)."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      Which Dracula star fell into decline and morphine addiction, was buried in
+      his Dracula cape, and ended his career in the films of Ed Wood?
+    options:
+      - { id: a, text: "Boris Karloff" }
+      - { id: b, text: "Lon Chaney Jr." }
+      - { id: c, text: "Claude Rains" }
+      - { id: d, text: "Bela Lugosi", correct: true }
+    explanation: >
+      Bela Lugosi, typecast and ailing, drifted into Ed Wood's threadbare films
+      and was laid to rest in the cape. His rival Karloff, the trap, kept working
+      steadily to the end.
+    source: "Bela Lugosi's later years."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      The Bride of Frankenstein (1935) is often called a sequel greater than the
+      original. Who directed both it and the 1931 Frankenstein?
+    options:
+      - { id: a, text: "Tod Browning" }
+      - { id: b, text: "James Whale", correct: true }
+      - { id: c, text: "Karl Freund" }
+      - { id: d, text: "George Waggner" }
+    explanation: >
+      James Whale directed both, bringing wit and pathos to the Bride that many
+      rank above the first film. Browning, the trap, made Dracula and the notorious
+      Freaks.
+    source: "James Whale, Frankenstein and Bride of Frankenstein."
