@@ -1,0 +1,178 @@
+# billy_wilder_2026-w53.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: billy_wilder_2026-w53
+title: "Wilder: Noir to Comedy"
+theme: billy-wilder
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2027-01-01
+leaderboard:
+  opens:  2027-01-01
+  closes: 2027-01-08
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      Standing over a subway grate, a blonde laughs as her white dress billows up
+      around her. Which 1955 Billy Wilder comedy gave us that image?
+    options:
+      - { id: a, text: "Bus Stop" }
+      - { id: b, text: "The Seven Year Itch", correct: true }
+      - { id: c, text: "Gentlemen Prefer Blondes" }
+      - { id: d, text: "Niagara" }
+    explanation: >
+      Marilyn Monroe's dress flies up over the subway grate in The Seven Year
+      Itch, the single most reproduced image of her career. Wilder staged it as
+      the daydream of a faithful husband tempted by the girl upstairs.
+    entity: { tmdbId: 10653, tmdbType: movie, title: "The Seven Year Itch", year: 1955 }
+    source: "Wilder, The Seven Year Itch (1955)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      Told that his new fiancee is in fact a man, a smitten millionaire just
+      shrugs, "Well, nobody's perfect." Which 1959 Wilder comedy ends on that
+      line?
+    options:
+      - { id: a, text: "Sabrina" }
+      - { id: b, text: "Kiss Me, Stupid" }
+      - { id: c, text: "Irma la Douce" }
+      - { id: d, text: "Some Like It Hot", correct: true }
+    explanation: >
+      Osgood delivers the last line of Some Like It Hot, unfazed by the reveal.
+      That sly, modern shrug closes one of the great American comedies.
+    entity: { tmdbId: 239, tmdbType: movie, title: "Some Like It Hot", year: 1959 }
+    source: "Wilder, Some Like It Hot (1959)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      Wilder won Oscars writing with two long-term partners: Charles Brackett
+      early on, and which collaborator on later films like The Apartment and Some
+      Like It Hot?
+    options:
+      - { id: a, text: "I. A. L. Diamond", correct: true }
+      - { id: b, text: "Raymond Chandler" }
+      - { id: c, text: "Ben Hecht" }
+      - { id: d, text: "George Axelrod" }
+    explanation: >
+      I. A. L. Diamond became Wilder's writing partner for his greatest run of
+      comedies. Chandler, the trap, co-wrote only the earlier Double Indemnity,
+      and the two famously clashed.
+    source: "Wilder's writing partnerships with Brackett and Diamond."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these were directed by Billy Wilder. Which was directed by William
+      Wyler, a name often confused with his?
+    options:
+      - { id: a, text: "Stalag 17" }
+      - { id: b, text: "Sabrina" }
+      - { id: c, text: "Roman Holiday", correct: true }
+      - { id: d, text: "Witness for the Prosecution" }
+    explanation: >
+      Stalag 17, Sabrina and Witness for the Prosecution are all Wilder. Roman
+      Holiday is Wyler's, the similar surname being the whole trap.
+    entity: { tmdbId: 804, tmdbType: movie, title: "Roman Holiday", year: 1953 }
+    source: "Wyler, Roman Holiday (1953); Wilder filmography."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      Wilder idolised which director, the master of sophisticated comedy, keeping
+      a sign in his office that read "How would he do it?"
+    options:
+      - { id: a, text: "Fritz Lang" }
+      - { id: b, text: "Max Ophuls" }
+      - { id: c, text: "Erich von Stroheim" }
+      - { id: d, text: "Ernst Lubitsch", correct: true }
+    explanation: >
+      The sign read "How would Lubitsch do it?", a reminder to find the elegant,
+      indirect touch. Wilder saw himself as carrying on the Lubitsch tradition of
+      wit.
+    source: "Wilder on Ernst Lubitsch."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Witness for the Prosecution (1957), with its courtroom twists, was adapted
+      from a story and play by which mystery writer?
+    options:
+      - { id: a, text: "Dorothy L. Sayers" }
+      - { id: b, text: "Agatha Christie", correct: true }
+      - { id: c, text: "Raymond Chandler" }
+      - { id: d, text: "Patricia Highsmith" }
+    explanation: >
+      Agatha Christie wrote the original, and the film keeps her sting in the tail
+      so well that audiences were asked not to reveal it. Wilder turned the
+      courtroom into pure entertainment.
+    source: "Wilder, Witness for the Prosecution (1957); Christie."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Wilder paired Jack Lemmon with Walter Matthau for the first time in which
+      1966 comedy, launching one of cinema's great double acts?
+    options:
+      - { id: a, text: "The Front Page" }
+      - { id: b, text: "Irma la Douce" }
+      - { id: c, text: "The Fortune Cookie", correct: true }
+      - { id: d, text: "Buddy Buddy" }
+    explanation: >
+      The Fortune Cookie first teamed Lemmon and Matthau, with Matthau winning a
+      supporting Oscar as a shyster lawyer. The pairing carried on for decades
+      afterwards.
+    entity: { tmdbId: 1888, tmdbType: movie, title: "The Fortune Cookie", year: 1966 }
+    source: "Wilder, The Fortune Cookie (1966)."
+  - id: q8
+    type: production
+    difficulty: 4
+    prompt: >
+      Some Like It Hot was shot in black and white, against the studio's wishes,
+      for what practical reason?
+    options:
+      - { id: a, text: "the men's drag makeup looked ghoulish in colour", correct: true }
+      - { id: b, text: "to save money" }
+      - { id: c, text: "to evoke the 1920s setting" }
+      - { id: d, text: "to satisfy the censors" }
+    explanation: >
+      Colour tests turned the heavy female makeup on Lemmon and Curtis a sickly
+      green, so Wilder insisted on black and white. The choice also softened the
+      gangster-era pastiche.
+    source: "Some Like It Hot shot in black and white."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      Wilder's caustic 1951 film about a reporter who exploits a man trapped
+      underground was a flop that dented his standing for years. Name it.
+    options:
+      - { id: a, text: "The Lost Weekend" }
+      - { id: b, text: "Sunset Boulevard" }
+      - { id: c, text: "Stalag 17" }
+      - { id: d, text: "Ace in the Hole", correct: true }
+    explanation: >
+      Ace in the Hole was too sour for 1951 audiences and bombed, a rare misstep
+      between Wilder's hits. Time has caught up with its bleak view of the press,
+      and it is now widely admired.
+    entity: { tmdbId: 25364, tmdbType: movie, title: "Ace in the Hole", year: 1951 }
+    source: "Wilder, Ace in the Hole (1951)."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which Billy Wilder film won the Oscars for Best Picture, Director and
+      Screenplay for 1960, the last black-and-white film to take Best Picture for
+      over thirty years?
+    options:
+      - { id: a, text: "Sabrina" }
+      - { id: b, text: "The Apartment", correct: true }
+      - { id: c, text: "The Lost Weekend" }
+      - { id: d, text: "Stalag 17" }
+    explanation: >
+      The Apartment swept the top awards and stood as the last black-and-white
+      Best Picture winner until Schindler's List. The Lost Weekend, the trap, had
+      won Wilder the same prize back in 1945.
+    entity: { tmdbId: 284, tmdbType: movie, title: "The Apartment", year: 1960 }
+    source: "Wilder, The Apartment (1960); 33rd Academy Awards."

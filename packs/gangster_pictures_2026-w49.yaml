@@ -1,0 +1,178 @@
+# gangster_pictures_2026-w49.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: gangster_pictures_2026-w49
+title: "Rise and Fall"
+theme: gangster-pictures
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-12-04
+leaderboard:
+  opens:  2026-12-04
+  closes: 2026-12-11
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A gangster sweeps his date through a nightclub's back kitchen and out into
+      the Copacabana in one long, unbroken Steadicam shot. Which 1990 film?
+    options:
+      - { id: a, text: "Casino" }
+      - { id: b, text: "Goodfellas", correct: true }
+      - { id: c, text: "Mean Streets" }
+      - { id: d, text: "A Bronx Tale" }
+    explanation: >
+      The Copacabana tracking shot in Goodfellas glides past doormen and waiters
+      to seduce us, just as it seduces Karen. It is one of the most celebrated
+      single takes in American film.
+    entity: { tmdbId: 769, tmdbType: movie, title: "Goodfellas", year: 1990 }
+    source: "Scorsese, Goodfellas (1990)."
+  - id: q2
+    type: quote
+    difficulty: 3
+    prompt: >
+      Atop an exploding gas tank, a doomed gangster screams, "Made it, Ma! Top of
+      the world!" Which 1949 James Cagney film?
+    options:
+      - { id: a, text: "The Public Enemy" }
+      - { id: b, text: "Angels with Dirty Faces" }
+      - { id: c, text: "The Roaring Twenties" }
+      - { id: d, text: "White Heat", correct: true }
+    explanation: >
+      Cody Jarrett goes out in flames in White Heat, his mother-fixated madness
+      one of Cagney's fiercest roles. It capped the old Warner gangster cycle with
+      pure delirium.
+    entity: { tmdbId: 15794, tmdbType: movie, title: "White Heat", year: 1949 }
+    source: "Walsh, White Heat (1949)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      Goodfellas, Casino and Mean Streets are mob films by which director, known
+      for his long partnership with editor Thelma Schoonmaker?
+    options:
+      - { id: a, text: "Martin Scorsese", correct: true }
+      - { id: b, text: "Francis Ford Coppola" }
+      - { id: c, text: "Brian De Palma" }
+      - { id: d, text: "Sergio Leone" }
+    explanation: >
+      Martin Scorsese returned to the mob again and again, from the small-time
+      hoods of Mean Streets to the empires of Casino. The world of wiseguys is
+      central to his work.
+    source: "Scorsese's gangster films."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these gangster films starred Robert De Niro. Which starred Al
+      Pacino instead?
+    options:
+      - { id: a, text: "Casino" }
+      - { id: b, text: "The Untouchables" }
+      - { id: c, text: "Carlito's Way", correct: true }
+      - { id: d, text: "Mean Streets" }
+    explanation: >
+      Casino, The Untouchables and Mean Streets all featured De Niro. Carlito's
+      Way starred Pacino as an ageing ex-con trying to go straight, so it is the
+      outlier.
+    entity: { tmdbId: 6075, tmdbType: movie, title: "Carlito's Way", year: 1993 }
+    source: "De Palma, Carlito's Way (1993); De Niro filmography."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      Francis Ford Coppola closed his mob saga in 1990 with a third film, widely
+      seen as a weaker coda, in which Michael Corleone seeks legitimacy. Name it.
+    options:
+      - { id: a, text: "The Cotton Club" }
+      - { id: b, text: "Scarface" }
+      - { id: c, text: "The Funeral" }
+      - { id: d, text: "The Godfather Part III", correct: true }
+    explanation: >
+      The Godfather Part III tries to give Michael a tragic late reckoning, but
+      lives in the shadow of the first two films. Coppola later recut it,
+      arguing it was misunderstood.
+    entity: { tmdbId: 242, tmdbType: movie, title: "The Godfather Part III", year: 1990 }
+    source: "Coppola, The Godfather Part III (1990)."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      Goodfellas was adapted from the nonfiction book Wiseguy by which crime
+      journalist, who co-wrote the screenplay with Scorsese?
+    options:
+      - { id: a, text: "Jimmy Breslin" }
+      - { id: b, text: "Nicholas Pileggi", correct: true }
+      - { id: c, text: "Mario Puzo" }
+      - { id: d, text: "Pete Hamill" }
+    explanation: >
+      Nicholas Pileggi reported the true story of Henry Hill in Wiseguy, then
+      shaped it into the film with Scorsese. Puzo, the trap, wrote the very
+      different myth of The Godfather.
+    source: "Pileggi, Wiseguy; Goodfellas screenplay."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Robert De Niro and Joe Pesci played mobsters together in Goodfellas, Casino
+      and which 2019 Scorsese epic about a hitman and Jimmy Hoffa?
+    options:
+      - { id: a, text: "The Departed" }
+      - { id: b, text: "Gangs of New York" }
+      - { id: c, text: "The Irishman", correct: true }
+      - { id: d, text: "Killers of the Flower Moon" }
+    explanation: >
+      The Irishman reunited De Niro and Pesci decades on, with digital de-ageing
+      to span a lifetime. Pesci came out of retirement for the role.
+    entity: { tmdbId: 398978, tmdbType: movie, title: "The Irishman", year: 2019 }
+    source: "Scorsese, The Irishman (2019)."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      The Untouchables (1987) staged a shootout on a train-station staircase, a
+      baby carriage bouncing down the steps in homage to Soviet montage. Which
+      director?
+    options:
+      - { id: a, text: "Brian De Palma", correct: true }
+      - { id: b, text: "Michael Mann" }
+      - { id: c, text: "William Friedkin" }
+      - { id: d, text: "Sidney Lumet" }
+    explanation: >
+      Brian De Palma restaged the Odessa Steps sequence from Battleship Potemkin
+      inside Chicago's Union Station, the pram teetering as bullets fly. It is his
+      most famous set piece.
+    source: "De Palma, The Untouchables (1987)."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      Which Depression-era outlaw, shot dead outside Chicago's Biograph Theatre in
+      1934, has been played on screen by Warren Oates and Johnny Depp?
+    options:
+      - { id: a, text: "Al Capone" }
+      - { id: b, text: "Pretty Boy Floyd" }
+      - { id: c, text: "Baby Face Nelson" }
+      - { id: d, text: "John Dillinger", correct: true }
+    explanation: >
+      John Dillinger was gunned down by federal agents as he left a screening,
+      betrayed by the woman in red. His death scene has been restaged in films for
+      decades.
+    source: "John Dillinger, killed 1934."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which gangster epic, the final film of an Italian director famed for
+      Westerns, was cut from 229 to 139 minutes for its 1984 US release and
+      flopped, only to be restored to acclaim?
+    options:
+      - { id: a, text: "The Cotton Club" }
+      - { id: b, text: "Once Upon a Time in America", correct: true }
+      - { id: c, text: "Scarface" }
+      - { id: d, text: "Casino" }
+    explanation: >
+      Once Upon a Time in America was butchered into chronological order and
+      shortened for America, where it bombed. Restored to Sergio Leone's full
+      length, it is now regarded as a masterpiece.
+    entity: { tmdbId: 311, tmdbType: movie, title: "Once Upon a Time in America", year: 1984 }
+    source: "Leone, Once Upon a Time in America (1984)."

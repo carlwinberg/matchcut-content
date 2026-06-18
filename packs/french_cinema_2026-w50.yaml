@@ -1,0 +1,181 @@
+# french_cinema_2026-w50.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: french_cinema_2026-w50
+title: "Beyond the New Wave"
+theme: french-cinema
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-12-11
+leaderboard:
+  opens:  2026-12-11
+  closes: 2026-12-18
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      Four desperate men drive trucks loaded with unstable nitroglycerin over
+      treacherous mountain roads, one jolt from oblivion. Which 1953 French
+      thriller?
+    options:
+      - { id: a, text: "The Wages of Fear", correct: true }
+      - { id: b, text: "Le Cercle Rouge" }
+      - { id: c, text: "Rififi" }
+      - { id: d, text: "Touchez Pas au Grisbi" }
+    explanation: >
+      Henri-Georges Clouzot wrings almost unbearable tension from every bump in
+      the road in The Wages of Fear. The journey, not the destination, is the
+      whole nerve-shredding film.
+    entity: { tmdbId: 204, tmdbType: movie, title: "The Wages of Fear", year: 1953 }
+    source: "Clouzot, The Wages of Fear (1953)."
+  - id: q2
+    type: quote
+    difficulty: 3
+    prompt: >
+      "Jusqu'ici tout va bien," a young man keeps repeating, a parable about a
+      fall that matters less than the landing. Which 1995 film of the Paris
+      banlieue?
+    options:
+      - { id: a, text: "A Prophet" }
+      - { id: b, text: "The Class" }
+      - { id: c, text: "La Haine", correct: true }
+      - { id: d, text: "Girlhood" }
+    explanation: >
+      La Haine opens and closes on the falling-man parable, so far so good, all
+      the way down. Mathieu Kassovitz's stark portrait of the projects became a
+      landmark of modern French film.
+    entity: { tmdbId: 406, tmdbType: movie, title: "La Haine", year: 1995 }
+    source: "Kassovitz, La Haine (1995)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      Jean Renoir's Grand Illusion and The Rules of the Game are landmarks of
+      which prewar French style, marked by fatalism and a lyrical realism?
+    options:
+      - { id: a, text: "the Tradition of Quality" }
+      - { id: b, text: "poetic realism", correct: true }
+      - { id: c, text: "the New Wave" }
+      - { id: d, text: "Cinema du Look" }
+    explanation: >
+      Poetic realism gave 1930s French cinema its mood of doomed romance among
+      ordinary people, on atmospheric studio streets. Renoir and Carne are its
+      great names.
+    source: "French poetic realism."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these are films by Jacques Tati. Which is by Jean-Pierre Jeunet?
+    options:
+      - { id: a, text: "Mon Oncle" }
+      - { id: b, text: "Monsieur Hulot's Holiday" }
+      - { id: c, text: "Trafic" }
+      - { id: d, text: "Amelie", correct: true }
+    explanation: >
+      Mon Oncle, Monsieur Hulot's Holiday and Trafic are all Tati, built around
+      his bumbling Monsieur Hulot. Amelie, the whimsical Montmartre fairy tale, is
+      Jeunet's.
+    entity: { tmdbId: 194, tmdbType: movie, title: "Amélie", year: 2001 }
+    source: "Jeunet, Amelie (2001); Tati filmography."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      France's glossy Cinema du Look of the 1980s included the stylish thriller
+      Subway, by which director, later behind Nikita and Leon?
+    options:
+      - { id: a, text: "Luc Besson", correct: true }
+      - { id: b, text: "Jean-Jacques Beineix" }
+      - { id: c, text: "Leos Carax" }
+      - { id: d, text: "Olivier Assayas" }
+    explanation: >
+      Luc Besson brought a music-video gloss to French cinema and then exported it
+      to Hollywood with Leon and beyond. Beineix and Carax, the traps, were his
+      peers in the same movement.
+    source: "Luc Besson and Cinema du Look."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      The two-part rural saga Jean de Florette and Manon des Sources (1986), with
+      Gerard Depardieu and Yves Montand, was adapted from novels by which
+      Provencal writer?
+    options:
+      - { id: a, text: "Albert Camus" }
+      - { id: b, text: "Emile Zola" }
+      - { id: c, text: "Marcel Pagnol", correct: true }
+      - { id: d, text: "Jean Giono" }
+    explanation: >
+      Marcel Pagnol's tale of water, greed and revenge in the hills became Claude
+      Berri's two beloved films. Pagnol had told the story before, in his own
+      earlier film and novels.
+    source: "Berri, Jean de Florette / Manon des Sources (1986); Pagnol."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Director Marcel Carne and poet-screenwriter Jacques Prevert defined poetic
+      realism together, in Le Jour se leve and which 1945 epic of the Paris
+      theatre, shot under the Occupation?
+    options:
+      - { id: a, text: "Le Quai des Brumes" }
+      - { id: b, text: "Hotel du Nord" }
+      - { id: c, text: "Pepe le Moko" }
+      - { id: d, text: "Children of Paradise", correct: true }
+    explanation: >
+      Children of Paradise, made in secret through the war, is the summit of the
+      Carne and Prevert partnership. Many call it the greatest French film ever
+      made.
+    entity: { tmdbId: 2457, tmdbType: movie, title: "Children of Paradise", year: 1945 }
+    source: "Carne, Children of Paradise (1945)."
+  - id: q8
+    type: production
+    difficulty: 4
+    prompt: >
+      Jacques Tati built an entire modernist city set, nicknamed Tativille, for
+      which 1967 comedy, a financial disaster that ruined him?
+    options:
+      - { id: a, text: "Mon Oncle" }
+      - { id: b, text: "Playtime", correct: true }
+      - { id: c, text: "Jour de Fete" }
+      - { id: d, text: "Parade" }
+    explanation: >
+      Tati raised a glass-and-steel Paris from scratch for Playtime, shooting in
+      70mm with crowds of tiny figures. The cost broke him, but the film is a
+      visual marvel.
+    entity: { tmdbId: 10227, tmdbType: movie, title: "Playtime", year: 1967 }
+    source: "Tati, Playtime (1967)."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      Which pioneering French filmmaker, often called the first female director,
+      made hundreds of films from 1896 onward but was long written out of cinema
+      history?
+    options:
+      - { id: a, text: "Alice Guy-Blache", correct: true }
+      - { id: b, text: "Germaine Dulac" }
+      - { id: c, text: "Agnes Varda" }
+      - { id: d, text: "Claire Denis" }
+    explanation: >
+      Alice Guy-Blache directed narrative films before almost anyone, ran her own
+      studio, and was then nearly erased from the record. Recent decades have
+      worked to restore her place.
+    source: "Alice Guy-Blache, film pioneer."
+  - id: q10
+    type: reception
+    difficulty: 2
+    prompt: >
+      Which 2011 French film, a black-and-white silent made in the style of 1920s
+      Hollywood, won the Best Picture Oscar?
+    options:
+      - { id: a, text: "Amour" }
+      - { id: b, text: "The Intouchables" }
+      - { id: c, text: "The Artist", correct: true }
+      - { id: d, text: "A Very Long Engagement" }
+    explanation: >
+      The Artist, almost wordless and in black and white, charmed the Academy and
+      took Best Picture. It was the first French production and the first silent
+      since the very first ceremony to win.
+    entity: { tmdbId: 74643, tmdbType: movie, title: "The Artist", year: 2011 }
+    source: "Hazanavicius, The Artist (2011); 84th Academy Awards."

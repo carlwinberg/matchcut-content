@@ -1,0 +1,177 @@
+# christmas_films_2026-w51.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: christmas_films_2026-w51
+title: "Is It a Christmas Movie?"
+theme: christmas-films
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-12-18
+leaderboard:
+  opens:  2026-12-18
+  closes: 2026-12-25
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A despairing man, shown by an angel how empty his town would be without him,
+      runs joyfully through the snow shouting "Merry Christmas!" Which 1946 film?
+    options:
+      - { id: a, text: "The Bishop's Wife" }
+      - { id: b, text: "Holiday Inn" }
+      - { id: c, text: "Christmas in Connecticut" }
+      - { id: d, text: "It's a Wonderful Life", correct: true }
+    explanation: >
+      George Bailey races home to his family at the end of It's a Wonderful Life,
+      having seen the gift of his own ordinary life. A flop in 1946, it became a
+      perennial once it lapsed into the public domain and filled holiday
+      schedules.
+    entity: { tmdbId: 1585, tmdbType: movie, title: "It's a Wonderful Life", year: 1946 }
+    source: "Capra, It's a Wonderful Life (1946)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      A cop scrawls "Now I have a machine gun. Ho-ho-ho" on a dead henchman's
+      sweater, in a film whose Christmas Eve setting fuels an endless is-it-a-
+      Christmas-movie debate. Which?
+    options:
+      - { id: a, text: "Lethal Weapon" }
+      - { id: b, text: "Die Hard", correct: true }
+      - { id: c, text: "The Long Kiss Goodnight" }
+      - { id: d, text: "Reindeer Games" }
+    explanation: >
+      John McClane fights terrorists through a Christmas-Eve office party in Die
+      Hard, the holiday backdrop now the heart of a yearly argument. The studio
+      itself has played both sides for marketing.
+    entity: { tmdbId: 562, tmdbType: movie, title: "Die Hard", year: 1988 }
+    source: "McTiernan, Die Hard (1988)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      Scrooged, The Muppet Christmas Carol and countless television specials all
+      adapt which Charles Dickens novella?
+    options:
+      - { id: a, text: "The Pickwick Papers" }
+      - { id: b, text: "The Chimes" }
+      - { id: c, text: "A Christmas Carol", correct: true }
+      - { id: d, text: "Great Expectations" }
+    explanation: >
+      A Christmas Carol, with its three ghosts and reformed miser, is the most
+      filmed Christmas story of all. Almost every holiday tale of redemption
+      borrows its shape.
+    source: "Dickens, A Christmas Carol, and its adaptations."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these holiday films were adapted from books or stories. Which was
+      an original screenplay by John Hughes?
+    options:
+      - { id: a, text: "Home Alone", correct: true }
+      - { id: b, text: "How the Grinch Stole Christmas" }
+      - { id: c, text: "A Christmas Story" }
+      - { id: d, text: "The Polar Express" }
+    explanation: >
+      The Grinch came from Dr. Seuss, A Christmas Story from Jean Shepherd, and
+      The Polar Express from a picture book. Home Alone was an original Hughes
+      script, so it is the odd one out.
+    entity: { tmdbId: 771, tmdbType: movie, title: "Home Alone", year: 1990 }
+    source: "Columbus, Home Alone (1990); John Hughes screenplay."
+  - id: q5
+    type: lineage
+    difficulty: 2
+    prompt: >
+      The modern sweet man-child-saves-Christmas comedy owes much to which 2003
+      film, with Will Ferrell as a human raised by elves at the North Pole?
+    options:
+      - { id: a, text: "The Santa Clause" }
+      - { id: b, text: "Jingle All the Way" }
+      - { id: c, text: "Fred Claus" }
+      - { id: d, text: "Elf", correct: true }
+    explanation: >
+      Elf set the template for the wide-eyed innocent loose in a cynical city at
+      Christmas. Ferrell's Buddy made it an instant and oft-imitated favourite.
+    entity: { tmdbId: 10719, tmdbType: movie, title: "Elf", year: 2003 }
+    source: "Favreau, Elf (2003)."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      A Christmas Story (1983), with its leg lamp and Red Ryder BB gun, was drawn
+      from the semi-autobiographical writings of which humorist, who also narrates
+      the film?
+    options:
+      - { id: a, text: "Garrison Keillor" }
+      - { id: b, text: "Jean Shepherd", correct: true }
+      - { id: c, text: "James Thurber" }
+      - { id: d, text: "Dr. Seuss" }
+    explanation: >
+      Jean Shepherd mined his own Indiana boyhood for the stories behind A
+      Christmas Story, and his voice narrates Ralphie's quest for the BB gun. The
+      film grew slowly into a holiday institution.
+    source: "Jean Shepherd, A Christmas Story (1983)."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Tim Burton dreamed up The Nightmare Before Christmas, but it was actually
+      directed by which stop-motion specialist?
+    options:
+      - { id: a, text: "Henry Selick", correct: true }
+      - { id: b, text: "Nick Park" }
+      - { id: c, text: "Travis Knight" }
+      - { id: d, text: "Wes Anderson" }
+    explanation: >
+      Henry Selick directed the painstaking stop-motion of The Nightmare Before
+      Christmas, from Burton's designs and story. Burton's name on it has long
+      overshadowed Selick's.
+    source: "Selick, The Nightmare Before Christmas (1993)."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Gremlins (1984), sold as a family Christmas film but full of scares, helped
+      prompt the creation of which new American film rating?
+    options:
+      - { id: a, text: "NC-17" }
+      - { id: b, text: "R" }
+      - { id: c, text: "PG-13", correct: true }
+      - { id: d, text: "X" }
+    explanation: >
+      Gremlins and Indiana Jones and the Temple of Doom were too intense for a PG
+      yet not quite R, and the outcry led the MPAA to add PG-13 in 1984. The
+      cuddly-then-vicious creatures were a big part of the panic.
+    source: "Gremlins (1984) and the new PG-13 rating."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      Which 1947 film features a department-store Santa who insists he is the real
+      Kris Kringle and is put on trial to prove it?
+    options:
+      - { id: a, text: "The Bishop's Wife" }
+      - { id: b, text: "Miracle on 34th Street", correct: true }
+      - { id: c, text: "Christmas in Connecticut" }
+      - { id: d, text: "The Shop Around the Corner" }
+    explanation: >
+      Miracle on 34th Street puts Santa himself on the stand, the court ruling in
+      his favour when the post office delivers sackfuls of children's letters. Its
+      warmth made it a classic.
+    entity: { tmdbId: 11881, tmdbType: movie, title: "Miracle on 34th Street", year: 1947 }
+    source: "Seaton, Miracle on 34th Street (1947)."
+  - id: q10
+    type: reception
+    difficulty: 2
+    prompt: >
+      The question of whether Die Hard counts as a Christmas movie is a yearly
+      argument. Which actor, its own star, has publicly insisted it is not one?
+    options:
+      - { id: a, text: "Alan Rickman" }
+      - { id: b, text: "Samuel L. Jackson" }
+      - { id: c, text: "Reginald VelJohnson" }
+      - { id: d, text: "Bruce Willis", correct: true }
+    explanation: >
+      Bruce Willis has flatly declared Die Hard is not a Christmas movie, to fans'
+      dismay. The debate only burns brighter every December for it.
+    source: "Bruce Willis on Die Hard as a Christmas movie."

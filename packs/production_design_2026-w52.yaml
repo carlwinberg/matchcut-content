@@ -1,0 +1,178 @@
+# production_design_2026-w52.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: production_design_2026-w52
+title: "The World Before the Actors"
+theme: production-design
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-12-25
+leaderboard:
+  opens:  2026-12-25
+  closes: 2027-01-01
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      Explorers board a derelict spacecraft and find a vast biomechanical pilot
+      fused to its chair, all designed by the Swiss artist H. R. Giger. Which 1979
+      film?
+    options:
+      - { id: a, text: "Event Horizon" }
+      - { id: b, text: "Prometheus" }
+      - { id: c, text: "Alien", correct: true }
+      - { id: d, text: "The Thing" }
+    explanation: >
+      Giger's nightmarish biomechanical designs give Alien its unmistakable dread,
+      from the derelict ship to the creature itself. The look is as much the star
+      as the cast.
+    entity: { tmdbId: 348, tmdbType: movie, title: "Alien", year: 1979 }
+    source: "Scott, Alien (1979); H. R. Giger designs."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "Do you expect me to talk?" "No, Mr. Bond, I expect you to die!" This
+      exchange, on a gleaming set built by designer Ken Adam, is from which 1964
+      film?
+    options:
+      - { id: a, text: "Goldfinger", correct: true }
+      - { id: b, text: "Dr. No" }
+      - { id: c, text: "Thunderball" }
+      - { id: d, text: "From Russia with Love" }
+    explanation: >
+      The laser scene unfolds in Goldfinger, one of many Bond films given scale
+      and menace by Ken Adam's design. His sleek, oversized sets defined the
+      series' look.
+    entity: { tmdbId: 658, tmdbType: movie, title: "Goldfinger", year: 1964 }
+    source: "Hamilton, Goldfinger (1964); Ken Adam design."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      Which production designer created the War Room in Dr. Strangelove and the
+      lavish villain lairs of the early James Bond films?
+    options:
+      - { id: a, text: "Anton Furst" }
+      - { id: b, text: "Stuart Craig" }
+      - { id: c, text: "John Box" }
+      - { id: d, text: "Ken Adam", correct: true }
+    explanation: >
+      Ken Adam's huge, angular War Room is one of cinema's most famous sets, and
+      his Bond interiors set the template for the genre. He shaped how power and
+      menace look on screen.
+    source: "Ken Adam, production designer."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these elaborately designed fantasies are Terry Gilliam's. Which is
+      by Guillermo del Toro?
+    options:
+      - { id: a, text: "Brazil" }
+      - { id: b, text: "Pan's Labyrinth", correct: true }
+      - { id: c, text: "Time Bandits" }
+      - { id: d, text: "The Adventures of Baron Munchausen" }
+    explanation: >
+      Brazil, Time Bandits and Baron Munchausen are all Gilliam's baroque
+      inventions. Pan's Labyrinth, with its faun and pale man, is del Toro's, so
+      it is the outlier.
+    entity: { tmdbId: 1417, tmdbType: movie, title: "Pan's Labyrinth", year: 2006 }
+    source: "del Toro, Pan's Labyrinth (2006); Gilliam filmography."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      The very job title "production designer" was coined for which artist's
+      all-encompassing visual work on the 1939 epic Gone with the Wind?
+    options:
+      - { id: a, text: "Cedric Gibbons" }
+      - { id: b, text: "Lyle Wheeler" }
+      - { id: c, text: "William Cameron Menzies", correct: true }
+      - { id: d, text: "Hans Dreier" }
+    explanation: >
+      David O. Selznick invented the credit production designer for William
+      Cameron Menzies, who controlled the colour and look of the whole film. The
+      title stuck for the role ever after.
+    source: "William Cameron Menzies and Gone with the Wind."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      Martin Scorsese's regular designer Dante Ferretti built the period worlds of
+      Hugo (2011), adapted from an illustrated book by which author?
+    options:
+      - { id: a, text: "Brian Selznick", correct: true }
+      - { id: b, text: "Maurice Sendak" }
+      - { id: c, text: "Chris Van Allsburg" }
+      - { id: d, text: "William Joyce" }
+    explanation: >
+      Hugo came from Brian Selznick's The Invention of Hugo Cabret, a novel told
+      half in pictures. Ferretti recreated a 1930s Paris station in loving detail
+      around it.
+    source: "Scorsese, Hugo (2011); Selznick book."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Which production designer is Wes Anderson's frequent collaborator, building
+      the dollhouse worlds of The Grand Budapest Hotel and Isle of Dogs?
+    options:
+      - { id: a, text: "Dennis Gassner" }
+      - { id: b, text: "Adam Stockhausen", correct: true }
+      - { id: c, text: "Rick Heinrichs" }
+      - { id: d, text: "Jack Fisk" }
+    explanation: >
+      Adam Stockhausen realises Anderson's symmetrical, storybook worlds in
+      meticulous miniature and full scale alike. The Grand Budapest Hotel won him
+      an Academy Award.
+    source: "Adam Stockhausen and Wes Anderson."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Which 2010 Christopher Nolan film built a giant rotating set so actors could
+      appear to fight while walking up the walls and ceiling of a hotel corridor?
+    options:
+      - { id: a, text: "Interstellar" }
+      - { id: b, text: "The Matrix" }
+      - { id: c, text: "Doctor Strange" }
+      - { id: d, text: "Inception", correct: true }
+    explanation: >
+      Inception spun an entire corridor on a giant gimbal, letting the gravity
+      shift as the camera and actors tumbled. The fight was done for real, not in
+      a computer.
+    entity: { tmdbId: 27205, tmdbType: movie, title: "Inception", year: 2010 }
+    source: "Nolan, Inception (2010); rotating corridor set."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      The enormous Roman and Egyptian sets built for which troubled 1963 epic
+      helped push 20th Century Fox to the edge of bankruptcy?
+    options:
+      - { id: a, text: "Cleopatra", correct: true }
+      - { id: b, text: "Ben-Hur" }
+      - { id: c, text: "Spartacus" }
+      - { id: d, text: "The Fall of the Roman Empire" }
+    explanation: >
+      Cleopatra's runaway sets, costumes and delays made it the most expensive
+      film of its time and nearly ruined Fox. Its spectacle is inseparable from
+      its near-fatal cost.
+    entity: { tmdbId: 8095, tmdbType: movie, title: "Cleopatra", year: 1963 }
+    source: "Mankiewicz, Cleopatra (1963)."
+  - id: q10
+    type: reception
+    difficulty: 4
+    prompt: >
+      Which long-serving MGM art director shaped the studio's glamorous look and
+      also designed the Academy Award statuette itself?
+    options:
+      - { id: a, text: "Van Nest Polglase" }
+      - { id: b, text: "Richard Day" }
+      - { id: c, text: "Cedric Gibbons", correct: true }
+      - { id: d, text: "Hans Dreier" }
+    explanation: >
+      Cedric Gibbons oversaw the look of countless MGM films and sketched the
+      figure that became the Oscar. He was nominated dozens of times and helped
+      define studio-era glamour.
+    source: "Cedric Gibbons, MGM art director and Oscar statuette designer."

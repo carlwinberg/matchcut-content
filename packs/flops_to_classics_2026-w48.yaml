@@ -1,0 +1,186 @@
+# flops_to_classics_2026-w48.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: flops_to_classics_2026-w48
+title: "Reappraised"
+theme: flops-to-classics
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-11-27
+leaderboard:
+  opens:  2026-11-27
+  closes: 2026-12-04
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A man slowly realises that his anarchic friend Tyler Durden is in fact
+      himself, a second personality. Which 1999 film, a box-office disappointment
+      turned cult landmark?
+    options:
+      - { id: a, text: "American Psycho" }
+      - { id: b, text: "Donnie Darko" }
+      - { id: c, text: "Fight Club", correct: true }
+      - { id: d, text: "The Game" }
+    explanation: >
+      Fight Club reveals the narrator and Tyler to be one person, a twist that
+      baffled many in 1999. Panned and underseen on release, it became a defining
+      cult film on DVD.
+    entity: { tmdbId: 550, tmdbType: movie, title: "Fight Club", year: 1999 }
+    source: "Fincher, Fight Club (1999)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "The Dude abides." A bathrobe-clad slacker drifts through a kidnapping plot
+      in which 1998 Coen brothers film, a flop that grew into a cult phenomenon
+      with its own festival?
+    options:
+      - { id: a, text: "The Big Lebowski", correct: true }
+      - { id: b, text: "Inherent Vice" }
+      - { id: c, text: "Raising Arizona" }
+      - { id: d, text: "Fargo" }
+    explanation: >
+      Jeff Lebowski, the Dude, shrugs his way through The Big Lebowski, a modest
+      release that spawned Lebowski Fests and a devoted following. The Coens'
+      shaggy comedy aged into a classic.
+    entity: { tmdbId: 115, tmdbType: movie, title: "The Big Lebowski", year: 1998 }
+    source: "Coen brothers, The Big Lebowski (1998)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      Many money-losing films found huge second lives thanks chiefly to what,
+      which let viewers rediscover them at home through the 1980s and 90s?
+    options:
+      - { id: a, text: "film festivals" }
+      - { id: b, text: "the Criterion Collection" }
+      - { id: c, text: "streaming services" }
+      - { id: d, text: "home video and cable", correct: true }
+    explanation: >
+      Video rental and endless cable airings let audiences find films that had
+      died in cinemas, on their own time. It is how a flop quietly becomes a
+      classic.
+    source: "Home video and cable reviving box-office failures."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these films flopped or underperformed on release before being
+      hailed as classics. Which was a colossal hit from day one?
+    options:
+      - { id: a, text: "Sorcerer" }
+      - { id: b, text: "Titanic", correct: true }
+      - { id: c, text: "Office Space" }
+      - { id: d, text: "Showgirls" }
+    explanation: >
+      Sorcerer, Office Space and Showgirls all found their audiences late. Titanic
+      was a phenomenon at once, the highest-grossing film of its time and winner
+      of eleven Oscars, so it is the odd one out.
+    entity: { tmdbId: 597, tmdbType: movie, title: "Titanic", year: 1997 }
+    source: "Cameron, Titanic (1997)."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      Which 1980 Western's catastrophic box-office failure helped bankrupt its
+      studio, United Artists, and became a byword for runaway directorial excess?
+    options:
+      - { id: a, text: "The Deer Hunter" }
+      - { id: b, text: "Ishtar" }
+      - { id: c, text: "Heaven's Gate", correct: true }
+      - { id: d, text: "One from the Heart" }
+    explanation: >
+      Heaven's Gate ran wildly over budget and died at the box office, and the
+      damage helped sink United Artists. Long dismissed, it has since been
+      reassessed by critics as a flawed epic.
+    entity: { tmdbId: 10935, tmdbType: movie, title: "Heaven's Gate", year: 1980 }
+    source: "Cimino, Heaven's Gate (1980)."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      The cult workplace comedy Office Space (1999), which flopped before
+      thriving on cable, grew out of animated shorts by which creator, also behind
+      Beavis and Butt-Head?
+    options:
+      - { id: a, text: "Mike Judge", correct: true }
+      - { id: b, text: "Matt Groening" }
+      - { id: c, text: "Trey Parker" }
+      - { id: d, text: "Seth MacFarlane" }
+    explanation: >
+      Mike Judge first drew the cubicle drone Milton in short cartoons, then
+      expanded the world into Office Space. The live-action film bombed, then
+      became the definitive cubicle satire.
+    source: "Mike Judge, Office Space (1999)."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Director John Carpenter and star Kurt Russell made which 1982 film, savaged
+      by critics and buried by E.T. that summer, now hailed as a horror
+      masterpiece?
+    options:
+      - { id: a, text: "Escape from New York" }
+      - { id: b, text: "The Thing", correct: true }
+      - { id: c, text: "Big Trouble in Little China" }
+      - { id: d, text: "They Live" }
+    explanation: >
+      The Thing opened against E.T. and was dismissed as cold and gory, a flop
+      that stung Carpenter. Its paranoia and practical effects later made it a
+      genre touchstone.
+    entity: { tmdbId: 1091, tmdbType: movie, title: "The Thing", year: 1982 }
+    source: "Carpenter, The Thing (1982)."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Which 1975 musical comedy horror flopped in wide release, then became the
+      longest-running theatrical release in history through participatory midnight
+      screenings?
+    options:
+      - { id: a, text: "Phantom of the Paradise" }
+      - { id: b, text: "Tommy" }
+      - { id: c, text: "Hair" }
+      - { id: d, text: "The Rocky Horror Picture Show", correct: true }
+    explanation: >
+      The Rocky Horror Picture Show died on first release, then found new life as
+      a midnight ritual of costumes, call-backs and props. It has been playing
+      somewhere almost every week ever since.
+    entity: { tmdbId: 36685, tmdbType: movie, title: "The Rocky Horror Picture Show", year: 1975 }
+    source: "Sharman, The Rocky Horror Picture Show (1975)."
+  - id: q9
+    type: fate
+    difficulty: 2
+    prompt: >
+      Which 1971 children's film, with Gene Wilder as a mercurial candy maker,
+      disappointed at the box office before becoming a perennial favourite through
+      television airings?
+    options:
+      - { id: a, text: "Willy Wonka & the Chocolate Factory", correct: true }
+      - { id: b, text: "Chitty Chitty Bang Bang" }
+      - { id: c, text: "Bedknobs and Broomsticks" }
+      - { id: d, text: "The Wizard of Oz" }
+    explanation: >
+      Willy Wonka underwhelmed in 1971, but repeated showings on television made
+      Wilder's strange, sad chocolatier a fixture of childhood. The flop became a
+      staple.
+    entity: { tmdbId: 252, tmdbType: movie, title: "Willy Wonka & the Chocolate Factory", year: 1971 }
+    source: "Stuart, Willy Wonka & the Chocolate Factory (1971)."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 1994 prison drama lost money in cinemas and lost all seven of its
+      Oscar nominations, yet now sits at the very top of audience-voted
+      greatest-film lists?
+    options:
+      - { id: a, text: "The Green Mile" }
+      - { id: b, text: "Dead Man Walking" }
+      - { id: c, text: "The Shawshank Redemption", correct: true }
+      - { id: d, text: "Cool Hand Luke" }
+    explanation: >
+      The Shawshank Redemption barely registered in cinemas and went home
+      empty-handed on Oscar night, beaten largely by Forrest Gump. Video and cable
+      then carried it to the top of audience polls.
+    entity: { tmdbId: 278, tmdbType: movie, title: "The Shawshank Redemption", year: 1994 }
+    source: "Darabont, The Shawshank Redemption (1994)."
