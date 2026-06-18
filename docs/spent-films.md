@@ -250,6 +250,17 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Fly (1986) — tmdbId 9426 [q10]
 - The Others (2001) — tmdbId 1933 [q4]
 
+## the_western_2026-w19
+
+- Cimarron (1931) — tmdbId 42861 [q10]
+- El Dorado (1966) — tmdbId 6644 [q5]
+- Shane (1953) — tmdbId 3110 [q6]
+- The Big Trail (1930) — tmdbId 42640 [q9]
+- The Good, the Bad and the Ugly (1966) — tmdbId 429 [q1]
+- The Man from Laramie (1955) — tmdbId 18264 [q7]
+- The Searchers (1956) — tmdbId 3114 [q2]
+- The Wild Bunch (1969) — tmdbId 576 [q4]
+
 ## the_western_2026-w36
 
 - Blazing Saddles (1974) — tmdbId 11072 [q8]
@@ -267,7 +278,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Frankenstein (1931) — tmdbId 3035 [q1]
 - The Black Cat (1934) — tmdbId 24106 [q7]
 
-## All spent films (171)
+## All spent films (179)
 
 - 12 Angry Men (1957) — tmdbId 389 — stage_to_screen_2026-w47/q8
 - 2001: A Space Odyssey (1968) — tmdbId 62 — film_editing_2026-w42/q1
@@ -298,6 +309,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Chariots of Fire (1981) — tmdbId 9443 — british_cinema_2026-w29/q10
 - Children of Paradise (1945) — tmdbId 2457 — french_cinema_2026-w50/q7
 - Chinatown (1974) — tmdbId 829 — neo_noir_2026-w40/q1
+- Cimarron (1931) — tmdbId 42861 — the_western_2026-w19/q10
 - Cinema Paradiso (1988) — tmdbId 11216 — italian_cinema_2026-w41/q1
 - Citizen Kane (1941) — tmdbId 15 — orson_welles_2026-w43/q1
 - Cleopatra (1963) — tmdbId 8095 — production_design_2026-w52/q9
@@ -313,6 +325,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Dracula (1931) — tmdbId 138 — universal_monsters_2026-w44/q2
 - Drive (2011) — tmdbId 64690 — neo_noir_2026-w40/q10
 - Driving Miss Daisy (1989) — tmdbId 403 — stage_to_screen_2026-w47/q10
+- El Dorado (1966) — tmdbId 6644 — the_western_2026-w19/q5
 - Elf (2003) — tmdbId 10719 — christmas_films_2026-w51/q5
 - Fight Club (1999) — tmdbId 550 — flops_to_classics_2026-w48/q1
 - Forrest Gump (1994) — tmdbId 13 — oscars_best_picture_2026-w31/q6
@@ -378,6 +391,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Schindler's List (1993) — tmdbId 424 — cinematographers_2026-w28/q1
 - Se7en (1995) — tmdbId 807 — neo_noir_2026-w40/q9
 - Seven Brides for Seven Brothers (1954) — tmdbId 16563 — mgm_musicals_2026-w35/q8
+- Shane (1953) — tmdbId 3110 — the_western_2026-w19/q6
 - Shanghai Express (1932) — tmdbId 875 — pre_code_hollywood_2026-w25/q7
 - Singin' in the Rain (1952) — tmdbId 872 — mgm_musicals_2026-w35/q1
 - Some Like It Hot (1959) — tmdbId 239 — billy_wilder_2026-w53/q2
@@ -390,6 +404,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Asphalt Jungle (1950) — tmdbId 16958 — film_noir_2026-w32/q8
 - The Band Wagon (1953) — tmdbId 29376 — mgm_musicals_2026-w35/q4
 - The Big Lebowski (1998) — tmdbId 115 — flops_to_classics_2026-w48/q2
+- The Big Trail (1930) — tmdbId 42640 — the_western_2026-w19/q9
 - The Black Cat (1934) — tmdbId 24106 — universal_monsters_2026-w44/q7
 - The Cabinet of Dr. Caligari (1920) — tmdbId 234 — german_expressionism_2026-w45/q2
 - The Departed (2006) — tmdbId 1422 — the_remake_2026-w30/q2
@@ -402,6 +417,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Godfather Part II (1974) — tmdbId 240 — oscars_best_picture_2026-w31/q5
 - The Godfather Part III (1990) — tmdbId 242 — gangster_pictures_2026-w49/q5
 - The Golem: How He Came into the World (1920) — tmdbId 2972 — german_expressionism_2026-w45/q4
+- The Good, the Bad and the Ugly (1966) — tmdbId 429 — the_western_2026-w19/q1
 - The Hateful Eight (2015) — tmdbId 273248 — composers_and_scores_2026-w27/q10
 - The Hidden Fortress (1958) — tmdbId 1059 — japanese_cinema_2026-w37/q5
 - The Irishman (2019) — tmdbId 398978 — gangster_pictures_2026-w49/q7
@@ -411,6 +427,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Loneliness of the Long Distance Runner (1962) — tmdbId 16103 — british_cinema_2026-w29/q9
 - The Lord of the Rings: The Return of the King (2003) — tmdbId 122 — screen_adaptations_2026-w26/q10
 - The Maltese Falcon (1941) — tmdbId 963 — film_noir_2026-w32/q2
+- The Man from Laramie (1955) — tmdbId 18264 — the_western_2026-w19/q7
 - The Man in the White Suit (1951) — tmdbId 32568 — ealing_comedies_2026-w39/q10
 - The Man Who Knew Too Much (1956) — tmdbId 574 — hitchcock_2026-w33/q5
 - The Other Side of the Wind (2018) — tmdbId 299782 — orson_welles_2026-w43/q9
@@ -418,6 +435,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Princess Bride (1987) — tmdbId 2493 — screen_adaptations_2026-w26/q2
 - The Public Enemy (1931) — tmdbId 17687 — pre_code_hollywood_2026-w25/q1
 - The Rocky Horror Picture Show (1975) — tmdbId 36685 — flops_to_classics_2026-w48/q8
+- The Searchers (1956) — tmdbId 3114 — the_western_2026-w19/q2
 - The Seven Year Itch (1955) — tmdbId 10653 — billy_wilder_2026-w53/q1
 - The Shape of Water (2017) — tmdbId 399055 — oscars_best_picture_2026-w31/q1
 - The Shawshank Redemption (1994) — tmdbId 278 — flops_to_classics_2026-w48/q10
@@ -427,6 +445,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Usual Suspects (1995) — tmdbId 629 — neo_noir_2026-w40/q2
 - The Wages of Fear (1953) — tmdbId 204 — french_cinema_2026-w50/q1
 - The Wicker Man (1973) — tmdbId 16307 — british_cinema_2026-w29/q1
+- The Wild Bunch (1969) — tmdbId 576 — the_western_2026-w19/q4
 - The Wizard of Oz (1939) — tmdbId 630 — mgm_musicals_2026-w35/q2
 - Titanic (1997) — tmdbId 597 — flops_to_classics_2026-w48/q4
 - Tokyo Story (1953) — tmdbId 18148 — japanese_cinema_2026-w37/q2
