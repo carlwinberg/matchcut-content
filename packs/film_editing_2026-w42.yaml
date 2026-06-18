@@ -1,0 +1,179 @@
+# film_editing_2026-w42.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: film_editing_2026-w42
+title: "Meaning in the Join"
+theme: film-editing
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-10-16
+leaderboard:
+  opens:  2026-10-16
+  closes: 2026-10-23
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A prehistoric ape hurls a bone into the air; in a single cut it becomes a
+      spacecraft millions of years later. Which film holds this, the most famous
+      match cut in cinema?
+    options:
+      - { id: a, text: "Metropolis" }
+      - { id: b, text: "Interstellar" }
+      - { id: c, text: "2001: A Space Odyssey", correct: true }
+      - { id: d, text: "Solaris" }
+    explanation: >
+      The bone-to-spacecraft jump in 2001: A Space Odyssey leaps across all of
+      human progress in one edit. It is the match cut the whole idea is named
+      for, two shapes rhyming across a join.
+    entity: { tmdbId: 62, tmdbType: movie, title: "2001: A Space Odyssey", year: 1968 }
+    source: "Kubrick, 2001: A Space Odyssey (1968)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "We rob banks." A pair of glamorous Depression-era outlaws introduce
+      themselves in which 1967 film, whose violent, rapid cutting jolted
+      Hollywood?
+    options:
+      - { id: a, text: "Bonnie and Clyde", correct: true }
+      - { id: b, text: "The Getaway" }
+      - { id: c, text: "Badlands" }
+      - { id: d, text: "Thieves Like Us" }
+    explanation: >
+      Bonnie introduces the pair with the line in Bonnie and Clyde, and the
+      film's jagged, balletic final ambush, cut by Dede Allen, helped bring a new
+      editing style into American cinema.
+    entity: { tmdbId: 475, tmdbType: movie, title: "Bonnie and Clyde", year: 1967 }
+    source: "Penn, Bonnie and Clyde (1967)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      Which editor and sound designer cut Apocalypse Now and The Godfather, and
+      wrote a celebrated book on editing, In the Blink of an Eye?
+    options:
+      - { id: a, text: "Dede Allen" }
+      - { id: b, text: "Verna Fields" }
+      - { id: c, text: "Anne V. Coates" }
+      - { id: d, text: "Walter Murch", correct: true }
+    explanation: >
+      Walter Murch cut and mixed some of the most ambitious American films, and
+      theorised the craft in In the Blink of an Eye, arguing that a cut works
+      like a blink of the eye.
+    source: "Walter Murch, editor and sound designer."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these are celebrated film editors. Which name belongs to a
+      cinematographer instead?
+    options:
+      - { id: a, text: "Thelma Schoonmaker" }
+      - { id: b, text: "Gordon Willis", correct: true }
+      - { id: c, text: "Dede Allen" }
+      - { id: d, text: "Sally Menke" }
+    explanation: >
+      Schoonmaker, Allen and Menke are all great editors. Gordon Willis was a
+      cinematographer, the Prince of Darkness who shot The Godfather, so he is the
+      odd one out.
+    source: "Editors versus cinematographer; Gordon Willis."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      The 1920s Soviet theory that meaning arises from the collision of one shot
+      against another is known as what?
+    options:
+      - { id: a, text: "mise-en-scene" }
+      - { id: b, text: "the long take" }
+      - { id: c, text: "montage", correct: true }
+      - { id: d, text: "continuity editing" }
+    explanation: >
+      Montage, in the Soviet sense, holds that two shots joined together create
+      an idea neither contains alone. It is the theoretical root of editing as
+      storytelling.
+    source: "Soviet montage theory."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      Which 2000 film, told in reversed chronology to trap the viewer in its
+      amnesiac hero's confusion, did Christopher Nolan adapt from his brother
+      Jonathan's short story?
+    options:
+      - { id: a, text: "Memento", correct: true }
+      - { id: b, text: "Following" }
+      - { id: c, text: "Irreversible" }
+      - { id: d, text: "The Prestige" }
+    explanation: >
+      Memento runs its colour scenes backwards so the audience knows no more than
+      the hero, an effect built entirely in the editing. Nolan drew it from
+      Jonathan Nolan's story Memento Mori.
+    entity: { tmdbId: 77, tmdbType: movie, title: "Memento", year: 2000 }
+    source: "Nolan, Memento (2000); Jonathan Nolan short story."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Which editor has cut almost every Martin Scorsese film since Raging Bull, a
+      partnership that has won her three Academy Awards?
+    options:
+      - { id: a, text: "Sally Menke" }
+      - { id: b, text: "Thelma Schoonmaker", correct: true }
+      - { id: c, text: "Anne V. Coates" }
+      - { id: d, text: "Pietro Scalia" }
+    explanation: >
+      Thelma Schoonmaker has shaped Scorsese's rhythm for decades, from the
+      brutal boxing of Raging Bull onward. Theirs is one of the longest
+      director-editor partnerships in film.
+    source: "Schoonmaker and Scorsese."
+  - id: q8
+    type: production
+    difficulty: 4
+    prompt: >
+      Mad Max: Fury Road (2015) was shaped from a chaotic desert shoot into a
+      relentless chase by which editor, who won an Academy Award for it?
+    options:
+      - { id: a, text: "Lee Smith" }
+      - { id: b, text: "Joe Walker" }
+      - { id: c, text: "Hank Corwin" }
+      - { id: d, text: "Margaret Sixel", correct: true }
+    explanation: >
+      Margaret Sixel cut some 480 hours of footage into a propulsive two-hour
+      chase, keeping the eye always on the action. George Miller reportedly chose
+      her precisely because she had never cut an action film.
+    source: "Margaret Sixel, Mad Max: Fury Road (2015)."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      Which 1977 film began as a sprawling, murder-mystery-tinged comedy and was
+      transformed in the cutting room into a Best Picture-winning romance?
+    options:
+      - { id: a, text: "Annie Hall", correct: true }
+      - { id: b, text: "Manhattan" }
+      - { id: c, text: "The Goodbye Girl" }
+      - { id: d, text: "Shampoo" }
+    explanation: >
+      Annie Hall was reshaped from a much looser film, even one with a murder
+      plot, into a focused love story, largely in the edit with Ralph Rosenblum.
+      The cutting room found the movie inside the footage.
+    entity: { tmdbId: 703, tmdbType: movie, title: "Annie Hall", year: 1977 }
+    source: "Allen, Annie Hall (1977); editing by Ralph Rosenblum."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Walter Murch made Oscar history with which 1996 epic, the first film cut
+      largely on a digital Avid system to win the editing award?
+    options:
+      - { id: a, text: "Braveheart" }
+      - { id: b, text: "Apollo 13" }
+      - { id: c, text: "The English Patient", correct: true }
+      - { id: d, text: "Titanic" }
+    explanation: >
+      The English Patient won Murch the editing Oscar and marked the moment
+      digital nonlinear editing arrived at the top of the craft. The old
+      film-on-a-bench era was ending.
+    entity: { tmdbId: 409, tmdbType: movie, title: "The English Patient", year: 1996 }
+    source: "Minghella, The English Patient (1996); 69th Academy Awards."

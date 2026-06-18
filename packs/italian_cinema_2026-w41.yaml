@@ -1,0 +1,178 @@
+# italian_cinema_2026-w41.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: italian_cinema_2026-w41
+title: "From the Street to the Screen"
+theme: italian-cinema
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-10-09
+leaderboard:
+  opens:  2026-10-09
+  closes: 2026-10-16
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A grown filmmaker watches a reel his late mentor left him: a montage of
+      every kiss the village priest once ordered cut from the films of his
+      childhood. Which 1988 film?
+    options:
+      - { id: a, text: "Il Postino" }
+      - { id: b, text: "Mediterraneo" }
+      - { id: c, text: "The Great Beauty" }
+      - { id: d, text: "Cinema Paradiso", correct: true }
+    explanation: >
+      Cinema Paradiso ends as Salvatore watches Alfredo's gift, the spliced-out
+      kisses returned to him at last. The projectionist's censored frames become
+      a love letter to the movies themselves.
+    entity: { tmdbId: 11216, tmdbType: movie, title: "Cinema Paradiso", year: 1988 }
+    source: "Tornatore, Cinema Paradiso (1988)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      A father shields his small son in a concentration camp by pretending it is
+      all an elaborate game, beaming "Buongiorno, Principessa!" Which 1997 film?
+    options:
+      - { id: a, text: "Il Postino" }
+      - { id: b, text: "Life Is Beautiful", correct: true }
+      - { id: c, text: "The Garden of the Finzi-Continis" }
+      - { id: d, text: "Mediterraneo" }
+    explanation: >
+      Guido keeps the horror at bay with games and jokes in Life Is Beautiful,
+      his cheer a desperate act of love. Roberto Benigni directed and starred,
+      and won Best Actor for it.
+    entity: { tmdbId: 637, tmdbType: movie, title: "Life Is Beautiful", year: 1997 }
+    source: "Benigni, Life Is Beautiful (1997)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      Bicycle Thieves, Rome, Open City and Umberto D belong to which postwar
+      movement, shot in the streets with nonprofessional actors?
+    options:
+      - { id: a, text: "Futurism" }
+      - { id: b, text: "the Telefoni Bianchi" }
+      - { id: c, text: "Italian Neorealism", correct: true }
+      - { id: d, text: "Giallo" }
+    explanation: >
+      Italian Neorealism turned bombed cities and ordinary faces into its
+      subject, born of postwar poverty and scarce resources. It reshaped what
+      cinema could look like.
+    source: "Italian Neorealism."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these giallo thrillers were directed by Dario Argento. Which was
+      directed by Mario Bava?
+    options:
+      - { id: a, text: "Blood and Black Lace", correct: true }
+      - { id: b, text: "Deep Red" }
+      - { id: c, text: "Tenebrae" }
+      - { id: d, text: "The Bird with the Crystal Plumage" }
+    explanation: >
+      Deep Red, Tenebrae and The Bird with the Crystal Plumage are all Argento.
+      Blood and Black Lace, an early template of the masked-killer thriller, was
+      Bava's, so it is the outlier.
+    entity: { tmdbId: 28055, tmdbType: movie, title: "Blood and Black Lace", year: 1964 }
+    source: "Bava, Blood and Black Lace (1964); Argento filmography."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      The Spaghetti Western was pioneered by which Italian director, whose Dollars
+      trilogy turned Clint Eastwood into a star?
+    options:
+      - { id: a, text: "Sergio Corbucci" }
+      - { id: b, text: "Sergio Sollima" }
+      - { id: c, text: "Damiano Damiani" }
+      - { id: d, text: "Sergio Leone", correct: true }
+    explanation: >
+      Sergio Leone made the Italian Western an international force, all dust,
+      squints and Morricone. Corbucci and the others followed in the genre he
+      defined.
+    source: "Sergio Leone and the Spaghetti Western."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      Luchino Visconti's epic The Leopard (1963), with Burt Lancaster as a
+      Sicilian prince, was adapted from a novel by which author?
+    options:
+      - { id: a, text: "Italo Calvino" }
+      - { id: b, text: "Giuseppe Tomasi di Lampedusa", correct: true }
+      - { id: c, text: "Alberto Moravia" }
+      - { id: d, text: "Umberto Eco" }
+    explanation: >
+      Lampedusa's only novel, published after his death, gave Visconti the story
+      of an aristocracy fading as Italy unifies. Its famous line is that
+      everything must change so that everything can stay the same.
+    source: "Visconti, The Leopard (1963); Lampedusa novel."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Michelangelo Antonioni made his trilogy of modern alienation, L'Avventura,
+      La Notte and L'Eclisse, with which actress as his recurring lead?
+    options:
+      - { id: a, text: "Monica Vitti", correct: true }
+      - { id: b, text: "Sophia Loren" }
+      - { id: c, text: "Claudia Cardinale" }
+      - { id: d, text: "Gina Lollobrigida" }
+    explanation: >
+      Monica Vitti's restless, drifting presence became the face of Antonioni's
+      cool studies of estrangement. The partnership defined a whole strand of
+      modern European cinema.
+    source: "Antonioni and Monica Vitti."
+  - id: q8
+    type: production
+    difficulty: 4
+    prompt: >
+      Bernardo Bertolucci's The Conformist (1970) is famed for the sculpted light
+      and shadow of which cinematographer, later an Oscar winner for Apocalypse
+      Now?
+    options:
+      - { id: a, text: "Giuseppe Rotunno" }
+      - { id: b, text: "Carlo Di Palma" }
+      - { id: c, text: "Vittorio Storaro", correct: true }
+      - { id: d, text: "Pasqualino De Santis" }
+    explanation: >
+      Vittorio Storaro's wind-blown leaves and barred shadows made The Conformist
+      a textbook of expressive colour. He carried the same painterly eye to
+      Hollywood and three Academy Awards.
+    source: "Storaro's cinematography for The Conformist (1970)."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      Which Italian poet and filmmaker, director of the notorious Salo, was
+      brutally killed near Rome in 1975, his death still disputed?
+    options:
+      - { id: a, text: "Michelangelo Antonioni" }
+      - { id: b, text: "Pier Paolo Pasolini", correct: true }
+      - { id: c, text: "Vittorio De Sica" }
+      - { id: d, text: "Roberto Rossellini" }
+    explanation: >
+      Pier Paolo Pasolini was beaten and run over on a beach at Ostia, weeks
+      before Salo opened. A young man confessed, then recanted, and the case has
+      been reopened for decades.
+    source: "Death of Pier Paolo Pasolini, 1975."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 1961 Pietro Germi comedy, about a Sicilian husband scheming to murder
+      his wife, won the Oscar for Best Original Screenplay and helped name the
+      commedia all'italiana?
+    options:
+      - { id: a, text: "Big Deal on Madonna Street" }
+      - { id: b, text: "Il Sorpasso" }
+      - { id: c, text: "Seduced and Abandoned" }
+      - { id: d, text: "Divorce Italian Style", correct: true }
+    explanation: >
+      Divorce Italian Style mixed murder and farce as Marcello Mastroianni plots
+      to be rid of his wife in a land with no divorce. Its Oscar-winning script
+      helped define the bittersweet Italian comedy of the era.
+    entity: { tmdbId: 20271, tmdbType: movie, title: "Divorce Italian Style", year: 1961 }
+    source: "Germi, Divorce Italian Style (1961); 35th Academy Awards."

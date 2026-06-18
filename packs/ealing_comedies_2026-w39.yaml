@@ -1,0 +1,179 @@
+# ealing_comedies_2026-w39.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: ealing_comedies_2026-w39
+title: "The Studio That Made Britain Laugh"
+theme: ealing-comedies
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-09-25
+leaderboard:
+  opens:  2026-09-25
+  closes: 2026-10-02
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A mild bank clerk masterminds a bullion robbery, melting the gold into
+      miniature Eiffel Tower paperweights to smuggle it out of the country. Which
+      1951 Ealing comedy?
+    options:
+      - { id: a, text: "The Italian Job" }
+      - { id: b, text: "The Lavender Hill Mob", correct: true }
+      - { id: c, text: "The League of Gentlemen" }
+      - { id: d, text: "Two-Way Stretch" }
+    explanation: >
+      Alec Guinness's meek Holland turns souvenir Eiffel Towers into a smuggling
+      scheme in The Lavender Hill Mob. The plan unravels when a batch is sold by
+      mistake to a party of schoolgirls.
+    entity: { tmdbId: 32961, tmdbType: movie, title: "The Lavender Hill Mob", year: 1951 }
+    source: "Crichton, The Lavender Hill Mob (1951)."
+  - id: q2
+    type: quote
+    difficulty: 3
+    prompt: >
+      A suave murderer narrates, "It is so difficult to make a neat job of
+      killing people with whom one is not on friendly terms." Which 1949 Ealing
+      comedy?
+    options:
+      - { id: a, text: "The Ladykillers" }
+      - { id: b, text: "The Wrong Arm of the Law" }
+      - { id: c, text: "The Green Man" }
+      - { id: d, text: "Kind Hearts and Coronets", correct: true }
+    explanation: >
+      Louis Mazzini works his way through the family tree in Kind Hearts and
+      Coronets, his cut-glass narration making mass murder sound like good
+      manners.
+    entity: { tmdbId: 11898, tmdbType: movie, title: "Kind Hearts and Coronets", year: 1949 }
+    source: "Hamer, Kind Hearts and Coronets (1949)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      In Kind Hearts and Coronets, Alec Guinness played how many doomed members
+      of the aristocratic D'Ascoyne family?
+    options:
+      - { id: a, text: "eight", correct: true }
+      - { id: b, text: "four" }
+      - { id: c, text: "six" }
+      - { id: d, text: "twelve" }
+    explanation: >
+      Guinness played all eight D'Ascoynes who stand between Louis and the
+      dukedom, men and one woman, each dispatched in turn. The feat made his name
+      and the film's reputation.
+    source: "Guinness's eight roles in Kind Hearts and Coronets."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these are Ealing comedies. Which much-loved British comedy came
+      from a different studio?
+    options:
+      - { id: a, text: "Whisky Galore!" }
+      - { id: b, text: "Passport to Pimlico" }
+      - { id: c, text: "Genevieve", correct: true }
+      - { id: d, text: "The Titfield Thunderbolt" }
+    explanation: >
+      Whisky Galore!, Passport to Pimlico and The Titfield Thunderbolt are all
+      Ealing. Genevieve, a comedy of a vintage-car rally, was made elsewhere and
+      is often filed with the Ealing films by mistake.
+    entity: { tmdbId: 43346, tmdbType: movie, title: "Genevieve", year: 1953 }
+    source: "Cornelius, Genevieve (1953); Ealing filmography."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      The Ladykillers (1955) was remade in 2004, moved to the American South with
+      Tom Hanks as the leader of the gang, by which filmmakers?
+    options:
+      - { id: a, text: "the Zucker brothers" }
+      - { id: b, text: "the Farrelly brothers" }
+      - { id: c, text: "the Wachowskis" }
+      - { id: d, text: "the Coen brothers", correct: true }
+    explanation: >
+      The Coens relocated the genteel-landlady-versus-crooks plot to Mississippi.
+      It is one of their least loved films, and sent many viewers back to the
+      sharper Ealing original.
+    source: "Coen brothers, The Ladykillers (2004); Mackendrick original (1955)."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Whisky Galore! (1949), about islanders salvaging whisky from a wrecked
+      ship, was adapted from a novel by which Scottish author?
+    options:
+      - { id: a, text: "Robert Louis Stevenson" }
+      - { id: b, text: "Compton Mackenzie", correct: true }
+      - { id: c, text: "Walter Scott" }
+      - { id: d, text: "John Buchan" }
+    explanation: >
+      Compton Mackenzie based the novel on the real wreck of the SS Politician,
+      which spilled thousands of cases of whisky near the Hebrides. The islanders'
+      salvage became Ealing's gentlest tale of rebellion.
+    source: "Mackendrick, Whisky Galore! (1949); Mackenzie novel."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Which actor became the face of Ealing comedy, across Kind Hearts and
+      Coronets, The Lavender Hill Mob and The Ladykillers, decades before he
+      played Obi-Wan Kenobi?
+    options:
+      - { id: a, text: "Stanley Holloway" }
+      - { id: b, text: "Terry-Thomas" }
+      - { id: c, text: "Alec Guinness", correct: true }
+      - { id: d, text: "Ian Carmichael" }
+    explanation: >
+      Alec Guinness anchored the studio's best comedies with his gift for
+      disguise and understatement. A new generation knew the same man as the old
+      Jedi in Star Wars.
+    source: "Alec Guinness and the Ealing comedies."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Ealing Studios' run of postwar comedies was overseen by which studio head,
+      whose name is tied to the plaque marking the films made there?
+    options:
+      - { id: a, text: "Michael Balcon", correct: true }
+      - { id: b, text: "Alexander Korda" }
+      - { id: c, text: "J. Arthur Rank" }
+      - { id: d, text: "John Grierson" }
+    explanation: >
+      Michael Balcon ran Ealing through its golden age, championing small, sharp,
+      very British pictures. The studio plaque records that there were made many
+      films projecting Britain and the British character.
+    source: "Michael Balcon at Ealing Studios."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      In 1955 the Ealing Studios site was sold to which organisation, effectively
+      ending the studio's golden age?
+    options:
+      - { id: a, text: "Rank" }
+      - { id: b, text: "ITV" }
+      - { id: c, text: "MGM-British" }
+      - { id: d, text: "the BBC", correct: true }
+    explanation: >
+      The BBC bought the Ealing lot in 1955, and the run of comedies wound down.
+      The studio itself, one of the oldest in the world, kept working under new
+      owners.
+    source: "Sale of Ealing Studios to the BBC, 1955."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which Ealing comedy, about a chemist who invents an indestructible fabric
+      that both bosses and unions scramble to suppress, earned an Academy Award
+      nomination for its screenplay?
+    options:
+      - { id: a, text: "The Titfield Thunderbolt" }
+      - { id: b, text: "The Man in the White Suit", correct: true }
+      - { id: c, text: "Passport to Pimlico" }
+      - { id: d, text: "Whisky Galore!" }
+    explanation: >
+      The Man in the White Suit turns a miracle fabric into a sly fable about how
+      both industry and labour fear real change. Its screenplay was nominated for
+      an Oscar, rare for an Ealing comedy.
+    entity: { tmdbId: 32568, tmdbType: movie, title: "The Man in the White Suit", year: 1951 }
+    source: "Mackendrick, The Man in the White Suit (1951); 24th Academy Awards nomination."

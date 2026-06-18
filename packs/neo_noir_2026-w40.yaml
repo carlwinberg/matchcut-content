@@ -1,0 +1,179 @@
+# neo_noir_2026-w40.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: neo_noir_2026-w40
+title: "Noir in Colour"
+theme: neo-noir
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-10-02
+leaderboard:
+  opens:  2026-10-02
+  closes: 2026-10-09
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A private eye investigating water and murder in 1930s Los Angeles gets his
+      nostril slit by a knife-wielding thug. Which 1974 neo-noir?
+    options:
+      - { id: a, text: "Chinatown", correct: true }
+      - { id: b, text: "L.A. Confidential" }
+      - { id: c, text: "The Two Jakes" }
+      - { id: d, text: "Farewell, My Lovely" }
+    explanation: >
+      Jake Gittes has his nose opened by a hood played by director Roman Polanski
+      in Chinatown, then wears the bandage for much of the film. The wound is the
+      price of asking too many questions.
+    entity: { tmdbId: 829, tmdbType: movie, title: "Chinatown", year: 1974 }
+    source: "Polanski, Chinatown (1974)."
+  - id: q2
+    type: quote
+    difficulty: 3
+    prompt: >
+      "The greatest trick the devil ever pulled was convincing the world he
+      didn't exist." A soft-spoken con man says it in which 1995 neo-noir?
+    options:
+      - { id: a, text: "Reservoir Dogs" }
+      - { id: b, text: "The Spanish Prisoner" }
+      - { id: c, text: "The Usual Suspects", correct: true }
+      - { id: d, text: "L.A. Confidential" }
+    explanation: >
+      Verbal Kint spins the legend of Keyser Soze in The Usual Suspects, and the
+      line becomes the key to its famous twist. The whole story may be one long
+      improvisation.
+    entity: { tmdbId: 629, tmdbType: movie, title: "The Usual Suspects", year: 1995 }
+    source: "Singer, The Usual Suspects (1995)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      Blade Runner, Chinatown and L.A. Confidential are all neo-noirs steeped in
+      which city, real or imagined?
+    options:
+      - { id: a, text: "New York" }
+      - { id: b, text: "Los Angeles", correct: true }
+      - { id: c, text: "San Francisco" }
+      - { id: d, text: "Chicago" }
+    explanation: >
+      All three live in Los Angeles, whether the rain-slicked future of Blade
+      Runner or the sunlit corruption of the other two. The city is noir's great
+      modern backdrop.
+    source: "Los Angeles in neo-noir."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these neo-noirs were directed by the Coen brothers. Which was
+      directed by Lawrence Kasdan?
+    options:
+      - { id: a, text: "Blood Simple" }
+      - { id: b, text: "Fargo" }
+      - { id: c, text: "The Man Who Wasn't There" }
+      - { id: d, text: "Body Heat", correct: true }
+    explanation: >
+      Blood Simple, Fargo and The Man Who Wasn't There are all Coen brothers.
+      Body Heat, a steamy update of Double Indemnity, was Kasdan's directing
+      debut, so it is the odd one out.
+    entity: { tmdbId: 14412, tmdbType: movie, title: "Body Heat", year: 1981 }
+    source: "Kasdan, Body Heat (1981); Coen brothers filmography."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      Chinatown revived the colour-era detective film; its bleak, much-imitated
+      ending and Oscar-winning script came from which screenwriter?
+    options:
+      - { id: a, text: "Robert Towne", correct: true }
+      - { id: b, text: "Paul Schrader" }
+      - { id: c, text: "William Goldman" }
+      - { id: d, text: "David Mamet" }
+    explanation: >
+      Robert Towne wrote Chinatown and won the Oscar, though he argued for a less
+      hopeless ending than Polanski insisted on. The downbeat finish set the tone
+      for the whole neo-noir wave.
+    source: "Robert Towne's Chinatown screenplay."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      L.A. Confidential (1997) was adapted from a novel by which crime writer, a
+      chronicler of corrupt mid-century Los Angeles?
+    options:
+      - { id: a, text: "Raymond Chandler" }
+      - { id: b, text: "Elmore Leonard" }
+      - { id: c, text: "James Ellroy", correct: true }
+      - { id: d, text: "Dashiell Hammett" }
+    explanation: >
+      James Ellroy wrote the dense, brutal novel, part of his L.A. Quartet. The
+      film distilled its sprawl into a tight story of three very different cops.
+    source: "Hanson, L.A. Confidential (1997); Ellroy novel."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Director David Lynch and composer Angelo Badalamenti built the dread of
+      which 2001 neo-noir of fractured identity in Hollywood?
+    options:
+      - { id: a, text: "Lost Highway" }
+      - { id: b, text: "Blue Velvet" }
+      - { id: c, text: "Twin Peaks: Fire Walk with Me" }
+      - { id: d, text: "Mulholland Drive", correct: true }
+    explanation: >
+      Mulholland Drive pairs Lynch's dream logic with Badalamenti's aching score,
+      a story of Hollywood hope curdling into nightmare. It began life as a
+      rejected television pilot.
+    entity: { tmdbId: 1018, tmdbType: movie, title: "Mulholland Drive", year: 2001 }
+    source: "Lynch, Mulholland Drive (2001); Badalamenti score."
+  - id: q8
+    type: production
+    difficulty: 3
+    prompt: >
+      Which 1982 neo-noir exists in many versions, its original cinema release
+      saddled with a studio-imposed voiceover and a happier ending the director
+      later stripped away?
+    options:
+      - { id: a, text: "Brazil" }
+      - { id: b, text: "Blade Runner", correct: true }
+      - { id: c, text: "The Terminator" }
+      - { id: d, text: "Total Recall" }
+    explanation: >
+      Blade Runner went through a string of cuts; Ridley Scott's later Director's
+      Cut and Final Cut dropped the narration and the upbeat coda, leaving a
+      colder, more ambiguous film.
+    entity: { tmdbId: 78, tmdbType: movie, title: "Blade Runner", year: 1982 }
+    source: "Scott, Blade Runner (1982); the multiple cuts."
+  - id: q9
+    type: fate
+    difficulty: 3
+    prompt: >
+      Which 1995 thriller ends with a detective opening a box delivered to a
+      desert, finding his wife's severed head, completing the killer's design?
+    options:
+      - { id: a, text: "Se7en", correct: true }
+      - { id: b, text: "Zodiac" }
+      - { id: c, text: "The Silence of the Lambs" }
+      - { id: d, text: "8MM" }
+    explanation: >
+      In Se7en the killer engineers his own capture so the last two sins, envy
+      and wrath, can be completed by the detective himself. The box and its
+      contents are the trap snapping shut.
+    entity: { tmdbId: 807, tmdbType: movie, title: "Se7en", year: 1995 }
+    source: "Fincher, Se7en (1995)."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 2011 neo-noir, with Ryan Gosling as a near-silent getaway driver and
+      a pulsing synth score, became a surprise critical hit and an instant cult
+      favourite?
+    options:
+      - { id: a, text: "Nightcrawler" }
+      - { id: b, text: "Only God Forgives" }
+      - { id: c, text: "Drive", correct: true }
+      - { id: d, text: "Collateral" }
+    explanation: >
+      Drive set its quiet, violent fairy tale to retro electronic pop and a
+      satin scorpion jacket. It won the directing prize at Cannes and a devoted
+      following almost overnight.
+    entity: { tmdbId: 64690, tmdbType: movie, title: "Drive", year: 2011 }
+    source: "Refn, Drive (2011)."

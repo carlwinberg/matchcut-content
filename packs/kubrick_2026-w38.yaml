@@ -1,0 +1,176 @@
+# kubrick_2026-w38.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: kubrick_2026-w38
+title: "Kubrick: Total Control"
+theme: kubrick
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2026-09-18
+leaderboard:
+  opens:  2026-09-18
+  closes: 2026-09-25
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A man hacks through a bathroom door with a fire axe, leers through the
+      splintered gap and announces "Here's Johnny!" Which 1980 film?
+    options:
+      - { id: a, text: "Misery" }
+      - { id: b, text: "The Tenant" }
+      - { id: c, text: "The Shining", correct: true }
+      - { id: d, text: "The Amityville Horror" }
+    explanation: >
+      Jack Torrance breaks into the bathroom in The Shining, the line
+      ad-libbed by Jack Nicholson from a TV catchphrase. Kubrick reportedly shot
+      the door-smashing dozens of times until the terror read exactly right.
+    entity: { tmdbId: 694, tmdbType: movie, title: "The Shining", year: 1980 }
+    source: "Kubrick, The Shining (1980)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      "Gentlemen, you can't fight in here! This is the War Room!" A flustered
+      president breaks up a scuffle in which 1964 nuclear satire?
+    options:
+      - { id: a, text: "Dr. Strangelove", correct: true }
+      - { id: b, text: "Fail Safe" }
+      - { id: c, text: "Seven Days in May" }
+      - { id: d, text: "The Bedford Incident" }
+    explanation: >
+      President Muffley says it in Dr. Strangelove, Kubrick's black comedy of
+      mutually assured destruction. Fail Safe told nearly the same story
+      straight, and the two films raced each other to cinemas that year.
+    entity: { tmdbId: 935, tmdbType: movie, title: "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb", year: 1964 }
+    source: "Kubrick, Dr. Strangelove (1964)."
+  - id: q3
+    type: connection
+    difficulty: 3
+    prompt: >
+      Beyond their director, what is true of A Clockwork Orange, The Shining,
+      Full Metal Jacket and Barry Lyndon?
+    options:
+      - { id: a, text: "all were banned in the UK" }
+      - { id: b, text: "all are set in the future" }
+      - { id: c, text: "all star Jack Nicholson" }
+      - { id: d, text: "each was adapted from a novel", correct: true }
+    explanation: >
+      Almost every Kubrick feature began as a book, which he then reshaped
+      drastically. He treated a strong source novel as raw material to be
+      controlled, not faithfully served.
+    source: "Kubrick's films as literary adaptations."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these were directed by Stanley Kubrick. Which did he develop for
+      years but leave for Steven Spielberg to direct after his death?
+    options:
+      - { id: a, text: "Barry Lyndon" }
+      - { id: b, text: "A.I. Artificial Intelligence", correct: true }
+      - { id: c, text: "Paths of Glory" }
+      - { id: d, text: "Lolita" }
+    explanation: >
+      Kubrick worked on A.I. for years and handed it to Spielberg, who made it
+      after Kubrick died in 1999. Barry Lyndon, Paths of Glory and Lolita are all
+      Kubrick's own.
+    entity: { tmdbId: 644, tmdbType: movie, title: "A.I. Artificial Intelligence", year: 2001 }
+    source: "Spielberg, A.I. Artificial Intelligence (2001), from Kubrick's project."
+  - id: q5
+    type: lineage
+    difficulty: 4
+    prompt: >
+      Kubrick's Spartacus (1960) helped break the Hollywood blacklist by openly
+      crediting which screenwriter, who had been forced to write under false
+      names?
+    options:
+      - { id: a, text: "Dalton Trumbo", correct: true }
+      - { id: b, text: "Carl Foreman" }
+      - { id: c, text: "Ring Lardner Jr." }
+      - { id: d, text: "Howard Koch" }
+    explanation: >
+      Putting Dalton Trumbo's real name on Spartacus, with star Kirk Douglas'
+      backing, was a public blow against the blacklist. The other three were also
+      blacklisted writers, the traps here.
+    source: "Spartacus (1960); Dalton Trumbo and the blacklist."
+  - id: q6
+    type: adaptation
+    difficulty: 2
+    prompt: >
+      Barry Lyndon (1975) was adapted from a novel by which Victorian author?
+    options:
+      - { id: a, text: "Charles Dickens" }
+      - { id: b, text: "Anthony Trollope" }
+      - { id: c, text: "William Makepeace Thackeray", correct: true }
+      - { id: d, text: "Thomas Hardy" }
+    explanation: >
+      Thackeray wrote The Luck of Barry Lyndon, the tale of an Irish rogue's rise
+      and fall. Kubrick slowed it to a stately, painterly pace far removed from
+      the brisk satire of the book.
+    source: "Kubrick, Barry Lyndon (1975); Thackeray novel."
+  - id: q7
+    type: partnership
+    difficulty: 3
+    prompt: >
+      Which actor worked repeatedly with Kubrick, playing Humbert Humbert in
+      Lolita and three separate roles in Dr. Strangelove?
+    options:
+      - { id: a, text: "Malcolm McDowell" }
+      - { id: b, text: "Peter Sellers", correct: true }
+      - { id: c, text: "Sterling Hayden" }
+      - { id: d, text: "George C. Scott" }
+    explanation: >
+      Peter Sellers played the title role and two others in Dr. Strangelove, and
+      Quilty in Lolita. Kubrick gave Sellers room to improvise, rare for so
+      controlling a director.
+    source: "Peter Sellers' collaborations with Kubrick."
+  - id: q8
+    type: production
+    difficulty: 4
+    prompt: >
+      For Barry Lyndon's candlelit interiors, Kubrick shot with extraordinarily
+      fast lenses originally developed for whom?
+    options:
+      - { id: a, text: "medical imaging" }
+      - { id: b, text: "aerial reconnaissance" }
+      - { id: c, text: "microscope photography" }
+      - { id: d, text: "NASA", correct: true }
+    explanation: >
+      Kubrick adapted Zeiss lenses made for NASA's space photography, fast enough
+      to film whole scenes by candlelight alone. It gave Barry Lyndon a glow no
+      other film of its era could match.
+    source: "Barry Lyndon (1975); NASA Zeiss lenses."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      Kubrick himself pulled which of his films from British cinemas after
+      copycat-violence claims, so it went unseen in the UK until after his death
+      in 1999?
+    options:
+      - { id: a, text: "A Clockwork Orange", correct: true }
+      - { id: b, text: "Lolita" }
+      - { id: c, text: "The Shining" }
+      - { id: d, text: "Full Metal Jacket" }
+    explanation: >
+      Kubrick withdrew A Clockwork Orange in Britain amid press claims it
+      inspired real violence, and reportedly threats to his family. It stayed out
+      of British release for nearly three decades.
+    entity: { tmdbId: 185, tmdbType: movie, title: "A Clockwork Orange", year: 1971 }
+    source: "Kubrick, A Clockwork Orange (1971); UK withdrawal."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Across his entire career, Kubrick won just one competitive Academy Award.
+      In which category?
+    options:
+      - { id: a, text: "Best Director" }
+      - { id: b, text: "Best Adapted Screenplay" }
+      - { id: c, text: "Best Visual Effects", correct: true }
+      - { id: d, text: "Best Cinematography" }
+    explanation: >
+      For all his reputation, Kubrick's only competitive Oscar was for the visual
+      effects of 2001: A Space Odyssey, which he supervised himself. He was
+      nominated for Best Director four times and never won.
+    source: "Kubrick's single competitive Oscar, for visual effects."
