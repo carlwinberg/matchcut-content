@@ -6,6 +6,15 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 `tools/validate.py`; this file is the browsable view. Refresh with
 `python3 tools/spent_films.py --write`.
 
+## billy_wilder_2026-w53
+
+- Ace in the Hole (1951) — tmdbId 25364 [q9]
+- Roman Holiday (1953) — tmdbId 804 [q4]
+- Some Like It Hot (1959) — tmdbId 239 [q2]
+- The Apartment (1960) — tmdbId 284 [q10]
+- The Fortune Cookie (1966) — tmdbId 1888 [q7]
+- The Seven Year Itch (1955) — tmdbId 10653 [q1]
+
 ## british_cinema_2026-w29
 
 - Chariots of Fire (1981) — tmdbId 9443 [q10]
@@ -14,6 +23,14 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Loneliness of the Long Distance Runner (1962) — tmdbId 16103 [q9]
 - The Wicker Man (1973) — tmdbId 16307 [q1]
 - Witchfinder General (1968) — tmdbId 31965 [q4]
+
+## christmas_films_2026-w51
+
+- Die Hard (1988) — tmdbId 562 [q2]
+- Elf (2003) — tmdbId 10719 [q5]
+- Home Alone (1990) — tmdbId 771 [q4]
+- It's a Wonderful Life (1946) — tmdbId 1585 [q1]
+- Miracle on 34th Street (1947) — tmdbId 11881 [q9]
 
 ## cinematographers_2026-w28
 
@@ -61,6 +78,35 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Asphalt Jungle (1950) — tmdbId 16958 [q8]
 - The Killers (1946) — tmdbId 14638 [q6]
 - The Maltese Falcon (1941) — tmdbId 963 [q2]
+
+## flops_to_classics_2026-w48
+
+- Fight Club (1999) — tmdbId 550 [q1]
+- Heaven's Gate (1980) — tmdbId 10935 [q5]
+- The Big Lebowski (1998) — tmdbId 115 [q2]
+- The Rocky Horror Picture Show (1975) — tmdbId 36685 [q8]
+- The Shawshank Redemption (1994) — tmdbId 278 [q10]
+- The Thing (1982) — tmdbId 1091 [q7]
+- Titanic (1997) — tmdbId 597 [q4]
+- Willy Wonka & the Chocolate Factory (1971) — tmdbId 252 [q9]
+
+## french_cinema_2026-w50
+
+- Amélie (2001) — tmdbId 194 [q4]
+- Children of Paradise (1945) — tmdbId 2457 [q7]
+- La Haine (1995) — tmdbId 406 [q2]
+- Playtime (1967) — tmdbId 10227 [q8]
+- The Artist (2011) — tmdbId 74643 [q10]
+- The Wages of Fear (1953) — tmdbId 204 [q1]
+
+## gangster_pictures_2026-w49
+
+- Carlito's Way (1993) — tmdbId 6075 [q4]
+- Goodfellas (1990) — tmdbId 769 [q1]
+- Once Upon a Time in America (1984) — tmdbId 311 [q10]
+- The Godfather Part III (1990) — tmdbId 242 [q5]
+- The Irishman (2019) — tmdbId 398978 [q7]
+- White Heat (1949) — tmdbId 15794 [q2]
 
 ## german_expressionism_2026-w45
 
@@ -152,6 +198,14 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Tarzan and His Mate (1934) — tmdbId 18994 [q8]
 - The Public Enemy (1931) — tmdbId 17687 [q1]
 
+## production_design_2026-w52
+
+- Alien (1979) — tmdbId 348 [q1]
+- Cleopatra (1963) — tmdbId 8095 [q9]
+- Goldfinger (1964) — tmdbId 658 [q2]
+- Inception (2010) — tmdbId 27205 [q8]
+- Pan's Labyrinth (2006) — tmdbId 1417 [q4]
+
 ## rko_pictures_2026-w46
 
 - Gone with the Wind (1939) — tmdbId 770 [q4]
@@ -213,7 +267,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Frankenstein (1931) — tmdbId 3035 [q1]
 - The Black Cat (1934) — tmdbId 24106 [q7]
 
-## All spent films (135)
+## All spent films (171)
 
 - 12 Angry Men (1957) — tmdbId 389 — stage_to_screen_2026-w47/q8
 - 2001: A Space Odyssey (1968) — tmdbId 62 — film_editing_2026-w42/q1
@@ -222,7 +276,10 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - A Streetcar Named Desire (1951) — tmdbId 702 — stage_to_screen_2026-w47/q1
 - A Trip to the Moon (1902) — tmdbId 775 — silent_era_2026-w34/q5
 - A.I. Artificial Intelligence (2001) — tmdbId 644 — kubrick_2026-w38/q4
+- Ace in the Hole (1951) — tmdbId 25364 — billy_wilder_2026-w53/q9
+- Alien (1979) — tmdbId 348 — production_design_2026-w52/q1
 - Amadeus (1984) — tmdbId 279 — composers_and_scores_2026-w27/q2
+- Amélie (2001) — tmdbId 194 — french_cinema_2026-w50/q4
 - An American in Paris (1951) — tmdbId 2769 — mgm_musicals_2026-w35/q10
 - Annie Hall (1977) — tmdbId 703 — film_editing_2026-w42/q9
 - Apocalypse Now (1979) — tmdbId 28 — cinematographers_2026-w28/q2
@@ -235,16 +292,20 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Bud Abbott and Lou Costello Meet Frankenstein (1948) — tmdbId 3073 — universal_monsters_2026-w44/q5
 - Butch Cassidy and the Sundance Kid (1969) — tmdbId 642 — the_western_2026-w36/q2
 - Cape Fear (1991) — tmdbId 1598 — the_remake_2026-w30/q7
+- Carlito's Way (1993) — tmdbId 6075 — gangster_pictures_2026-w49/q4
 - Casablanca (1943) — tmdbId 289 — oscars_best_picture_2026-w31/q2
 - Charade (1963) — tmdbId 4808 — hitchcock_2026-w33/q4
 - Chariots of Fire (1981) — tmdbId 9443 — british_cinema_2026-w29/q10
+- Children of Paradise (1945) — tmdbId 2457 — french_cinema_2026-w50/q7
 - Chinatown (1974) — tmdbId 829 — neo_noir_2026-w40/q1
 - Cinema Paradiso (1988) — tmdbId 11216 — italian_cinema_2026-w41/q1
 - Citizen Kane (1941) — tmdbId 15 — orson_welles_2026-w43/q1
+- Cleopatra (1963) — tmdbId 8095 — production_design_2026-w52/q9
 - Close Encounters of the Third Kind (1977) — tmdbId 840 — composers_and_scores_2026-w27/q1
 - Dances with Wolves (1990) — tmdbId 581 — oscars_best_picture_2026-w31/q9
 - Days of Heaven (1978) — tmdbId 16642 — cinematographers_2026-w28/q8
 - Detour (1945) — tmdbId 20367 — film_noir_2026-w32/q9
+- Die Hard (1988) — tmdbId 562 — christmas_films_2026-w51/q2
 - Divorce Italian Style (1961) — tmdbId 20271 — italian_cinema_2026-w41/q10
 - Double Indemnity (1944) — tmdbId 996 — film_noir_2026-w32/q1
 - Dr. Jekyll and Mr. Hyde (1931) — tmdbId 3019 — universal_monsters_2026-w44/q4
@@ -252,6 +313,8 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Dracula (1931) — tmdbId 138 — universal_monsters_2026-w44/q2
 - Drive (2011) — tmdbId 64690 — neo_noir_2026-w40/q10
 - Driving Miss Daisy (1989) — tmdbId 403 — stage_to_screen_2026-w47/q10
+- Elf (2003) — tmdbId 10719 — christmas_films_2026-w51/q5
+- Fight Club (1999) — tmdbId 550 — flops_to_classics_2026-w48/q1
 - Forrest Gump (1994) — tmdbId 13 — oscars_best_picture_2026-w31/q6
 - Frankenstein (1931) — tmdbId 3035 — universal_monsters_2026-w44/q1
 - Gattaca (1997) — tmdbId 782 — screen_adaptations_2026-w26/q4
@@ -261,11 +324,17 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Gladiator (2000) — tmdbId 98 — composers_and_scores_2026-w27/q4
 - Godzilla (1954) — tmdbId 1678 — japanese_cinema_2026-w37/q1
 - Godzilla (1998) — tmdbId 929 — the_remake_2026-w30/q9
+- Goldfinger (1964) — tmdbId 658 — production_design_2026-w52/q2
 - Gone with the Wind (1939) — tmdbId 770 — rko_pictures_2026-w46/q4
+- Goodfellas (1990) — tmdbId 769 — gangster_pictures_2026-w49/q1
 - Harakiri (1962) — tmdbId 14537 — japanese_cinema_2026-w37/q9
+- Heaven's Gate (1980) — tmdbId 10935 — flops_to_classics_2026-w48/q5
 - High Noon (1952) — tmdbId 288 — the_western_2026-w36/q1
+- Home Alone (1990) — tmdbId 771 — christmas_films_2026-w51/q4
 - I Am a Fugitive from a Chain Gang (1932) — tmdbId 29740 — pre_code_hollywood_2026-w25/q9
+- Inception (2010) — tmdbId 27205 — production_design_2026-w52/q8
 - It Happened One Night (1934) — tmdbId 3078 — pre_code_hollywood_2026-w25/q10
+- It's a Wonderful Life (1946) — tmdbId 1585 — christmas_films_2026-w51/q1
 - Jane Eyre (1943) — tmdbId 22744 — orson_welles_2026-w43/q4
 - Jaws (1975) — tmdbId 578 — screen_adaptations_2026-w26/q8
 - Kes (1970) — tmdbId 13384 — british_cinema_2026-w29/q8
@@ -273,20 +342,25 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - King Kong (1933) — tmdbId 244 — rko_pictures_2026-w46/q1
 - Kiss Me Deadly (1955) — tmdbId 18030 — film_noir_2026-w32/q5
 - Kwaidan (1965) — tmdbId 30959 — japanese_cinema_2026-w37/q8
+- La Haine (1995) — tmdbId 406 — french_cinema_2026-w50/q2
 - Life Is Beautiful (1997) — tmdbId 637 — italian_cinema_2026-w41/q2
 - Little Caesar (1931) — tmdbId 27899 — pre_code_hollywood_2026-w25/q2
 - Memento (2000) — tmdbId 77 — film_editing_2026-w42/q6
 - Metropolis (1927) — tmdbId 19 — german_expressionism_2026-w45/q1
+- Miracle on 34th Street (1947) — tmdbId 11881 — christmas_films_2026-w51/q9
 - Moonlight (2016) — tmdbId 376867 — oscars_best_picture_2026-w31/q8
 - Mudbound (2017) — tmdbId 414425 — cinematographers_2026-w28/q10
 - Mulholland Drive (2001) — tmdbId 1018 — neo_noir_2026-w40/q7
 - Network (1976) — tmdbId 10774 — stage_to_screen_2026-w47/q4
 - Notorious (1946) — tmdbId 303 — rko_pictures_2026-w46/q10
 - Ocean's Eleven (2001) — tmdbId 161 — the_remake_2026-w30/q1
+- Once Upon a Time in America (1984) — tmdbId 311 — gangster_pictures_2026-w49/q10
 - One Flew Over the Cuckoo's Nest (1975) — tmdbId 510 — screen_adaptations_2026-w26/q9
 - Out of Africa (1985) — tmdbId 606 — cinematographers_2026-w28/q6
 - Out of the Past (1947) — tmdbId 678 — rko_pictures_2026-w46/q2
+- Pan's Labyrinth (2006) — tmdbId 1417 — production_design_2026-w52/q4
 - Parasite (2019) — tmdbId 496243 — oscars_best_picture_2026-w31/q10
+- Playtime (1967) — tmdbId 10227 — french_cinema_2026-w50/q8
 - Psycho (1960) — tmdbId 539 — hitchcock_2026-w33/q1
 - Rashomon (1950) — tmdbId 548 — japanese_cinema_2026-w37/q10
 - Rear Window (1954) — tmdbId 567 — hitchcock_2026-w33/q8
@@ -295,6 +369,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Rio Bravo (1959) — tmdbId 301 — the_western_2026-w36/q4
 - Road to Perdition (2002) — tmdbId 4147 — cinematographers_2026-w28/q9
 - Roma (2018) — tmdbId 426426 — cinematographers_2026-w28/q4
+- Roman Holiday (1953) — tmdbId 804 — billy_wilder_2026-w53/q4
 - Rope (1948) — tmdbId 1580 — stage_to_screen_2026-w47/q5
 - Safety Last! (1923) — tmdbId 22596 — silent_era_2026-w34/q1
 - Saving Private Ryan (1998) — tmdbId 857 — oscars_best_picture_2026-w31/q4
@@ -305,24 +380,31 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Seven Brides for Seven Brothers (1954) — tmdbId 16563 — mgm_musicals_2026-w35/q8
 - Shanghai Express (1932) — tmdbId 875 — pre_code_hollywood_2026-w25/q7
 - Singin' in the Rain (1952) — tmdbId 872 — mgm_musicals_2026-w35/q1
+- Some Like It Hot (1959) — tmdbId 239 — billy_wilder_2026-w53/q2
 - Strangers on a Train (1951) — tmdbId 845 — hitchcock_2026-w33/q2
 - Sunrise: A Song of Two Humans (1927) — tmdbId 631 — silent_era_2026-w34/q10
 - Sunset Boulevard (1950) — tmdbId 599 — noir_shadows_2026-w23/q1
 - Tarzan and His Mate (1934) — tmdbId 18994 — pre_code_hollywood_2026-w25/q8
+- The Apartment (1960) — tmdbId 284 — billy_wilder_2026-w53/q10
+- The Artist (2011) — tmdbId 74643 — french_cinema_2026-w50/q10
 - The Asphalt Jungle (1950) — tmdbId 16958 — film_noir_2026-w32/q8
 - The Band Wagon (1953) — tmdbId 29376 — mgm_musicals_2026-w35/q4
+- The Big Lebowski (1998) — tmdbId 115 — flops_to_classics_2026-w48/q2
 - The Black Cat (1934) — tmdbId 24106 — universal_monsters_2026-w44/q7
 - The Cabinet of Dr. Caligari (1920) — tmdbId 234 — german_expressionism_2026-w45/q2
 - The Departed (2006) — tmdbId 1422 — the_remake_2026-w30/q2
 - The English Patient (1996) — tmdbId 409 — film_editing_2026-w42/q10
 - The Fly (1986) — tmdbId 9426 — the_remake_2026-w30/q10
+- The Fortune Cookie (1966) — tmdbId 1888 — billy_wilder_2026-w53/q7
 - The Freshman (1925) — tmdbId 42359 — silent_era_2026-w34/q4
 - The General (1926) — tmdbId 961 — silent_era_2026-w34/q6
 - The Godfather (1972) — tmdbId 238 — screen_adaptations_2026-w26/q1
 - The Godfather Part II (1974) — tmdbId 240 — oscars_best_picture_2026-w31/q5
+- The Godfather Part III (1990) — tmdbId 242 — gangster_pictures_2026-w49/q5
 - The Golem: How He Came into the World (1920) — tmdbId 2972 — german_expressionism_2026-w45/q4
 - The Hateful Eight (2015) — tmdbId 273248 — composers_and_scores_2026-w27/q10
 - The Hidden Fortress (1958) — tmdbId 1059 — japanese_cinema_2026-w37/q5
+- The Irishman (2019) — tmdbId 398978 — gangster_pictures_2026-w49/q7
 - The Jazz Singer (1927) — tmdbId 939 — silent_era_2026-w34/q2
 - The Killers (1946) — tmdbId 14638 — film_noir_2026-w32/q6
 - The Lavender Hill Mob (1951) — tmdbId 32961 — ealing_comedies_2026-w39/q1
@@ -335,12 +417,18 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Others (2001) — tmdbId 1933 — the_remake_2026-w30/q4
 - The Princess Bride (1987) — tmdbId 2493 — screen_adaptations_2026-w26/q2
 - The Public Enemy (1931) — tmdbId 17687 — pre_code_hollywood_2026-w25/q1
+- The Rocky Horror Picture Show (1975) — tmdbId 36685 — flops_to_classics_2026-w48/q8
+- The Seven Year Itch (1955) — tmdbId 10653 — billy_wilder_2026-w53/q1
 - The Shape of Water (2017) — tmdbId 399055 — oscars_best_picture_2026-w31/q1
+- The Shawshank Redemption (1994) — tmdbId 278 — flops_to_classics_2026-w48/q10
 - The Shining (1980) — tmdbId 694 — kubrick_2026-w38/q1
+- The Thing (1982) — tmdbId 1091 — flops_to_classics_2026-w48/q7
 - The Third Man (1949) — tmdbId 1092 — composers_and_scores_2026-w27/q8
 - The Usual Suspects (1995) — tmdbId 629 — neo_noir_2026-w40/q2
+- The Wages of Fear (1953) — tmdbId 204 — french_cinema_2026-w50/q1
 - The Wicker Man (1973) — tmdbId 16307 — british_cinema_2026-w29/q1
 - The Wizard of Oz (1939) — tmdbId 630 — mgm_musicals_2026-w35/q2
+- Titanic (1997) — tmdbId 597 — flops_to_classics_2026-w48/q4
 - Tokyo Story (1953) — tmdbId 18148 — japanese_cinema_2026-w37/q2
 - Torn Curtain (1966) — tmdbId 5780 — composers_and_scores_2026-w27/q7
 - Touch of Evil (1958) — tmdbId 1480 — orson_welles_2026-w43/q2
@@ -349,4 +437,6 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Ugetsu (1953) — tmdbId 14696 — japanese_cinema_2026-w37/q4
 - Unforgiven (1992) — tmdbId 33 — the_western_2026-w36/q10
 - West Side Story (1961) — tmdbId 1725 — composers_and_scores_2026-w27/q6
+- White Heat (1949) — tmdbId 15794 — gangster_pictures_2026-w49/q2
+- Willy Wonka & the Chocolate Factory (1971) — tmdbId 252 — flops_to_classics_2026-w48/q9
 - Witchfinder General (1968) — tmdbId 31965 — british_cinema_2026-w29/q4
