@@ -1,0 +1,210 @@
+id: the_western_2026-w19
+title: Sagebrush and Celluloid
+theme: the-western
+schemaVersion: 1.0.0
+packVersion: 1
+releaseDate: '2026-05-08'
+leaderboard:
+  opens: '2026-05-08'
+  closes: '2026-05-15'
+questions:
+- id: q1
+  type: scene
+  difficulty: 1
+  prompt: 'A three-way standoff in a circular cemetery: three gunmen turning slowly on each other over a grave that supposedly hides a fortune in gold, scored by Ennio Morricone. Which film closes on this scene?'
+  options:
+  - id: a
+    text: For a Few Dollars More
+  - id: b
+    text: The Good, the Bad and the Ugly
+    correct: true
+  - id: c
+    text: Once Upon a Time in the West
+  - id: d
+    text: High Noon
+  explanation: 'The finale of Sergio Leone''s The Good, the Bad and the Ugly: the triello, a three-way duel, in the circular Sad Hill cemetery, where Blondie, Angel Eyes and Tuco face off over a grave said to hold $200,000 in gold, carried by Morricone''s score.'
+  entity:
+    tmdbId: 429
+    tmdbType: movie
+    title: The Good, the Bad and the Ugly
+    year: 1966
+  source: Leone, The Good, the Bad and the Ugly (1966).
+- id: q2
+  type: quote
+  difficulty: 2
+  prompt: In which John Ford western does John Wayne's Ethan Edwards keep saying "That'll be the day", a line that later handed Buddy Holly a song title?
+  options:
+  - id: a
+    text: Red River
+  - id: b
+    text: Fort Apache
+  - id: c
+    text: The Searchers
+    correct: true
+  - id: d
+    text: The Big Sky
+  explanation: Ethan Edwards repeats "That'll be the day" throughout The Searchers. Buddy Holly and Jerry Allison reportedly lifted the title of their 1957 hit from the line after seeing the film in Texas in 1956.
+  entity:
+    tmdbId: 3114
+    tmdbType: movie
+    title: The Searchers
+    year: 1956
+  source: 'Ford, The Searchers (1956); Glenn Frankel, The Searchers: The Making of an American Legend.'
+- id: q3
+  type: connection
+  difficulty: 2
+  prompt: My Darling Clementine, Gunfight at the O.K. Corral and Hour of the Gun all dramatize the same lawman and the same shootout. Which?
+  options:
+  - id: a
+    text: Jesse James and the Northfield raid
+  - id: b
+    text: Wyatt Earp and the gunfight at the O.K. Corral
+    correct: true
+  - id: c
+    text: Billy the Kid and the Lincoln County War
+  - id: d
+    text: Butch Cassidy and the Sundance Kid
+  explanation: 'All three stage Wyatt Earp and Doc Holliday at the gunfight at the O.K. Corral in Tombstone: Henry Fonda played Earp for John Ford, Burt Lancaster for John Sturges in 1957, and James Garner in Sturges'' 1967 return to the same events. One 1881 shootout, three retellings.'
+  source: Ford, My Darling Clementine (1946); Sturges, Gunfight at the O.K. Corral (1957) and Hour of the Gun (1967).
+- id: q4
+  type: odd-one-out
+  difficulty: 3
+  prompt: Three of these are Hollywood westerns remade from Akira Kurosawa films. Which one is not?
+  options:
+  - id: a
+    text: A Fistful of Dollars
+  - id: b
+    text: The Magnificent Seven
+  - id: c
+    text: The Outrage
+  - id: d
+    text: The Wild Bunch
+    correct: true
+  explanation: A Fistful of Dollars reworks Yojimbo, The Magnificent Seven reworks Seven Samurai, and The Outrage moves Rashomon to the frontier. The Wild Bunch is an original story by Walon Green and Roy Sickner, with no Kurosawa source, so it is the odd one out.
+  entity:
+    tmdbId: 576
+    tmdbType: movie
+    title: The Wild Bunch
+    year: 1969
+  source: Leone, A Fistful of Dollars (1964); Sturges, The Magnificent Seven (1960); Ritt, The Outrage (1964); Peckinpah, The Wild Bunch (1969).
+- id: q5
+  type: lineage
+  difficulty: 3
+  prompt: Howard Hawks reworked the plot of his own Rio Bravo (1959), this time with Robert Mitchum as the drunk lawman and James Caan as the young gunhand. Which film?
+  options:
+  - id: a
+    text: El Dorado
+    correct: true
+  - id: b
+    text: Rio Lobo
+  - id: c
+    text: The Sons of Katie Elder
+  - id: d
+    text: Chisum
+  explanation: El Dorado restages Rio Bravo, with Mitchum in the drunk-deputy role Dean Martin had played and Caan as the kid. Hawks went back to the same template a third time in Rio Lobo (1970), so the Mitchum and Caan casting is what pins the answer to El Dorado.
+  entity:
+    tmdbId: 6644
+    tmdbType: movie
+    title: El Dorado
+    year: 1966
+  source: 'Hawks, El Dorado (1966); Todd McCarthy, Howard Hawks: The Grey Fox of Hollywood.'
+- id: q6
+  type: adaptation
+  difficulty: 2
+  prompt: George Stevens' Shane (1953) was adapted from a 1949 novel of the same name. Who wrote it?
+  options:
+  - id: a
+    text: Louis L'Amour
+  - id: b
+    text: Jack Schaefer
+    correct: true
+  - id: c
+    text: Zane Grey
+  - id: d
+    text: Larry McMurtry
+  explanation: Shane comes from Jack Schaefer's 1949 novel, first serialised as "Rider from Nowhere". The screenplay was written by A.B. Guthrie Jr., so the novelist and the screenwriter are different people, an easy place to slip.
+  entity:
+    tmdbId: 3110
+    tmdbType: movie
+    title: Shane
+    year: 1953
+  source: Stevens, Shane (1953); Schaefer, Shane (Houghton Mifflin, 1949).
+- id: q7
+  type: partnership
+  difficulty: 4
+  prompt: Anthony Mann and James Stewart made five westerns together. Which one was their last, the film after which their partnership broke up?
+  options:
+  - id: a
+    text: Winchester '73
+  - id: b
+    text: The Naked Spur
+  - id: c
+    text: The Man from Laramie
+    correct: true
+  - id: d
+    text: Bend of the River
+  explanation: 'The Man from Laramie (1955) closed the Mann and Stewart western cycle that began with Winchester ''73 (1950). Mann was set to direct Stewart again in Night Passage but walked off the picture, and the two never reunited. Accounts of the cause differ: the casting of Audie Murphy, Mann calling the project trash, or Stewart''s wish to play the accordion.'
+  entity:
+    tmdbId: 18264
+    tmdbType: movie
+    title: The Man from Laramie
+    year: 1955
+  source: Mann, The Man from Laramie (1955); Senses of Cinema, The Man from Laramie.
+- id: q8
+  type: production
+  difficulty: 2
+  prompt: For Once Upon a Time in the West (1968), Sergio Leone cast a beloved all-American screen hero against type as the cold-blooded killer Frank. Which actor?
+  options:
+  - id: a
+    text: Gary Cooper
+  - id: b
+    text: James Stewart
+  - id: c
+    text: Henry Fonda
+    correct: true
+  - id: d
+    text: Joel McCrea
+  explanation: Leone cast Henry Fonda, for decades the screen's decent everyman, as Frank, a gunman introduced shooting down a child. Leone had Fonda drop the brown contacts and beard he had prepared, keeping the familiar blue-eyed face so the reveal would land as a shock.
+  source: 'Leone, Once Upon a Time in the West (1968); Christopher Frayling, Sergio Leone: Something to Do with Death.'
+- id: q9
+  type: fate
+  difficulty: 4
+  prompt: Which 1930 wagon-train western was shot in an early 70mm widescreen process, Fox Grandeur, that almost no cinema could project, so that version went largely unseen until a 1980s restoration?
+  options:
+  - id: a
+    text: The Covered Wagon
+  - id: b
+    text: The Big Trail
+    correct: true
+  - id: c
+    text: The Iron Horse
+  - id: d
+    text: Stagecoach
+  explanation: The Big Trail, the young John Wayne's first lead, was filmed at once in standard 35mm and in 70mm Fox Grandeur. With cinemas unwilling to fit widescreen equipment as the Depression hit, the 70mm version barely played and went largely unseen until the Museum of Modern Art restored it in the early 1980s.
+  entity:
+    tmdbId: 42640
+    tmdbType: movie
+    title: The Big Trail
+    year: 1930
+  source: Walsh, The Big Trail (1930); American Cinematographer, Visions of Grandeur.
+- id: q10
+  type: reception
+  difficulty: 3
+  prompt: Before Dances with Wolves in 1990, only one western had ever won the Academy Award for Best Picture. Which film?
+  options:
+  - id: a
+    text: Stagecoach
+  - id: b
+    text: High Noon
+  - id: c
+    text: Cimarron
+    correct: true
+  - id: d
+    text: The Ox-Bow Incident
+  explanation: Cimarron won Best Picture at the 4th Academy Awards and stayed the only western to win the category for about sixty years, until Dances with Wolves in 1990. Stagecoach, High Noon and The Ox-Bow Incident were all nominated westerns that never took the top prize.
+  entity:
+    tmdbId: 42861
+    tmdbType: movie
+    title: Cimarron
+    year: 1931
+  source: Academy of Motion Picture Arts and Sciences, 4th Academy Awards (Best Picture).
