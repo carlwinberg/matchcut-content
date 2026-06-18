@@ -36,6 +36,21 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Troy (2004) — tmdbId 652 [q9]
 - West Side Story (1961) — tmdbId 1725 [q6]
 
+## ealing_comedies_2026-w39
+
+- Genevieve (1953) — tmdbId 43346 [q4]
+- Kind Hearts and Coronets (1949) — tmdbId 11898 [q2]
+- The Lavender Hill Mob (1951) — tmdbId 32961 [q1]
+- The Man in the White Suit (1951) — tmdbId 32568 [q10]
+
+## film_editing_2026-w42
+
+- 2001: A Space Odyssey (1968) — tmdbId 62 [q1]
+- Annie Hall (1977) — tmdbId 703 [q9]
+- Bonnie and Clyde (1967) — tmdbId 475 [q2]
+- Memento (2000) — tmdbId 77 [q6]
+- The English Patient (1996) — tmdbId 409 [q10]
+
 ## film_noir_2026-w32
 
 - Detour (1945) — tmdbId 20367 [q9]
@@ -56,6 +71,13 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Strangers on a Train (1951) — tmdbId 845 [q2]
 - The Man Who Knew Too Much (1956) — tmdbId 574 [q5]
 
+## italian_cinema_2026-w41
+
+- Blood and Black Lace (1964) — tmdbId 28055 [q4]
+- Cinema Paradiso (1988) — tmdbId 11216 [q1]
+- Divorce Italian Style (1961) — tmdbId 20271 [q10]
+- Life Is Beautiful (1997) — tmdbId 637 [q2]
+
 ## japanese_cinema_2026-w37
 
 - Godzilla (1954) — tmdbId 1678 [q1]
@@ -66,6 +88,13 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Tokyo Story (1953) — tmdbId 18148 [q2]
 - Ugetsu (1953) — tmdbId 14696 [q4]
 
+## kubrick_2026-w38
+
+- A Clockwork Orange (1971) — tmdbId 185 [q9]
+- A.I. Artificial Intelligence (2001) — tmdbId 644 [q4]
+- Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964) — tmdbId 935 [q2]
+- The Shining (1980) — tmdbId 694 [q1]
+
 ## mgm_musicals_2026-w35
 
 - An American in Paris (1951) — tmdbId 2769 [q10]
@@ -73,6 +102,16 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Singin' in the Rain (1952) — tmdbId 872 [q1]
 - The Band Wagon (1953) — tmdbId 29376 [q4]
 - The Wizard of Oz (1939) — tmdbId 630 [q2]
+
+## neo_noir_2026-w40
+
+- Blade Runner (1982) — tmdbId 78 [q8]
+- Body Heat (1981) — tmdbId 14412 [q4]
+- Chinatown (1974) — tmdbId 829 [q1]
+- Drive (2011) — tmdbId 64690 [q10]
+- Mulholland Drive (2001) — tmdbId 1018 [q7]
+- Se7en (1995) — tmdbId 807 [q9]
+- The Usual Suspects (1995) — tmdbId 629 [q2]
 
 ## noir_shadows_2026-w23
 
@@ -137,26 +176,40 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - True Grit (1969) — tmdbId 17529 [q9]
 - Unforgiven (1992) — tmdbId 33 [q10]
 
-## All spent films (89)
+## All spent films (113)
 
+- 2001: A Space Odyssey (1968) — tmdbId 62 — film_editing_2026-w42/q1
+- A Clockwork Orange (1971) — tmdbId 185 — kubrick_2026-w38/q9
 - A Trip to the Moon (1902) — tmdbId 775 — silent_era_2026-w34/q5
+- A.I. Artificial Intelligence (2001) — tmdbId 644 — kubrick_2026-w38/q4
 - Amadeus (1984) — tmdbId 279 — composers_and_scores_2026-w27/q2
 - An American in Paris (1951) — tmdbId 2769 — mgm_musicals_2026-w35/q10
+- Annie Hall (1977) — tmdbId 703 — film_editing_2026-w42/q9
 - Apocalypse Now (1979) — tmdbId 28 — cinematographers_2026-w28/q2
 - Ben-Hur (1959) — tmdbId 665 — the_remake_2026-w30/q8
+- Blade Runner (1982) — tmdbId 78 — neo_noir_2026-w40/q8
 - Blazing Saddles (1974) — tmdbId 11072 — the_western_2026-w36/q8
+- Blood and Black Lace (1964) — tmdbId 28055 — italian_cinema_2026-w41/q4
+- Body Heat (1981) — tmdbId 14412 — neo_noir_2026-w40/q4
+- Bonnie and Clyde (1967) — tmdbId 475 — film_editing_2026-w42/q2
 - Butch Cassidy and the Sundance Kid (1969) — tmdbId 642 — the_western_2026-w36/q2
 - Cape Fear (1991) — tmdbId 1598 — the_remake_2026-w30/q7
 - Casablanca (1943) — tmdbId 289 — oscars_best_picture_2026-w31/q2
 - Charade (1963) — tmdbId 4808 — hitchcock_2026-w33/q4
 - Chariots of Fire (1981) — tmdbId 9443 — british_cinema_2026-w29/q10
+- Chinatown (1974) — tmdbId 829 — neo_noir_2026-w40/q1
+- Cinema Paradiso (1988) — tmdbId 11216 — italian_cinema_2026-w41/q1
 - Close Encounters of the Third Kind (1977) — tmdbId 840 — composers_and_scores_2026-w27/q1
 - Dances with Wolves (1990) — tmdbId 581 — oscars_best_picture_2026-w31/q9
 - Days of Heaven (1978) — tmdbId 16642 — cinematographers_2026-w28/q8
 - Detour (1945) — tmdbId 20367 — film_noir_2026-w32/q9
+- Divorce Italian Style (1961) — tmdbId 20271 — italian_cinema_2026-w41/q10
 - Double Indemnity (1944) — tmdbId 996 — film_noir_2026-w32/q1
+- Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964) — tmdbId 935 — kubrick_2026-w38/q2
+- Drive (2011) — tmdbId 64690 — neo_noir_2026-w40/q10
 - Forrest Gump (1994) — tmdbId 13 — oscars_best_picture_2026-w31/q6
 - Gattaca (1997) — tmdbId 782 — screen_adaptations_2026-w26/q4
+- Genevieve (1953) — tmdbId 43346 — ealing_comedies_2026-w39/q4
 - Get Carter (1971) — tmdbId 1485 — british_cinema_2026-w29/q2
 - Gilda (1946) — tmdbId 3767 — film_noir_2026-w32/q4
 - Gladiator (2000) — tmdbId 98 — composers_and_scores_2026-w27/q4
@@ -168,11 +221,15 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - It Happened One Night (1934) — tmdbId 3078 — pre_code_hollywood_2026-w25/q10
 - Jaws (1975) — tmdbId 578 — screen_adaptations_2026-w26/q8
 - Kes (1970) — tmdbId 13384 — british_cinema_2026-w29/q8
+- Kind Hearts and Coronets (1949) — tmdbId 11898 — ealing_comedies_2026-w39/q2
 - Kiss Me Deadly (1955) — tmdbId 18030 — film_noir_2026-w32/q5
 - Kwaidan (1965) — tmdbId 30959 — japanese_cinema_2026-w37/q8
+- Life Is Beautiful (1997) — tmdbId 637 — italian_cinema_2026-w41/q2
 - Little Caesar (1931) — tmdbId 27899 — pre_code_hollywood_2026-w25/q2
+- Memento (2000) — tmdbId 77 — film_editing_2026-w42/q6
 - Moonlight (2016) — tmdbId 376867 — oscars_best_picture_2026-w31/q8
 - Mudbound (2017) — tmdbId 414425 — cinematographers_2026-w28/q10
+- Mulholland Drive (2001) — tmdbId 1018 — neo_noir_2026-w40/q7
 - Ocean's Eleven (2001) — tmdbId 161 — the_remake_2026-w30/q1
 - One Flew Over the Cuckoo's Nest (1975) — tmdbId 510 — screen_adaptations_2026-w26/q9
 - Out of Africa (1985) — tmdbId 606 — cinematographers_2026-w28/q6
@@ -190,6 +247,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Scarface (1932) — tmdbId 877 — pre_code_hollywood_2026-w25/q5
 - Scarlet Street (1945) — tmdbId 17058 — film_noir_2026-w32/q7
 - Schindler's List (1993) — tmdbId 424 — cinematographers_2026-w28/q1
+- Se7en (1995) — tmdbId 807 — neo_noir_2026-w40/q9
 - Seven Brides for Seven Brothers (1954) — tmdbId 16563 — mgm_musicals_2026-w35/q8
 - Shanghai Express (1932) — tmdbId 875 — pre_code_hollywood_2026-w25/q7
 - Singin' in the Rain (1952) — tmdbId 872 — mgm_musicals_2026-w35/q1
@@ -200,6 +258,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Asphalt Jungle (1950) — tmdbId 16958 — film_noir_2026-w32/q8
 - The Band Wagon (1953) — tmdbId 29376 — mgm_musicals_2026-w35/q4
 - The Departed (2006) — tmdbId 1422 — the_remake_2026-w30/q2
+- The English Patient (1996) — tmdbId 409 — film_editing_2026-w42/q10
 - The Fly (1986) — tmdbId 9426 — the_remake_2026-w30/q10
 - The Freshman (1925) — tmdbId 42359 — silent_era_2026-w34/q4
 - The General (1926) — tmdbId 961 — silent_era_2026-w34/q6
@@ -209,15 +268,19 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - The Hidden Fortress (1958) — tmdbId 1059 — japanese_cinema_2026-w37/q5
 - The Jazz Singer (1927) — tmdbId 939 — silent_era_2026-w34/q2
 - The Killers (1946) — tmdbId 14638 — film_noir_2026-w32/q6
+- The Lavender Hill Mob (1951) — tmdbId 32961 — ealing_comedies_2026-w39/q1
 - The Loneliness of the Long Distance Runner (1962) — tmdbId 16103 — british_cinema_2026-w29/q9
 - The Lord of the Rings: The Return of the King (2003) — tmdbId 122 — screen_adaptations_2026-w26/q10
 - The Maltese Falcon (1941) — tmdbId 963 — film_noir_2026-w32/q2
+- The Man in the White Suit (1951) — tmdbId 32568 — ealing_comedies_2026-w39/q10
 - The Man Who Knew Too Much (1956) — tmdbId 574 — hitchcock_2026-w33/q5
 - The Others (2001) — tmdbId 1933 — the_remake_2026-w30/q4
 - The Princess Bride (1987) — tmdbId 2493 — screen_adaptations_2026-w26/q2
 - The Public Enemy (1931) — tmdbId 17687 — pre_code_hollywood_2026-w25/q1
 - The Shape of Water (2017) — tmdbId 399055 — oscars_best_picture_2026-w31/q1
+- The Shining (1980) — tmdbId 694 — kubrick_2026-w38/q1
 - The Third Man (1949) — tmdbId 1092 — composers_and_scores_2026-w27/q8
+- The Usual Suspects (1995) — tmdbId 629 — neo_noir_2026-w40/q2
 - The Wicker Man (1973) — tmdbId 16307 — british_cinema_2026-w29/q1
 - The Wizard of Oz (1939) — tmdbId 630 — mgm_musicals_2026-w35/q2
 - Tokyo Story (1953) — tmdbId 18148 — japanese_cinema_2026-w37/q2
