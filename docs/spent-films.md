@@ -130,6 +130,12 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Divorce Italian Style (1961) — tmdbId 20271 [q10]
 - Life Is Beautiful (1997) — tmdbId 637 [q2]
 
+## italian_neorealism_2027-w01
+
+- Bicycle Thieves (1948) — tmdbId 5156 [q1]
+- Bitter Rice (1949) — tmdbId 31058 [q10]
+- Rome, Open City (1945) — tmdbId 307 [q2]
+
 ## japanese_cinema_2026-w37
 
 - Godzilla (1954) — tmdbId 1678 [q1]
@@ -278,7 +284,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Frankenstein (1931) — tmdbId 3035 [q1]
 - The Black Cat (1934) — tmdbId 24106 [q7]
 
-## All spent films (179)
+## All spent films (182)
 
 - 12 Angry Men (1957) — tmdbId 389 — stage_to_screen_2026-w47/q8
 - 2001: A Space Odyssey (1968) — tmdbId 62 — film_editing_2026-w42/q1
@@ -295,6 +301,8 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Annie Hall (1977) — tmdbId 703 — film_editing_2026-w42/q9
 - Apocalypse Now (1979) — tmdbId 28 — cinematographers_2026-w28/q2
 - Ben-Hur (1959) — tmdbId 665 — the_remake_2026-w30/q8
+- Bicycle Thieves (1948) — tmdbId 5156 — italian_neorealism_2027-w01/q1
+- Bitter Rice (1949) — tmdbId 31058 — italian_neorealism_2027-w01/q10
 - Blade Runner (1982) — tmdbId 78 — neo_noir_2026-w40/q8
 - Blazing Saddles (1974) — tmdbId 11072 — the_western_2026-w36/q8
 - Blood and Black Lace (1964) — tmdbId 28055 — italian_cinema_2026-w41/q4
@@ -383,6 +391,7 @@ hand-edit. A film is *spent* when it is the correct answer to a question
 - Road to Perdition (2002) — tmdbId 4147 — cinematographers_2026-w28/q9
 - Roma (2018) — tmdbId 426426 — cinematographers_2026-w28/q4
 - Roman Holiday (1953) — tmdbId 804 — billy_wilder_2026-w53/q4
+- Rome, Open City (1945) — tmdbId 307 — italian_neorealism_2027-w01/q2
 - Rope (1948) — tmdbId 1580 — stage_to_screen_2026-w47/q5
 - Safety Last! (1923) — tmdbId 22596 — silent_era_2026-w34/q1
 - Saving Private Ryan (1998) — tmdbId 857 — oscars_best_picture_2026-w31/q4

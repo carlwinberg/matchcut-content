@@ -1,0 +1,180 @@
+# italian_neorealism_2027-w01.yaml   <- filename stem == id (CI-enforced, MCG-14)
+id: italian_neorealism_2027-w01
+title: "The Street as Set"
+theme: italian-neorealism
+schemaVersion: "1.0.0"
+packVersion: 1
+releaseDate: 2027-01-08
+leaderboard:
+  opens:  2027-01-08
+  closes: 2027-01-15
+questions:
+  - id: q1
+    type: scene
+    difficulty: 1
+    prompt: >
+      A bill-poster in postwar Rome has the bicycle he needs for the job stolen
+      on his first morning, and spends a day scouring the city for it with his
+      small son at his side. Which 1948 film?
+    options:
+      - { id: a, text: "Shoeshine" }
+      - { id: b, text: "Umberto D." }
+      - { id: c, text: "Bicycle Thieves", correct: true }
+      - { id: d, text: "La Terra Trema" }
+    explanation: >
+      De Sica's Antonio searches Rome for the bicycle that keeps him employed,
+      the boy Bruno trailing him, until in despair he tries to steal one himself
+      and is caught in front of his son. It was shot in the streets with a cast
+      of nonprofessionals.
+    entity: { tmdbId: 5156, tmdbType: movie, title: "Bicycle Thieves", year: 1948 }
+    source: "De Sica, Bicycle Thieves (1948)."
+  - id: q2
+    type: quote
+    difficulty: 2
+    prompt: >
+      A partisan priest, waiting to be shot by a German firing squad, says: "It
+      is not hard to die well. What is hard is to live well." Which 1945 film?
+    options:
+      - { id: a, text: "Rome, Open City", correct: true }
+      - { id: b, text: "Paisan" }
+      - { id: c, text: "Germany, Year Zero" }
+      - { id: d, text: "Stromboli" }
+    explanation: >
+      Aldo Fabrizi's Don Pietro speaks the line as the Germans prepare to execute
+      him, a man steadied by faith to the last. Rossellini shot it in a battered,
+      barely liberated Rome, and the film announced neorealism to the world.
+    entity: { tmdbId: 307, tmdbType: movie, title: "Rome, Open City", year: 1945 }
+    source: "Rossellini, Rome, Open City (1945)."
+  - id: q3
+    type: connection
+    difficulty: 2
+    prompt: >
+      The Children Are Watching Us, Shoeshine and Miracle in Milan were all
+      written by which screenwriter, the chief theorist of neorealism?
+    options:
+      - { id: a, text: "Sergio Amidei" }
+      - { id: b, text: "Cesare Zavattini", correct: true }
+      - { id: c, text: "Suso Cecchi d'Amico" }
+      - { id: d, text: "Tonino Guerra" }
+    explanation: >
+      Cesare Zavattini was the pen and the theory behind De Sica's run of postwar
+      classics, building each one around ordinary people and real streets. His
+      ideal was a cinema that could follow a man to whom nothing happens.
+    source: "Cesare Zavattini, screenwriter; De Sica collaborations."
+  - id: q4
+    type: odd-one-out
+    difficulty: 3
+    prompt: >
+      Three of these directors are pillars of Italian Neorealism. Which is a
+      Frenchman, the master of poetic realism behind Le Jour se leve?
+    options:
+      - { id: a, text: "Vittorio De Sica" }
+      - { id: b, text: "Roberto Rossellini" }
+      - { id: c, text: "Giuseppe De Santis" }
+      - { id: d, text: "Marcel Carne", correct: true }
+    explanation: >
+      De Sica, Rossellini and De Santis are central names of Italian Neorealism.
+      Marcel Carne is the outlier, a French director whose Le Jour se leve is a
+      touchstone of the 1930s poetic realism that came before.
+    source: "Italian Neorealism vs French poetic realism; Carne, Le Jour se leve (1939)."
+  - id: q5
+    type: lineage
+    difficulty: 3
+    prompt: >
+      Neorealism's habit of shooting on real streets with light equipment became
+      a direct ancestor of which movement that broke out in France in the late
+      1950s?
+    options:
+      - { id: a, text: "German Expressionism" }
+      - { id: b, text: "Soviet Montage" }
+      - { id: c, text: "the French New Wave", correct: true }
+      - { id: d, text: "Dogme 95" }
+    explanation: >
+      Truffaut, Godard and their peers took the neorealist lesson that you could
+      film in the street with a small crew and made it the French New Wave.
+      Location realism became the launchpad for their jump cuts and improvisation.
+    source: "Italian Neorealism's influence on the French New Wave."
+  - id: q6
+    type: adaptation
+    difficulty: 3
+    prompt: >
+      Luchino Visconti's debut Ossessione (1943), often called a forerunner of
+      neorealism, was an unauthorized adaptation of which American crime novel?
+    options:
+      - { id: a, text: "The Postman Always Rings Twice", correct: true }
+      - { id: b, text: "Double Indemnity" }
+      - { id: c, text: "The Maltese Falcon" }
+      - { id: d, text: "The Big Sleep" }
+    explanation: >
+      Visconti built his first film from a French translation of James M. Cain's
+      novel, given to him by Jean Renoir, without ever holding the rights. Fascist
+      censors tried to destroy Ossessione, but a duplicate negative survived.
+    source: "Visconti, Ossessione (1943); James M. Cain, The Postman Always Rings Twice."
+  - id: q7
+    type: partnership
+    difficulty: 4
+    prompt: >
+      Roberto Rossellini's early neorealism was inseparable from which actress,
+      his leading lady in Rome, Open City and L'Amore and his partner offscreen
+      until he left for Ingrid Bergman?
+    options:
+      - { id: a, text: "Giulietta Masina" }
+      - { id: b, text: "Silvana Mangano" }
+      - { id: c, text: "Sophia Loren" }
+      - { id: d, text: "Anna Magnani", correct: true }
+    explanation: >
+      Anna Magnani's raw, unglamorous force made her the face of Rossellini's
+      early films, from Rome, Open City to L'Amore. The partnership was personal
+      too, and it ended when Rossellini left her for Ingrid Bergman.
+    source: "Rossellini and Anna Magnani; Rome, Open City (1945), L'Amore (1948)."
+  - id: q8
+    type: production
+    difficulty: 4
+    prompt: >
+      For La Terra Trema (1948), Visconti cast real Aci Trezza fishermen speaking
+      a Sicilian dialect so impenetrable that the finished film needed what for
+      Italian audiences?
+    options:
+      - { id: a, text: "Full studio redubbing in Roman dialect" }
+      - { id: b, text: "A voice-over narration in standard Italian", correct: true }
+      - { id: c, text: "Burned-in Italian subtitles" }
+      - { id: d, text: "Reshoots with professional actors" }
+    explanation: >
+      The villagers' dialect was so dense that even other Italians struggled, so
+      Visconti added a standard-Italian voice-over to guide the audience through
+      the story. Authenticity, not the studio, set the terms.
+    source: "Visconti, La Terra Trema (1948)."
+  - id: q9
+    type: fate
+    difficulty: 4
+    prompt: >
+      In De Sica's Umberto D. (1952), the destitute pensioner walks onto a
+      railway track to end his life. What pulls him back?
+    options:
+      - { id: a, text: "His little dog, Flike", correct: true }
+      - { id: b, text: "A sympathetic stranger" }
+      - { id: c, text: "A letter granting his pension" }
+      - { id: d, text: "His landlady relenting on the rent" }
+    explanation: >
+      Umberto steps onto the tracks with his dog in his arms, but the frightened
+      Flike wriggles free, and the need to save him pulls the old man back to
+      life. De Sica closes on the two of them playing in the park.
+    source: "De Sica, Umberto D. (1952)."
+  - id: q10
+    type: reception
+    difficulty: 3
+    prompt: >
+      Which 1949 neorealist film earned a 1950 Academy Award nomination for Best
+      Motion Picture Story and turned the young Silvana Mangano into an
+      international star?
+    options:
+      - { id: a, text: "Bellissima" }
+      - { id: b, text: "Stromboli" }
+      - { id: c, text: "La Terra Trema" }
+      - { id: d, text: "Bitter Rice", correct: true }
+    explanation: >
+      Giuseppe De Santis's story of women laboring in the Po Valley rice fields
+      took a 1950 Oscar nomination for Best Motion Picture Story and made a
+      sensation of Silvana Mangano. For a moment neorealism met the pin-up.
+    entity: { tmdbId: 31058, tmdbType: movie, title: "Bitter Rice", year: 1949 }
+    source: "De Santis, Bitter Rice (1949); Academy Award nomination, Best Motion Picture Story."
