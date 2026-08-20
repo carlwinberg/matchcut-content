@@ -32,7 +32,7 @@ questions:
     type: quote
     difficulty: 2
     prompt: >
-      A partisan priest, waiting to be shot by a German firing squad, says: "It
+      A partisan priest, waiting to be shot on German orders, says: "It
       is not hard to die well. What is hard is to live well." Which 1945 film?
     options:
       - { id: a, text: "Rome, Open City", correct: true }
@@ -40,9 +40,11 @@ questions:
       - { id: c, text: "Germany, Year Zero" }
       - { id: d, text: "Stromboli" }
     explanation: >
-      Aldo Fabrizi's Don Pietro speaks the line as the Germans prepare to execute
-      him, a man steadied by faith to the last. Rossellini shot it in a battered,
-      barely liberated Rome, and the film announced neorealism to the world.
+      Aldo Fabrizi's Don Pietro speaks the line before his execution, a man
+      steadied by faith to the last. The Italian firing squad balks at the
+      order and a German officer has to finish it. Rossellini shot the film in
+      a battered, barely liberated Rome, and it announced neorealism to the
+      world.
     entity: { tmdbId: 307, tmdbType: movie, title: "Rome, Open City", year: 1945 }
     source: "Rossellini, Rome, Open City (1945)."
   - id: q3
@@ -164,7 +166,7 @@ questions:
     type: reception
     difficulty: 3
     prompt: >
-      Which 1949 neorealist film earned a 1950 Academy Award nomination for Best
+      Which 1949 neorealist film earned an Academy Award nomination for Best
       Motion Picture Story and turned the young Silvana Mangano into an
       international star?
     options:
@@ -174,7 +176,8 @@ questions:
       - { id: d, text: "Bitter Rice", correct: true }
     explanation: >
       Giuseppe De Santis's story of women laboring in the Po Valley rice fields
-      took a 1950 Oscar nomination for Best Motion Picture Story and made a
-      sensation of Silvana Mangano. For a moment neorealism met the pin-up.
+      took an Oscar nomination for Best Motion Picture Story at the 1951
+      ceremony and made a sensation of Silvana Mangano. For a moment
+      neorealism met the pin-up.
     entity: { tmdbId: 31058, tmdbType: movie, title: "Bitter Rice", year: 1949 }
-    source: "De Santis, Bitter Rice (1949); Academy Award nomination, Best Motion Picture Story."
+    source: "De Santis, Bitter Rice (1949); Best Motion Picture Story nomination, 23rd Academy Awards (1951)."
