@@ -10,9 +10,16 @@ app in v1; that's deferred until the weekly rhythm earns it).
    canonical schema (`.vscode/settings.json` → `schema/pack.schema.json`), so you
    get autocomplete + inline validation as you type (MCG-48). Install the prompted
    extension (`redhat.vscode-yaml`).
-2. **Fact-check** the TMDB anchors: `TMDB_API_KEY=… python3 tools/tmdb_verify.py`
+2. **Fact-check** the TMDB anchors:
+   `TMDB_READ_ACCESS_TOKEN=… python3 tools/tmdb_verify.py`
    confirms each `entity`'s canonical title/year (MCG-49). Report-only — it never
-   edits packs or gates the build.
+   edits packs or gates the build, but it now **exits non-zero if no credential is
+   set**, so a skipped fact-check can no longer look like a passed one.
+
+   Use `TMDB_READ_ACCESS_TOKEN` (the v4 token, sent as an `Authorization: Bearer`
+   header), *not* `TMDB_API_KEY` — that one is the v3 key and travels in the URL
+   as `?api_key=`. Passing a v4 token under that name is refused outright, since
+   it would put the credential into access logs and shell history (WBG-86).
 3. **Validate**: `python3 tools/validate.py` — schema + non-schema lint, plus the
    cross-pack no-reuse guard (a film already used as an answer can't be answered
    again). Must pass. List what's spent with `python3 tools/spent_films.py`, and

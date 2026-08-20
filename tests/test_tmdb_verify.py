@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from tools.tmdb_verify import (  # noqa: E402
     discrepancies,
+    looks_like_v4_token,
     parse_tmdb,
     tmdb_endpoint,
     tmdb_url,
@@ -54,6 +55,16 @@ class TestTmdbVerify(unittest.TestCase):
         self.assertEqual(qid, "q1")
         self.assertTrue(any("title" in i for i in issues))  # 'Sunset Blvd' != 'Sunset Boulevard'
 
+
+    def test_v4_token_detected(self):
+        # WBG-86: a v4 token must never be accepted under TMDB_API_KEY, which is
+        # sent as a query parameter and would put the credential in a URL.
+        self.assertTrue(looks_like_v4_token("eyJhbGciOiJIUzI1NiJ9.abc.def"))
+        self.assertTrue(looks_like_v4_token("x" * 200))
+
+    def test_v3_key_not_mistaken_for_v4(self):
+        self.assertFalse(looks_like_v4_token("a" * 32))
+        self.assertFalse(looks_like_v4_token("d214389d05e07cafa54c140bc4b4d143"))
 
 if __name__ == "__main__":
     unittest.main()

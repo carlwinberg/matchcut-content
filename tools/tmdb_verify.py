@@ -3,7 +3,13 @@
 
 Fact-check / enrichment ONLY — it confirms canonical title/year for an entity's
 tmdbId/tmdbType and reports discrepancies. It never rewrites packs and never gates
-the build. Offline-safe: with no TMDB credential it skips the live call and exits 0.
+the build.
+
+With no TMDB credential it now exits 1 rather than 0 (WBG-86). It was previously
+"offline-safe", returning 0 so it could run anywhere — but that made a check which
+verified NOTHING indistinguishable from one that passed. It is invoked deliberately
+by an author, and it is not in CI (validate.yml runs validate.py), so failing loudly
+costs nothing and silence cost correctness.
 The URL-building / parsing / comparison logic is pure and unit-tested.
 
 Credential (MCG-80): prefer TMDB_READ_ACCESS_TOKEN (a TMDB v4 token) — sent as an
@@ -99,9 +105,27 @@ def _api_key_fetch(api_key: str):
     return fetch
 
 
+def looks_like_v4_token(value: str) -> bool:
+    """A TMDB v4 read token is a JWT; a v3 key is 32 hex characters."""
+    return value.startswith("eyJ") or len(value) > 64
+
+
 def main() -> int:
     token = os.environ.get("TMDB_READ_ACCESS_TOKEN")
     api_key = os.environ.get("TMDB_API_KEY")
+
+    # Guard the WBG-86 trap: TMDB_API_KEY is sent as a ?api_key= QUERY PARAMETER.
+    # A v4 token put there would travel in the URL and land in access logs,
+    # proxy logs and shell history. Refuse rather than leak it.
+    if api_key and looks_like_v4_token(api_key):
+        print(
+            "tmdb_verify: TMDB_API_KEY looks like a v4 read token, but that "
+            "variable is sent as a URL query parameter — which would leak the "
+            "credential into logs. Set TMDB_READ_ACCESS_TOKEN instead.",
+            file=sys.stderr,
+        )
+        return 2
+
     if token:
         fetch = _bearer_fetch(token)
     elif api_key:
@@ -111,9 +135,16 @@ def main() -> int:
         )
         fetch = _api_key_fetch(api_key)
     else:
-        print("tmdb_verify: no TMDB credential set — skipping live fact-check "
-              "(set TMDB_READ_ACCESS_TOKEN or TMDB_API_KEY to verify).")
-        return 0
+        # Exit non-zero: this is a fact-check invoked deliberately, so "no
+        # credential" means it verified nothing. Returning 0 made a skipped
+        # check indistinguishable from a passed one (WBG-86). Not run in CI —
+        # .github/workflows/validate.yml runs validate.py, not this.
+        print(
+            "tmdb_verify: no TMDB credential set — nothing was verified. "
+            "Set TMDB_READ_ACCESS_TOKEN (v4, sent as a header).",
+            file=sys.stderr,
+        )
+        return 1
     any_issues = False
     for path in sorted((ROOT / "packs").glob("*.yaml")):
         pack = yaml.safe_load(path.read_text())
