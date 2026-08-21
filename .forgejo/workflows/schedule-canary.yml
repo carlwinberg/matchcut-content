@@ -1,0 +1,16 @@
+# SQC-2046 — TEMPORARY canary. Answers one question: does the forge dispatch
+# scheduled workflows at all? Nine crons on spectraqc/spectraqc have produced no
+# runs since 2026-07-24, and every other explanation has been ruled out from the
+# database. This is the live test; it is reverted once it has answered.
+name: schedule-canary
+
+on:
+  schedule:
+    - cron: '6 14 * * *'
+  workflow_dispatch:
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "SQC-2046 canary fired at $(date -u +%FT%TZ) via ${{ github.event_name }}"
