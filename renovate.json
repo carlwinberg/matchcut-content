@@ -1,0 +1,15 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "schedule": ["before 6am on monday"],
+  "timezone": "Europe/Dublin",
+  "prConcurrentLimit": 5,
+  "packageRules": [
+    {
+      "description": "upload-artifact v4 and later fail on Forgejo; take action majors by hand",
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    }
+  ]
+}
