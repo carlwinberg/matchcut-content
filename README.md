@@ -1,6 +1,6 @@
 # Match Cut — content
 
-Private authored-content repo for [Match Cut](https://matchcutgame.app): the hand-written
+Authored-content repo for [Match Cut](https://matchcutgame.app): the hand-written
 question packs (YAML), the canonical question schema, and the validation harness that
 gates them. The hand-authored questions are the product.
 
@@ -74,3 +74,12 @@ push to `main` it runs validation + the test suite, then builds the packs +
 > branch-protection gate — a red ✗ is the disabled runner, not a validation failure.
 > Until CI is restored, local `validate.py` + PR review are the enforcement. Build +
 > publish to the pack bucket are likewise run manually meanwhile.
+
+## Licence
+
+Copyright © 2026 Carl Winberg.
+
+- **Quiz questions and documentation** (`packs/`, `docs/`): [CC BY-NC 4.0](LICENSE). Share and
+  adapt them with credit, but not commercially.
+- **Everything else** (`tools/`, `tests/`, `schema/`, `pack_format/`, `infra/`):
+  [MIT](LICENSE-MIT).
